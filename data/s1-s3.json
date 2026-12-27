@@ -468,6 +468,496 @@
       "answer": "豁達",
       "synonym": "開朗、大度",
       "antonym": "狹隘、計較"
+    },
+    {
+      "id": "s1-037",
+      "word": "清晰",
+      "jyutping": "cing1 sik1",
+      "pinyin": "qīng xī",
+      "category": "易錯字",
+      "meaning": "清楚、分明",
+      "example": "這張照片清晰地拍下了蝴蝶的翅膀。",
+      "answer": "清晰",
+      "radical": "日",
+      "strokes": 12,
+      "wrongCandidates": [
+        "清析",
+        "清淅"
+      ],
+      "tip": "「晰」係日字旁，解作明白、清楚；「析」係木字旁，用於分析。"
+    },
+    {
+      "id": "s1-038",
+      "word": "融洽",
+      "jyutping": "jung4 hap1",
+      "pinyin": "róng qià",
+      "category": "易錯字",
+      "meaning": "彼此相處和諧",
+      "example": "新同學很快便和大家相處融洽。",
+      "answer": "融洽",
+      "radical": "水",
+      "strokes": 9,
+      "wrongCandidates": [
+        "融恰",
+        "融給"
+      ],
+      "tip": "「洽」係三點水，解作和諧；「恰」係豎心旁，例如恰當。"
+    },
+    {
+      "id": "s1-039",
+      "word": "一如既往",
+      "jyutping": "jat1 jyu4 gei3 wong5",
+      "pinyin": "yì rú jì wǎng",
+      "category": "易錯字",
+      "meaning": "完全同過去一樣",
+      "example": "退休後，他一如既往地每天晨跑。",
+      "answer": "一如既往",
+      "radical": "无",
+      "strokes": 9,
+      "wrongCandidates": [
+        "一如繼往",
+        "一如既住"
+      ],
+      "tip": "「既」解作已經；「既往」指過去。"
+    },
+    {
+      "id": "s1-040",
+      "word": "變本加厲",
+      "jyutping": "bin3 bun2 gaa1 lai6",
+      "pinyin": "biàn běn jiā lì",
+      "category": "易錯字",
+      "meaning": "情況比原本更加嚴重（多指壞事）",
+      "example": "他不但沒有改正，說謊反而變本加厲。",
+      "answer": "變本加厲",
+      "radical": "厂",
+      "strokes": 15,
+      "wrongCandidates": [
+        "變本加勵",
+        "變本加利"
+      ],
+      "tip": "「厲」有猛烈、嚴重嘅意思，唔好寫成鼓勵嘅「勵」。"
+    },
+    {
+      "id": "s1-041",
+      "word": "川流不息",
+      "jyutping": "cyun1 lau4 bat1 sik1",
+      "pinyin": "chuān liú bù xī",
+      "category": "易錯字",
+      "meaning": "行人、車馬或船隻好似流水咁連續不斷",
+      "example": "假日的海旁行人川流不息。",
+      "answer": "川流不息",
+      "radical": "巛",
+      "strokes": 3,
+      "wrongCandidates": [
+        "穿流不息",
+        "川留不息"
+      ],
+      "tip": "「川」指河流，比喻人車如流水；「息」解作停止。"
+    },
+    {
+      "id": "s1-042",
+      "word": "甘拜下風",
+      "jyutping": "gam1 baai3 haa6 fung1",
+      "pinyin": "gān bài xià fēng",
+      "category": "易錯字",
+      "meaning": "真心承認自己比不上對方",
+      "example": "看過他精湛的球技，我甘拜下風。",
+      "answer": "甘拜下風",
+      "radical": "手",
+      "strokes": 9,
+      "wrongCandidates": [
+        "甘敗下風",
+        "柑拜下風"
+      ],
+      "tip": "「拜」指佩服、行禮；「甘」解作自願。"
+    },
+    {
+      "id": "s1-043",
+      "word": "名副其實",
+      "jyutping": "ming4 fu3 kei4 sat6",
+      "pinyin": "míng fù qí shí",
+      "category": "易錯字",
+      "meaning": "名稱或名聲同實際情況相符",
+      "example": "這間餐廳的菜式出色，可謂名副其實。",
+      "answer": "名副其實",
+      "radical": "刀",
+      "strokes": 11,
+      "wrongCandidates": [
+        "名負其實",
+        "名付其實"
+      ],
+      "tip": "「副」解作符合；亦有「名符其實」嘅寫法，但唔好寫成「負」。"
+    },
+    {
+      "id": "s1-044",
+      "word": "墨守成規",
+      "jyutping": "mak6 sau2 sing4 kwai1",
+      "pinyin": "mò shǒu chéng guī",
+      "category": "易錯字",
+      "meaning": "形容思想保守，只跟舊規矩，唔肯變通",
+      "example": "面對新問題，我們不能墨守成規。",
+      "answer": "墨守成規",
+      "radical": "黑",
+      "strokes": 15,
+      "wrongCandidates": [
+        "默守成規",
+        "墨守成軌"
+      ],
+      "tip": "「墨守」原指墨子善於守城，後來比喻固執守舊。"
+    },
+    {
+      "id": "s1-045",
+      "word": "濫竽充數",
+      "jyutping": "laam6 jyu4 cung1 sou3",
+      "pinyin": "làn yú chōng shù",
+      "category": "成語／四字詞",
+      "meaning": "冇真本領嘅人混入行家當中充數",
+      "example": "沒有真才實學，只會在團隊中濫竽充數。",
+      "answer": "濫竽充數",
+      "source": "《韓非子‧內儲說上》",
+      "tip": "「竽」係古代吹奏樂器；南郭先生唔識吹竽，卻混在樂隊中領取報酬。"
+    },
+    {
+      "id": "s1-046",
+      "word": "自相矛盾",
+      "jyutping": "zi6 soeng1 maau4 teon5",
+      "pinyin": "zì xiāng máo dùn",
+      "category": "成語／四字詞",
+      "meaning": "說話或行為前後互相抵觸",
+      "example": "他的口供前後不一，顯然自相矛盾。",
+      "answer": "自相矛盾",
+      "source": "《韓非子‧難一》",
+      "tip": "「矛」係攻擊用嘅長矛；「盾」係防守用嘅盾牌。"
+    },
+    {
+      "id": "s1-047",
+      "word": "邯鄲學步",
+      "jyutping": "hon4 daan1 hok6 bou6",
+      "pinyin": "hán dān xué bù",
+      "category": "成語／四字詞",
+      "meaning": "模仿別人失敗，連自己原本嘅本領都失去",
+      "example": "學習別人的長處要保留自己的特色，不可邯鄲學步。",
+      "answer": "邯鄲學步",
+      "source": "《莊子‧秋水》",
+      "synonym": "東施效顰"
+    },
+    {
+      "id": "s1-048",
+      "word": "望洋興嘆",
+      "jyutping": "mong6 joeng4 hing1 taan3",
+      "pinyin": "wàng yáng xīng tàn",
+      "category": "成語／四字詞",
+      "meaning": "比喻力量不足或缺乏條件，感到無可奈何",
+      "example": "面對昂貴的樓價，許多年輕人只能望洋興嘆。",
+      "answer": "望洋興嘆",
+      "source": "《莊子‧秋水》",
+      "classicalNote": "原指河伯望見大海，感嘆自己渺小；「望洋」係抬頭仰望嘅樣子。"
+    },
+    {
+      "id": "s1-049",
+      "word": "南轅北轍",
+      "jyutping": "naam4 jyun4 bak1 cit3",
+      "pinyin": "nán yuán běi zhé",
+      "category": "成語／四字詞",
+      "meaning": "行動同目的相反",
+      "example": "兩人的目標南轅北轍，難以合作。",
+      "answer": "南轅北轍",
+      "tip": "「轅」指車前駕牲口嘅直木；「轍」指車輪痕跡。想去南方，車卻向北行。",
+      "synonym": "背道而馳"
+    },
+    {
+      "id": "s1-050",
+      "word": "完璧歸趙",
+      "jyutping": "jyun4 bik1 gwai1 ziu6",
+      "pinyin": "wán bì guī zhào",
+      "category": "成語／四字詞",
+      "meaning": "將原物完好無缺地歸還原主",
+      "example": "借來的珍本書籍，我一定會完璧歸趙。",
+      "answer": "完璧歸趙",
+      "source": "《史記‧廉頗藺相如列傳》",
+      "tip": "「璧」下面係「玉」，指玉璧；「壁」下面係「土」，指牆壁。",
+      "wrongCandidates": [
+        "完壁歸趙",
+        "完璧歸照"
+      ]
+    },
+    {
+      "id": "s1-051",
+      "word": "其",
+      "jyutping": "kei4",
+      "pinyin": "qí",
+      "category": "文言／詩詞",
+      "meaning": "可解作「他的／它的」，亦可表示反問或推測語氣",
+      "example": "其真無馬邪？",
+      "answer": "其",
+      "source": "韓愈《馬說》",
+      "classicalNote": "此句「其」表示反問，解作「難道」。"
+    },
+    {
+      "id": "s1-052",
+      "word": "則",
+      "jyutping": "zak1",
+      "pinyin": "zé",
+      "category": "文言／詩詞",
+      "meaning": "常解作「就」、「便」，連接前後情況",
+      "example": "學而不思則罔。",
+      "answer": "則",
+      "source": "《論語‧為政》",
+      "classicalNote": "只學習而不思考就會迷惑；「罔」解作迷惑。"
+    },
+    {
+      "id": "s1-053",
+      "word": "者",
+      "jyutping": "ze2",
+      "pinyin": "zhě",
+      "category": "文言／詩詞",
+      "meaning": "多放喺詞語後面，指「……的人」或「……的事物」",
+      "example": "蓮之愛，同予者何人？",
+      "answer": "者",
+      "source": "周敦頤《愛蓮說》",
+      "classicalNote": "「同予者」＝同我一樣（愛蓮）的人。"
+    },
+    {
+      "id": "s1-054",
+      "word": "鮮",
+      "jyutping": "sin2",
+      "pinyin": "xiǎn",
+      "category": "文言／詩詞",
+      "meaning": "文言中讀 sin2，常解作「少」",
+      "example": "菊之愛，陶後鮮有聞。",
+      "answer": "鮮",
+      "source": "周敦頤《愛蓮說》",
+      "classicalNote": "「鮮」讀 sin2／xiǎn 時解作少；讀 sin1／xiān 時多解新鮮。"
+    },
+    {
+      "id": "s1-055",
+      "word": "妻子",
+      "jyutping": "cai1 zi2",
+      "pinyin": "qī zǐ",
+      "category": "文言／詩詞",
+      "meaning": "古文指「太太同子女」，唔單指太太",
+      "example": "率妻子邑人來此絕境，不復出焉。",
+      "answer": "妻子",
+      "source": "陶淵明《桃花源記》",
+      "classicalNote": "古今異義：現代「妻子」通常只指丈夫的配偶。"
+    },
+    {
+      "id": "s1-056",
+      "word": "尋",
+      "jyutping": "cam4",
+      "pinyin": "xún",
+      "category": "文言／詩詞",
+      "meaning": "古文除「尋找」外，亦可解作「不久」",
+      "example": "未果，尋病終。",
+      "answer": "尋",
+      "source": "陶淵明《桃花源記》",
+      "classicalNote": "此句「尋」解作不久；「未果」解作冇實現。"
+    },
+    {
+      "id": "s1-057",
+      "word": "詣",
+      "jyutping": "ngai6",
+      "pinyin": "yì",
+      "category": "文言／詩詞",
+      "meaning": "前往、到……去（多指拜訪）",
+      "example": "及郡下，詣太守，說如此。",
+      "answer": "詣",
+      "source": "陶淵明《桃花源記》",
+      "classicalNote": "「詣太守」＝去拜見太守。"
+    },
+    {
+      "id": "s1-058",
+      "word": "斯",
+      "jyutping": "si1",
+      "pinyin": "sī",
+      "category": "文言／詩詞",
+      "meaning": "解作「這、這個」",
+      "example": "斯是陋室，惟吾德馨。",
+      "answer": "斯",
+      "source": "劉禹錫《陋室銘》",
+      "classicalNote": "「斯是陋室」＝這是一間簡陋的屋子。"
+    },
+    {
+      "id": "s1-059",
+      "word": "咸",
+      "jyutping": "haam4",
+      "pinyin": "xián",
+      "category": "文言／詩詞",
+      "meaning": "解作「全部、都」",
+      "example": "村中聞有此人，咸來問訊。",
+      "answer": "咸",
+      "source": "陶淵明《桃花源記》",
+      "classicalNote": "「咸」係副詞，解作都；同「皆」意思相近。"
+    },
+    {
+      "id": "s1-060",
+      "word": "要",
+      "jyutping": "jiu1",
+      "pinyin": "yāo",
+      "category": "文言／詩詞",
+      "meaning": "古文可解作「邀請」",
+      "example": "便要還家，設酒殺雞作食。",
+      "answer": "要",
+      "source": "陶淵明《桃花源記》",
+      "classicalNote": "「要」通「邀」，解作邀請。"
+    },
+    {
+      "id": "s1-061",
+      "word": "益",
+      "jyutping": "jik1",
+      "pinyin": "yì",
+      "category": "文言／詩詞",
+      "meaning": "古文常解作「更加」或「增加」",
+      "example": "香遠益清，亭亭淨植。",
+      "answer": "益",
+      "source": "周敦頤《愛蓮說》",
+      "classicalNote": "「香遠益清」＝香氣傳得越遠，越覺得清香。"
+    },
+    {
+      "id": "s1-062",
+      "word": "窮",
+      "jyutping": "kung4",
+      "pinyin": "qióng",
+      "category": "文言／詩詞",
+      "meaning": "古文常解作「盡」、「走到盡頭」",
+      "example": "復前行，欲窮其林。",
+      "answer": "窮",
+      "source": "陶淵明《桃花源記》",
+      "classicalNote": "「欲窮其林」＝想走到這片桃林的盡頭。"
+    },
+    {
+      "id": "s1-063",
+      "word": "此外",
+      "jyutping": "ci2 ngoi6",
+      "pinyin": "cǐ wài",
+      "category": "書面語",
+      "meaning": "除咗上面所講，另外仲有",
+      "example": "這項計劃能減少廢物。此外，它也能節省開支。",
+      "answer": "此外",
+      "synonym": "另外、再者",
+      "tip": "用於補充另一點。"
+    },
+    {
+      "id": "s1-064",
+      "word": "綜上所述",
+      "jyutping": "zung3 soeng6 so2 seot6",
+      "pinyin": "zōng shàng suǒ shù",
+      "category": "書面語",
+      "meaning": "總結上文所講嘅內容",
+      "example": "綜上所述，學校應增加學生的閱讀時間。",
+      "answer": "綜上所述",
+      "synonym": "總而言之",
+      "tip": "常用於議論文結尾，帶出總結。"
+    },
+    {
+      "id": "s1-065",
+      "word": "從而",
+      "jyutping": "cung4 ji4",
+      "pinyin": "cóng ér",
+      "category": "書面語",
+      "meaning": "表示前面嘅行動帶來後面嘅結果",
+      "example": "多做運動能增強體魄，從而改善精神狀態。",
+      "answer": "從而",
+      "synonym": "藉此、進而",
+      "tip": "「從而」後面通常接由前事引致嘅結果或目的。"
+    },
+    {
+      "id": "s1-066",
+      "word": "鑑於",
+      "jyutping": "gaam3 jyu1",
+      "pinyin": "jiàn yú",
+      "category": "書面語",
+      "meaning": "考慮到某種情況",
+      "example": "鑑於天氣惡劣，主辦單位取消了戶外活動。",
+      "answer": "鑑於",
+      "synonym": "由於、基於",
+      "wrongCandidates": [
+        "監於",
+        "監與"
+      ],
+      "tip": "「鑑於」多放喺句首，引出考慮嘅原因。"
+    },
+    {
+      "id": "s1-067",
+      "word": "致力",
+      "jyutping": "zi3 lik6",
+      "pinyin": "zhì lì",
+      "category": "書面語",
+      "meaning": "集中力量去做某件事",
+      "example": "這間機構致力於保護本地的海洋生態。",
+      "answer": "致力",
+      "synonym": "奮力、專心",
+      "tip": "常配「於」：致力於教育、致力於研究。"
+    },
+    {
+      "id": "s1-068",
+      "word": "顯著",
+      "jyutping": "hin2 zyu3",
+      "pinyin": "xiǎn zhù",
+      "category": "書面語",
+      "meaning": "非常明顯",
+      "example": "推行垃圾分類後，回收量有顯著增長。",
+      "answer": "顯著",
+      "synonym": "明顯、突出",
+      "antonym": "輕微",
+      "wrongCandidates": [
+        "顯者",
+        "險著"
+      ]
+    },
+    {
+      "id": "s1-069",
+      "word": "持續",
+      "jyutping": "ci4 zuk6",
+      "pinyin": "chí xù",
+      "category": "近反義／辨析",
+      "meaning": "延續唔停，一直保持",
+      "example": "颱風帶來的大雨持續了整個晚上。",
+      "answer": "持續",
+      "synonym": "延續、繼續",
+      "antonym": "中斷、停止"
+    },
+    {
+      "id": "s1-070",
+      "word": "質疑",
+      "jyutping": "zat1 ji4",
+      "pinyin": "zhì yí",
+      "category": "近反義／辨析",
+      "meaning": "提出疑問，表示唔完全相信",
+      "example": "有同學質疑這項實驗的結果。",
+      "answer": "質疑",
+      "synonym": "懷疑、存疑",
+      "antonym": "確信、信任",
+      "tip": "「質疑」係提出疑問；「質問」語氣更強硬，有責問嘅意思。"
+    },
+    {
+      "id": "s1-071",
+      "word": "果斷",
+      "jyutping": "gwo2 dyun3",
+      "pinyin": "guǒ duàn",
+      "category": "近反義／辨析",
+      "meaning": "判斷同行動迅速、唔猶豫",
+      "example": "隊長果斷地改變策略，令球隊反敗為勝。",
+      "answer": "果斷",
+      "synonym": "堅決、決斷",
+      "antonym": "猶豫、優柔寡斷",
+      "tip": "「果斷」係褒義；「武斷」指唔理事實、主觀判斷，係貶義。"
+    },
+    {
+      "id": "s1-072",
+      "word": "簡陋",
+      "jyutping": "gaan2 lau6",
+      "pinyin": "jiǎn lòu",
+      "category": "近反義／辨析",
+      "meaning": "設備簡單粗糙，唔完善",
+      "example": "從前的山村學校環境十分簡陋。",
+      "answer": "簡陋",
+      "synonym": "粗陋、簡樸",
+      "antonym": "豪華、完善",
+      "wrongCandidates": [
+        "檢陋",
+        "簡漏"
+      ]
     }
   ]
 }

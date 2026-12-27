@@ -520,6 +520,526 @@
       "answer": "慈",
       "source": "孟郊《遊子吟》",
       "classicalNote": "「遊子」指離開家鄉遠行嘅仔女。"
+    },
+    {
+      "id": "p1-037",
+      "word": "晴天",
+      "jyutping": "cing4 tin1",
+      "pinyin": "qíng tiān",
+      "category": "易錯字",
+      "meaning": "太陽出來、冇落雨嘅天氣",
+      "example": "今天是晴天，我們到公園放風箏。",
+      "answer": "晴天",
+      "radical": "日",
+      "strokes": 12,
+      "wrongCandidates": [
+        "情天",
+        "睛天"
+      ],
+      "tip": "「晴」係日字旁，同太陽有關；「睛」係目字旁，同眼有關。"
+    },
+    {
+      "id": "p1-038",
+      "word": "眼睛",
+      "jyutping": "ngaan5 zing1",
+      "pinyin": "yǎn jīng",
+      "category": "易錯字",
+      "meaning": "用嚟睇嘢嘅器官",
+      "example": "看書時，眼睛要和書本保持距離。",
+      "answer": "眼睛",
+      "radical": "目",
+      "strokes": 13,
+      "wrongCandidates": [
+        "眼晴",
+        "眼請"
+      ],
+      "tip": "記法：用眼睇嘢，「睛」左邊寫「目」。"
+    },
+    {
+      "id": "p1-039",
+      "word": "朋友",
+      "jyutping": "pang4 jau5",
+      "pinyin": "péng yǒu",
+      "category": "易錯字",
+      "meaning": "互相認識、彼此要好嘅人",
+      "example": "我和朋友一起在操場跳繩。",
+      "answer": "朋友",
+      "radical": "月",
+      "strokes": 8,
+      "wrongCandidates": [
+        "明友",
+        "朋右"
+      ],
+      "tip": "「朋」係兩個「月」並排；「明」左邊係「日」。"
+    },
+    {
+      "id": "p1-040",
+      "word": "未來",
+      "jyutping": "mei6 loi4",
+      "pinyin": "wèi lái",
+      "category": "易錯字",
+      "meaning": "將來、未嚟到嘅時間",
+      "example": "我希望未來能當一名醫生。",
+      "answer": "未來",
+      "radical": "木",
+      "strokes": 5,
+      "wrongCandidates": [
+        "末來",
+        "味來"
+      ],
+      "tip": "「未」上橫短、下橫長，解作未有；「末」上橫長，解作尾端。"
+    },
+    {
+      "id": "p1-041",
+      "word": "帶領",
+      "jyutping": "daai3 ling5",
+      "pinyin": "dài lǐng",
+      "category": "易錯字",
+      "meaning": "帶住其他人一齊做嘢或行路",
+      "example": "老師帶領我們參觀博物館。",
+      "answer": "帶領",
+      "radical": "巾",
+      "strokes": 11,
+      "wrongCandidates": [
+        "代領",
+        "帶令"
+      ],
+      "tip": "「帶」下面係「巾」；「代」解作代替，例如代替同學交功課。"
+    },
+    {
+      "id": "p1-042",
+      "word": "禮貌",
+      "jyutping": "lai5 maau6",
+      "pinyin": "lǐ mào",
+      "category": "易錯字",
+      "meaning": "待人有禮、尊重別人嘅言行",
+      "example": "見到長輩要有禮貌地打招呼。",
+      "answer": "禮貌",
+      "radical": "示",
+      "strokes": 17,
+      "wrongCandidates": [
+        "理貌",
+        "禮貓"
+      ],
+      "tip": "「禮」左邊係「示」字旁，同禮節有關；「理」係王字旁。"
+    },
+    {
+      "id": "p1-043",
+      "word": "乾淨",
+      "jyutping": "gon1 zing6",
+      "pinyin": "gān jìng",
+      "category": "易錯字",
+      "meaning": "冇污糟嘢，好清潔",
+      "example": "吃飯前，要把雙手洗得乾淨。",
+      "answer": "乾淨",
+      "radical": "水",
+      "strokes": 11,
+      "wrongCandidates": [
+        "乾爭",
+        "乾靜"
+      ],
+      "tip": "「淨」係三點水，同用水清潔有關；「乾」唔好寫成「干」。"
+    },
+    {
+      "id": "p1-044",
+      "word": "跑步",
+      "jyutping": "paau2 bou6",
+      "pinyin": "pǎo bù",
+      "category": "易錯字",
+      "meaning": "用雙腳快速向前移動",
+      "example": "我和哥哥每天早上到公園跑步。",
+      "answer": "跑步",
+      "radical": "足",
+      "strokes": 12,
+      "wrongCandidates": [
+        "泡步",
+        "跑部"
+      ],
+      "tip": "「跑」係足字旁，同腳部動作有關；「泡」係三點水，例如肥皂泡。"
+    },
+    {
+      "id": "p1-045",
+      "word": "請問",
+      "jyutping": "cing2 man6",
+      "pinyin": "qǐng wèn",
+      "category": "易錯字",
+      "meaning": "有禮貌地向人詢問",
+      "example": "請問，圖書館在哪裏？",
+      "answer": "請問",
+      "radical": "言",
+      "strokes": 15,
+      "wrongCandidates": [
+        "清問",
+        "請聞"
+      ],
+      "tip": "「請」係言字旁，因為要請人或者開口講嘢。"
+    },
+    {
+      "id": "p1-046",
+      "word": "樹木",
+      "jyutping": "syu6 muk6",
+      "pinyin": "shù mù",
+      "category": "易錯字",
+      "meaning": "泛指各種大大小小嘅樹",
+      "example": "公園裏種了很多樹木。",
+      "answer": "樹木",
+      "radical": "木",
+      "strokes": 16,
+      "wrongCandidates": [
+        "豎木",
+        "樹目"
+      ],
+      "tip": "「樹」左邊係「木」，表示同植物有關。"
+    },
+    {
+      "id": "p1-047",
+      "word": "一張紙",
+      "jyutping": "jat1 zoeng1 zi2",
+      "pinyin": "yì zhāng zhǐ",
+      "category": "量詞／搭配",
+      "meaning": "量詞「張」用來數平薄嘅物件",
+      "example": "請給我一張紙畫畫。",
+      "answer": "張",
+      "radical": "弓",
+      "strokes": 11,
+      "wrongCandidates": [
+        "條",
+        "頭"
+      ],
+      "tip": "平平薄薄嘅紙、照片、地圖，常用「張」。"
+    },
+    {
+      "id": "p1-048",
+      "word": "一條魚",
+      "jyutping": "jat1 tiu4 jyu4",
+      "pinyin": "yì tiáo yú",
+      "category": "量詞／搭配",
+      "meaning": "量詞「條」用來數長條形嘅物件或魚",
+      "example": "魚缸裏有一條魚在游來游去。",
+      "answer": "條",
+      "radical": "木",
+      "strokes": 11,
+      "wrongCandidates": [
+        "張",
+        "頂"
+      ],
+      "tip": "長長嘅嘢常用「條」：一條繩、一條河、一條魚。"
+    },
+    {
+      "id": "p1-049",
+      "word": "一把傘",
+      "jyutping": "jat1 baa2 saan3",
+      "pinyin": "yì bǎ sǎn",
+      "category": "量詞／搭配",
+      "meaning": "量詞「把」用來數有柄、可以用手握嘅物件",
+      "example": "下雨了，媽媽拿來一把傘。",
+      "answer": "把",
+      "radical": "手",
+      "strokes": 7,
+      "wrongCandidates": [
+        "張",
+        "條"
+      ],
+      "tip": "「把」係提手旁；用手揸住嘅傘、刀、鎖匙，常用「把」。"
+    },
+    {
+      "id": "p1-050",
+      "word": "一頭牛",
+      "jyutping": "jat1 tau4 ngau4",
+      "pinyin": "yì tóu niú",
+      "category": "量詞／搭配",
+      "meaning": "量詞「頭」用來數牛、豬等較大嘅牲畜",
+      "example": "農場裏有一頭牛正在吃草。",
+      "answer": "頭",
+      "radical": "頁",
+      "strokes": 16,
+      "wrongCandidates": [
+        "張",
+        "本"
+      ],
+      "tip": "數牛、豬、大象常用「頭」；數馬多用「匹」。"
+    },
+    {
+      "id": "p1-051",
+      "word": "一雙鞋",
+      "jyutping": "jat1 soeng1 haai4",
+      "pinyin": "yì shuāng xié",
+      "category": "量詞／搭配",
+      "meaning": "量詞「雙」用來數成對使用嘅物件",
+      "example": "妹妹穿上一雙鞋，準備上學。",
+      "answer": "雙",
+      "radical": "隹",
+      "strokes": 18,
+      "wrongCandidates": [
+        "條",
+        "本"
+      ],
+      "tip": "兩隻配成一對就用「雙」：一雙鞋、一雙筷子、一雙手。"
+    },
+    {
+      "id": "p1-052",
+      "word": "一首歌",
+      "jyutping": "jat1 sau2 go1",
+      "pinyin": "yì shǒu gē",
+      "category": "量詞／搭配",
+      "meaning": "量詞「首」用來數歌曲或詩",
+      "example": "我們在音樂課上學了一首歌。",
+      "answer": "首",
+      "radical": "首",
+      "strokes": 9,
+      "wrongCandidates": [
+        "條",
+        "張"
+      ],
+      "tip": "歌曲同詩用「首」：一首歌、一首詩。"
+    },
+    {
+      "id": "p1-053",
+      "word": "一本故事書",
+      "jyutping": "jat1 bun2 gu3 si6 syu1",
+      "pinyin": "yì běn gù shì shū",
+      "category": "量詞／搭配",
+      "meaning": "量詞「本」用來數書本、簿冊",
+      "example": "我在圖書館借了一本故事書。",
+      "answer": "本",
+      "radical": "木",
+      "strokes": 5,
+      "wrongCandidates": [
+        "條",
+        "雙"
+      ],
+      "tip": "書同簿用「本」：一本書、一本日記。"
+    },
+    {
+      "id": "p1-054",
+      "word": "一群小鳥",
+      "jyutping": "jat1 kwan4 siu2 niu5",
+      "pinyin": "yì qún xiǎo niǎo",
+      "category": "量詞／搭配",
+      "meaning": "量詞「群」用來數聚集埋一齊嘅人或動物",
+      "example": "天上一群小鳥向南飛去。",
+      "answer": "群",
+      "radical": "羊",
+      "strokes": 13,
+      "wrongCandidates": [
+        "張",
+        "本"
+      ],
+      "tip": "好多個聚埋一齊用「群」：一群人、一群小鳥、一群羊。"
+    },
+    {
+      "id": "p1-055",
+      "word": "三心兩意",
+      "jyutping": "saam1 sam1 loeng5 ji3",
+      "pinyin": "sān xīn liǎng yì",
+      "category": "成語／四字詞",
+      "meaning": "形容唔專心，諗嚟諗去決定唔到",
+      "example": "做功課時不要三心兩意。",
+      "answer": "三心兩意",
+      "tip": "又想呢樣、又想嗰樣，就係三心兩意。",
+      "antonym": "一心一意"
+    },
+    {
+      "id": "p1-056",
+      "word": "井井有條",
+      "jyutping": "zeng2 zeng2 jau5 tiu4",
+      "pinyin": "jǐng jǐng yǒu tiáo",
+      "category": "成語／四字詞",
+      "meaning": "形容排列或做事好有條理、好整齊",
+      "example": "姐姐把書櫃整理得井井有條。",
+      "answer": "井井有條",
+      "tip": "古代田地好似「井」字咁劃分得整整齊齊。",
+      "synonym": "有條不紊"
+    },
+    {
+      "id": "p1-057",
+      "word": "大驚小怪",
+      "jyutping": "daai6 ging1 siu2 gwaai3",
+      "pinyin": "dà jīng xiǎo guài",
+      "category": "成語／四字詞",
+      "meaning": "形容為咗小事而過分驚訝",
+      "example": "只是一陣小雨，不用大驚小怪。",
+      "answer": "大驚小怪",
+      "tip": "小小件事都大驚，即係反應過咗頭。"
+    },
+    {
+      "id": "p1-058",
+      "word": "自言自語",
+      "jyutping": "zi6 jin4 zi6 jyu5",
+      "pinyin": "zì yán zì yǔ",
+      "category": "成語／四字詞",
+      "meaning": "自己同自己講嘢",
+      "example": "弟弟一邊玩積木，一邊自言自語。",
+      "answer": "自言自語",
+      "tip": "「言」同「語」都係講嘢嘅意思。"
+    },
+    {
+      "id": "p1-059",
+      "word": "五顏六色",
+      "jyutping": "ng5 ngaan4 luk6 sik1",
+      "pinyin": "wǔ yán liù sè",
+      "category": "成語／四字詞",
+      "meaning": "形容顏色好多種，好繽紛",
+      "example": "花園裏開滿了五顏六色的花。",
+      "answer": "五顏六色",
+      "tip": "「顏」喺度解作顏色。",
+      "synonym": "五彩繽紛"
+    },
+    {
+      "id": "p1-060",
+      "word": "助人為樂",
+      "jyutping": "zo6 jan4 wai4 lok6",
+      "pinyin": "zhù rén wéi lè",
+      "category": "成語／四字詞",
+      "meaning": "以幫助別人作為快樂",
+      "example": "班長以助人為樂，常常替同學解答問題。",
+      "answer": "助人為樂",
+      "tip": "「樂」讀 lok6，解作快樂。"
+    },
+    {
+      "id": "p1-061",
+      "word": "悲傷",
+      "jyutping": "bei1 soeng1",
+      "pinyin": "bēi shāng",
+      "category": "近反義／辨析",
+      "meaning": "心裏面好難過",
+      "example": "小狗走失了，小女孩非常悲傷。",
+      "answer": "悲傷",
+      "synonym": "難過、傷心",
+      "antonym": "快樂、高興"
+    },
+    {
+      "id": "p1-062",
+      "word": "寒冷",
+      "jyutping": "hon4 laang5",
+      "pinyin": "hán lěng",
+      "category": "近反義／辨析",
+      "meaning": "天氣或環境好凍",
+      "example": "冬天的早晨十分寒冷。",
+      "answer": "寒冷",
+      "synonym": "冰冷、嚴寒",
+      "antonym": "炎熱、溫暖"
+    },
+    {
+      "id": "p1-063",
+      "word": "明亮",
+      "jyutping": "ming4 loeng6",
+      "pinyin": "míng liàng",
+      "category": "近反義／辨析",
+      "meaning": "光線充足，好光猛",
+      "example": "太陽出來了，房間變得十分明亮。",
+      "answer": "明亮",
+      "synonym": "光亮",
+      "antonym": "黑暗、昏暗",
+      "tip": "「明」由「日」同「月」組成，都係會發光嘅東西。"
+    },
+    {
+      "id": "p1-064",
+      "word": "開始",
+      "jyutping": "hoi1 ci2",
+      "pinyin": "kāi shǐ",
+      "category": "近反義／辨析",
+      "meaning": "由某個時間或動作起步",
+      "example": "鈴聲一響，比賽就開始了。",
+      "answer": "開始",
+      "synonym": "展開",
+      "antonym": "結束、停止"
+    },
+    {
+      "id": "p1-065",
+      "word": "陌生",
+      "jyutping": "mak6 sang1",
+      "pinyin": "mò shēng",
+      "category": "近反義／辨析",
+      "meaning": "唔熟悉、唔認識",
+      "example": "小狗看見陌生人，躲到主人身後。",
+      "answer": "陌生",
+      "synonym": "生疏",
+      "antonym": "熟悉、面善"
+    },
+    {
+      "id": "p1-066",
+      "word": "簡單",
+      "jyutping": "gaan2 daan1",
+      "pinyin": "jiǎn dān",
+      "category": "近反義／辨析",
+      "meaning": "容易明白或容易做",
+      "example": "這道題目很簡單，我一下子就答對了。",
+      "answer": "簡單",
+      "synonym": "容易",
+      "antonym": "困難、複雜"
+    },
+    {
+      "id": "p1-067",
+      "word": "飛流直下三千尺",
+      "jyutping": "fei1 lau4 zik6 haa6 saam1 cin1 cek3",
+      "pinyin": "fēi liú zhí xià sān qiān chǐ",
+      "category": "文言／詩詞",
+      "meaning": "瀑布好似一條長河由高處直衝落嚟",
+      "example": "飛流直下三千尺，疑是銀河落九天。",
+      "answer": "飛流",
+      "source": "李白《望廬山瀑布》",
+      "classicalNote": "「三千尺」係誇張講法，形容瀑布非常高。"
+    },
+    {
+      "id": "p1-068",
+      "word": "千山鳥飛絕",
+      "jyutping": "cin1 saan1 niu5 fei1 zyut6",
+      "pinyin": "qiān shān niǎo fēi jué",
+      "category": "文言／詩詞",
+      "meaning": "所有山上都見唔到一隻飛鳥",
+      "example": "千山鳥飛絕，萬徑人蹤滅。",
+      "answer": "絕",
+      "source": "柳宗元《江雪》",
+      "classicalNote": "「絕」解作消失、冇晒；「萬徑」指好多條小路。"
+    },
+    {
+      "id": "p1-069",
+      "word": "小荷才露尖尖角",
+      "jyutping": "siu2 ho4 coi4 lou6 zim1 zim1 gok3",
+      "pinyin": "xiǎo hé cái lù jiān jiān jiǎo",
+      "category": "文言／詩詞",
+      "meaning": "初生嘅荷葉啱啱露出尖尖嘅角",
+      "example": "小荷才露尖尖角，早有蜻蜓立上頭。",
+      "answer": "才",
+      "source": "楊萬里《小池》",
+      "classicalNote": "「才」解作剛剛；「上頭」解作上面。"
+    },
+    {
+      "id": "p1-070",
+      "word": "鋤禾日當午",
+      "jyutping": "co4 wo4 jat6 dong1 ng5",
+      "pinyin": "chú hé rì dāng wǔ",
+      "category": "文言／詩詞",
+      "meaning": "中午太陽猛烈時，農夫仲喺田度除草",
+      "example": "鋤禾日當午，汗滴禾下土。",
+      "answer": "當午",
+      "source": "李紳《憫農》",
+      "classicalNote": "「鋤禾」指喺禾田除草；「當午」解作正午。"
+    },
+    {
+      "id": "p1-071",
+      "word": "碧玉妝成一樹高",
+      "jyutping": "bik1 juk6 zong1 sing4 jat1 syu6 gou1",
+      "pinyin": "bì yù zhuāng chéng yí shù gāo",
+      "category": "文言／詩詞",
+      "meaning": "高高嘅柳樹好似用碧綠美玉裝飾成",
+      "example": "碧玉妝成一樹高，萬條垂下綠絲絛。",
+      "answer": "妝成",
+      "source": "賀知章《詠柳》",
+      "classicalNote": "「妝成」解作打扮、裝飾成；「綠絲絛」指柳樹垂落嚟嘅綠色枝條。"
+    },
+    {
+      "id": "p1-072",
+      "word": "兩個黃鸝鳴翠柳",
+      "jyutping": "loeng5 go3 wong4 lei4 ming4 ceoi3 lau5",
+      "pinyin": "liǎng gè huáng lí míng cuì liǔ",
+      "category": "文言／詩詞",
+      "meaning": "兩隻黃色嘅黃鸝喺翠綠柳樹上唱歌",
+      "example": "兩個黃鸝鳴翠柳，一行白鷺上青天。",
+      "answer": "鳴",
+      "source": "杜甫《絕句》",
+      "classicalNote": "「鳴」解作鳥叫；「翠」解作青綠色。"
     }
   ]
 }

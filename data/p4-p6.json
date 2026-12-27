@@ -473,6 +473,486 @@
       "answer": "因此",
       "synonym": "於是、故此",
       "tip": "代替口語重複用「所以」。"
+    },
+    {
+      "id": "p4-037",
+      "word": "辨別",
+      "jyutping": "bin6 bit6",
+      "pinyin": "biàn bié",
+      "category": "易錯字",
+      "meaning": "分辨事物之間嘅分別",
+      "example": "我們要學會辨別真假消息。",
+      "answer": "辨別",
+      "radical": "辛",
+      "strokes": 16,
+      "wrongCandidates": [
+        "辯別",
+        "辮別"
+      ],
+      "tip": "「辨」中間似一把刀，用刀分開，所以解分辨；「辯」中間係「言」，用言語爭論。"
+    },
+    {
+      "id": "p4-038",
+      "word": "辯論",
+      "jyutping": "bin6 leon6",
+      "pinyin": "biàn lùn",
+      "category": "易錯字",
+      "meaning": "雙方提出理由，爭論對錯",
+      "example": "兩組同學就環保問題進行辯論。",
+      "answer": "辯論",
+      "radical": "辛",
+      "strokes": 21,
+      "wrongCandidates": [
+        "辨論",
+        "辮論"
+      ],
+      "tip": "「辯」中間係「言」，代表開口爭論；「辨別」先用中間似刀嘅「辨」。"
+    },
+    {
+      "id": "p4-039",
+      "word": "煩躁",
+      "jyutping": "faan4 cou3",
+      "pinyin": "fán zào",
+      "category": "易錯字",
+      "meaning": "心情煩悶、坐立不安",
+      "example": "炎熱的天氣令他感到煩躁。",
+      "answer": "煩躁",
+      "radical": "足",
+      "strokes": 20,
+      "wrongCandidates": [
+        "煩燥",
+        "煩噪"
+      ],
+      "tip": "心情唔安用足字旁「躁」；空氣缺水用火字旁「燥」；嘈雜聲用口字旁「噪」。"
+    },
+    {
+      "id": "p4-040",
+      "word": "乾燥",
+      "jyutping": "gon1 cou3",
+      "pinyin": "gān zào",
+      "category": "易錯字",
+      "meaning": "缺少水分，好乾",
+      "example": "秋冬的空氣比較乾燥，要多喝水。",
+      "answer": "乾燥",
+      "radical": "火",
+      "strokes": 17,
+      "wrongCandidates": [
+        "乾躁",
+        "乾噪"
+      ],
+      "tip": "「燥」係火字旁，火會令物件變乾。"
+    },
+    {
+      "id": "p4-041",
+      "word": "鍛鍊",
+      "jyutping": "dyun3 lin6",
+      "pinyin": "duàn liàn",
+      "category": "易錯字",
+      "meaning": "透過運動或實踐增強體能同能力",
+      "example": "每天游泳可以鍛鍊身體。",
+      "answer": "鍛鍊",
+      "radical": "金",
+      "strokes": 17,
+      "wrongCandidates": [
+        "段鍊",
+        "鍛連"
+      ],
+      "tip": "「鍛」係金字旁，原指打鐵；「鍊」亦係金字旁。"
+    },
+    {
+      "id": "p4-042",
+      "word": "遵守",
+      "jyutping": "zeon1 sau2",
+      "pinyin": "zūn shǒu",
+      "category": "易錯字",
+      "meaning": "依照規定或承諾去做",
+      "example": "所有同學都要遵守校規。",
+      "answer": "遵守",
+      "radical": "辵",
+      "strokes": 16,
+      "wrongCandidates": [
+        "尊守",
+        "遵首"
+      ],
+      "tip": "「遵守」用「遵」，解作依照；尊敬別人先用「尊」。"
+    },
+    {
+      "id": "p4-043",
+      "word": "成績",
+      "jyutping": "sing4 zik1",
+      "pinyin": "chéng jī",
+      "category": "易錯字",
+      "meaning": "學習、工作或比賽所得嘅結果",
+      "example": "經過努力，他的測驗成績進步了。",
+      "answer": "成績",
+      "radical": "糸",
+      "strokes": 17,
+      "wrongCandidates": [
+        "成積",
+        "成責"
+      ],
+      "tip": "「績」係糸字旁，原指紡線，引申為累積出嚟嘅成果。"
+    },
+    {
+      "id": "p4-044",
+      "word": "即使",
+      "jyutping": "zik1 si2",
+      "pinyin": "jí shǐ",
+      "category": "易錯字",
+      "meaning": "表示假設或讓步，後面常接「也／還是」",
+      "example": "即使遇到困難，我們也不會放棄。",
+      "answer": "即使",
+      "radical": "卩",
+      "strokes": 7,
+      "wrongCandidates": [
+        "既使",
+        "即史"
+      ],
+      "tip": "「即使」= 就算；「既然」= 已經咁。唔好混淆「即」同「既」。"
+    },
+    {
+      "id": "p4-045",
+      "word": "毅力",
+      "jyutping": "ngai6 lik6",
+      "pinyin": "yì lì",
+      "category": "易錯字",
+      "meaning": "堅持到底、唔放棄嘅意志",
+      "example": "跑完長途賽需要很大的毅力。",
+      "answer": "毅力",
+      "radical": "殳",
+      "strokes": 15,
+      "wrongCandidates": [
+        "義力",
+        "毅立"
+      ],
+      "tip": "「毅」右邊係「殳」，唔好寫成「義」。"
+    },
+    {
+      "id": "p4-046",
+      "word": "耽誤",
+      "jyutping": "daam1 ng6",
+      "pinyin": "dān wù",
+      "category": "易錯字",
+      "meaning": "因拖延或阻礙而錯過時間、影響事情",
+      "example": "不要因為看電視而耽誤做功課。",
+      "answer": "耽誤",
+      "radical": "耳",
+      "strokes": 10,
+      "wrongCandidates": [
+        "擔誤",
+        "耽悟"
+      ],
+      "tip": "「耽」係耳字旁；「擔」係提手旁，用於擔負、擔心。"
+    },
+    {
+      "id": "p4-047",
+      "word": "畫龍點睛",
+      "jyutping": "waak6 lung4 dim2 zing1",
+      "pinyin": "huà lóng diǎn jīng",
+      "category": "成語／四字詞",
+      "meaning": "喺關鍵地方加上一句或一筆，令整體更出色",
+      "example": "文章結尾的一句話起了畫龍點睛的作用。",
+      "answer": "畫龍點睛",
+      "tip": "傳說畫師畫好龍後點上眼睛，龍就飛走了。"
+    },
+    {
+      "id": "p4-048",
+      "word": "對牛彈琴",
+      "jyutping": "deoi3 ngau4 taan4 kam4",
+      "pinyin": "duì niú tán qín",
+      "category": "成語／四字詞",
+      "meaning": "比喻對唔明白嘅人講道理，白費唇舌",
+      "example": "他完全不聽勸告，跟他說理簡直是對牛彈琴。",
+      "answer": "對牛彈琴",
+      "tip": "牛聽唔明琴聲，比喻講話冇揀啱對象。"
+    },
+    {
+      "id": "p4-049",
+      "word": "狐假虎威",
+      "jyutping": "wu4 gaa2 fu2 wai1",
+      "pinyin": "hú jiǎ hǔ wēi",
+      "category": "成語／四字詞",
+      "meaning": "比喻倚靠別人嘅勢力去欺壓人",
+      "example": "他仗着哥哥的名氣狐假虎威，欺負低年級同學。",
+      "answer": "狐假虎威",
+      "source": "《戰國策‧楚策》",
+      "tip": "「假」解作借助；呢個成語係貶義。"
+    },
+    {
+      "id": "p4-050",
+      "word": "精益求精",
+      "jyutping": "zing1 jik1 kau4 zing1",
+      "pinyin": "jīng yì qiú jīng",
+      "category": "成語／四字詞",
+      "meaning": "已經做得好好，仲要求更好",
+      "example": "他雖然得了獎，仍然精益求精地練習。",
+      "answer": "精益求精",
+      "tip": "「益」解作更加。"
+    },
+    {
+      "id": "p4-051",
+      "word": "異口同聲",
+      "jyutping": "ji6 hau2 tung4 sing1",
+      "pinyin": "yì kǒu tóng shēng",
+      "category": "成語／四字詞",
+      "meaning": "好多人講出同樣嘅說話",
+      "example": "大家異口同聲地說要去海邊。",
+      "answer": "異口同聲",
+      "tip": "「異口」指唔同人嘅口，「同聲」指講出一樣嘅話。",
+      "synonym": "眾口一詞"
+    },
+    {
+      "id": "p4-052",
+      "word": "恍然大悟",
+      "jyutping": "fong2 jin4 daai6 ng6",
+      "pinyin": "huǎng rán dà wù",
+      "category": "成語／四字詞",
+      "meaning": "突然完全明白過嚟",
+      "example": "聽了老師的解釋，我才恍然大悟。",
+      "answer": "恍然大悟",
+      "tip": "「恍」同「悟」都係心字旁，同內心明白有關。",
+      "synonym": "茅塞頓開"
+    },
+    {
+      "id": "p4-053",
+      "word": "持之以恆",
+      "jyutping": "ci4 zi1 ji5 hang4",
+      "pinyin": "chí zhī yǐ héng",
+      "category": "成語／四字詞",
+      "meaning": "有恆心地一直堅持落去",
+      "example": "學習語文要持之以恆，每天練習一點。",
+      "answer": "持之以恆",
+      "tip": "「恆」解作持久不變。",
+      "antonym": "半途而廢、虎頭蛇尾"
+    },
+    {
+      "id": "p4-054",
+      "word": "守口如瓶",
+      "jyutping": "sau2 hau2 jyu4 ping4",
+      "pinyin": "shǒu kǒu rú píng",
+      "category": "成語／四字詞",
+      "meaning": "嚴守秘密，唔會講出嚟",
+      "example": "關於生日會的驚喜，請大家守口如瓶。",
+      "answer": "守口如瓶",
+      "tip": "嘴巴閉得似密封嘅瓶一樣。",
+      "synonym": "隻字不提"
+    },
+    {
+      "id": "p4-055",
+      "word": "雪中送炭",
+      "jyutping": "syut3 zung1 sung3 taan3",
+      "pinyin": "xuě zhōng sòng tàn",
+      "category": "成語／四字詞",
+      "meaning": "喺別人困難時及時提供幫助",
+      "example": "我生病時，同學送來筆記，真是雪中送炭。",
+      "answer": "雪中送炭",
+      "tip": "對比：「雪中送炭」係困難時幫助；「錦上添花」係好上加好。"
+    },
+    {
+      "id": "p4-056",
+      "word": "目不轉睛",
+      "jyutping": "muk6 bat1 zyun2 zing1",
+      "pinyin": "mù bù zhuǎn jīng",
+      "category": "成語／四字詞",
+      "meaning": "集中精神望住，眼都唔眨",
+      "example": "弟弟目不轉睛地看着魔術師表演。",
+      "answer": "目不轉睛",
+      "tip": "「睛」係目字旁，指眼珠。",
+      "synonym": "聚精會神",
+      "wrongCandidates": [
+        "目不轉晴",
+        "目不轉精"
+      ]
+    },
+    {
+      "id": "p4-057",
+      "word": "樂",
+      "jyutping": "lok6 / ngok6",
+      "pinyin": "lè / yuè",
+      "category": "近反義／辨析",
+      "meaning": "讀 lok6 表「開心」；讀 ngok6 表「音樂」",
+      "example": "我們在音樂室裏練習唱歌。",
+      "answer": "音樂",
+      "tip": "多音字：lok6（快樂／樂觀）vs ngok6（音樂／樂隊）"
+    },
+    {
+      "id": "p4-058",
+      "word": "數",
+      "jyutping": "sou2 / sou3",
+      "pinyin": "shǔ / shù",
+      "category": "近反義／辨析",
+      "meaning": "計算數目，或者指數字、數量",
+      "example": "請你數一數盒子裏有多少顆糖。",
+      "answer": "數一數",
+      "tip": "多音字：sou2（數一數／數清楚）vs sou3（數字／數學）"
+    },
+    {
+      "id": "p4-059",
+      "word": "教",
+      "jyutping": "gaau1 / gaau3",
+      "pinyin": "jiāo / jiào",
+      "category": "近反義／辨析",
+      "meaning": "傳授知識，或者指教育、教導",
+      "example": "陳老師教書已經有十年了。",
+      "answer": "教書",
+      "tip": "多音字：gaau1（教書／教寫字）vs gaau3（教育／教師）"
+    },
+    {
+      "id": "p4-060",
+      "word": "讚美",
+      "jyutping": "zaan3 mei5",
+      "pinyin": "zàn měi",
+      "category": "近反義／辨析",
+      "meaning": "用說話稱讚人或事物嘅優點",
+      "example": "老師讚美她樂於助人的行為。",
+      "answer": "讚美",
+      "synonym": "稱讚、誇獎",
+      "antonym": "批評、責備"
+    },
+    {
+      "id": "p4-061",
+      "word": "擴大",
+      "jyutping": "kwok3 daai6",
+      "pinyin": "kuò dà",
+      "category": "近反義／辨析",
+      "meaning": "令範圍或規模變大",
+      "example": "學校決定擴大圖書館的面積。",
+      "answer": "擴大",
+      "synonym": "擴充、擴展",
+      "antonym": "縮小、縮減"
+    },
+    {
+      "id": "p4-062",
+      "word": "慷慨",
+      "jyutping": "hong2 koi3",
+      "pinyin": "kāng kǎi",
+      "category": "近反義／辨析",
+      "meaning": "願意付出金錢或物品幫助人，唔吝嗇",
+      "example": "他慷慨地把自己的圖書捐給學校。",
+      "answer": "慷慨",
+      "synonym": "大方",
+      "antonym": "吝嗇、小氣"
+    },
+    {
+      "id": "p4-063",
+      "word": "迅速",
+      "jyutping": "seon3 cuk1",
+      "pinyin": "xùn sù",
+      "category": "近反義／辨析",
+      "meaning": "速度好快",
+      "example": "消防員迅速趕到現場。",
+      "answer": "迅速",
+      "synonym": "快速、敏捷",
+      "antonym": "緩慢、遲緩"
+    },
+    {
+      "id": "p4-064",
+      "word": "固執",
+      "jyutping": "gu3 zap1",
+      "pinyin": "gù zhí",
+      "category": "近反義／辨析",
+      "meaning": "堅持自己嘅想法，唔肯改變",
+      "example": "他十分固執，不肯接受別人的建議。",
+      "answer": "固執",
+      "synonym": "頑固、執拗",
+      "antonym": "變通、隨和",
+      "tip": "「固執」多帶貶義；「堅持」可以係褒義，指堅守正確目標。"
+    },
+    {
+      "id": "p4-065",
+      "word": "停車坐愛楓林晚",
+      "jyutping": "ting4 ce1 zo6 oi3 fung1 lam4 maan5",
+      "pinyin": "tíng chē zuò ài fēng lín wǎn",
+      "category": "文言／詩詞",
+      "meaning": "停低車，係因為喜愛傍晚嘅楓林",
+      "example": "停車坐愛楓林晚，霜葉紅於二月花。",
+      "answer": "坐",
+      "source": "杜牧《山行》",
+      "classicalNote": "「坐」喺度解作「因為」，唔係坐低。"
+    },
+    {
+      "id": "p4-066",
+      "word": "獨在異鄉為異客",
+      "jyutping": "duk6 zoi6 ji6 hoeng1 wai4 ji6 haak3",
+      "pinyin": "dú zài yì xiāng wéi yì kè",
+      "category": "文言／詩詞",
+      "meaning": "自己一個人身處陌生地方做客人",
+      "example": "獨在異鄉為異客，每逢佳節倍思親。",
+      "answer": "異鄉",
+      "source": "王維《九月九日憶山東兄弟》",
+      "classicalNote": "「異鄉」指他鄉；「倍」解作更加。"
+    },
+    {
+      "id": "p4-067",
+      "word": "不識廬山真面目",
+      "jyutping": "bat1 sik1 lou4 saan1 zan1 min6 muk6",
+      "pinyin": "bù shí lú shān zhēn miàn mù",
+      "category": "文言／詩詞",
+      "meaning": "認唔清楚廬山真正嘅面貌",
+      "example": "不識廬山真面目，只緣身在此山中。",
+      "answer": "只緣",
+      "source": "蘇軾《題西林壁》",
+      "classicalNote": "「只緣」解作只因為；比喻身處局中，反而睇唔清全貌。"
+    },
+    {
+      "id": "p4-068",
+      "word": "春風又綠江南岸",
+      "jyutping": "ceon1 fung1 jau6 luk6 gong1 naam4 ngon6",
+      "pinyin": "chūn fēng yòu lǜ jiāng nán àn",
+      "category": "文言／詩詞",
+      "meaning": "春風吹嚟，令長江以南嘅岸邊又變綠",
+      "example": "春風又綠江南岸，明月何時照我還。",
+      "answer": "綠",
+      "source": "王安石《泊船瓜洲》",
+      "classicalNote": "「綠」喺度作動詞，解作使……變綠。"
+    },
+    {
+      "id": "p4-069",
+      "word": "然而",
+      "jyutping": "jin4 ji4",
+      "pinyin": "rán ér",
+      "category": "書面語",
+      "meaning": "但是、不過（表示轉折）",
+      "example": "天氣十分寒冷，然而運動員仍然堅持練習。",
+      "answer": "然而",
+      "synonym": "但是、可是",
+      "tip": "代替口語「不過」、「但係」。"
+    },
+    {
+      "id": "p4-070",
+      "word": "於是",
+      "jyutping": "jyu1 si6",
+      "pinyin": "yú shì",
+      "category": "書面語",
+      "meaning": "表示後一件事承接前一件事發生",
+      "example": "天色漸暗，於是我們收拾東西回家。",
+      "answer": "於是",
+      "synonym": "因此、便",
+      "tip": "「於是」多用於敘述事情先後發生。"
+    },
+    {
+      "id": "p4-071",
+      "word": "儘管",
+      "jyutping": "zeon2 gun2",
+      "pinyin": "jǐn guǎn",
+      "category": "書面語",
+      "meaning": "即使、雖然（表示讓步）",
+      "example": "儘管路途遙遠，他還是準時到達。",
+      "answer": "儘管",
+      "synonym": "雖然、即使",
+      "tip": "句式：儘管……，還是／仍然……。"
+    },
+    {
+      "id": "p4-072",
+      "word": "逐漸",
+      "jyutping": "zuk6 zim6",
+      "pinyin": "zhú jiàn",
+      "category": "書面語",
+      "meaning": "一步一步慢慢咁變化",
+      "example": "春天到了，天氣逐漸回暖。",
+      "answer": "逐漸",
+      "synonym": "漸漸、逐步",
+      "tip": "口語「慢慢」喺書面語可以用「逐漸」。"
     }
   ]
 }
