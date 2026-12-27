@@ -1,0 +1,525 @@
+{
+  "level": "p1-p3",
+  "label": "初小",
+  "subtitle": "小一至小三（P1–P3）易錯字・量詞・基礎成語與古詩",
+  "updated": "2026-12-27",
+  "words": [
+    {
+      "id": "p1-001",
+      "word": "再",
+      "jyutping": "zoi3",
+      "pinyin": "zài",
+      "category": "易錯字",
+      "meaning": "表示動作重複或先後（又一次、然後）",
+      "example": "我先做完功課，再落樓打波。",
+      "answer": "再",
+      "radical": "冂",
+      "strokes": 6,
+      "wrongCandidates": [
+        "在",
+        "左"
+      ],
+      "tip": "「再」表先後或重複，如「再見」、「再試一次」；「在」表位置或正在做。"
+    },
+    {
+      "id": "p1-002",
+      "word": "在",
+      "jyutping": "zoi6",
+      "pinyin": "zài",
+      "category": "易錯字",
+      "meaning": "表示所在位置，或者正在進行",
+      "example": "爸爸現正在廚房煮晚餐。",
+      "answer": "在",
+      "radical": "土",
+      "strokes": 6,
+      "wrongCandidates": [
+        "再",
+        "存"
+      ],
+      "tip": "記法：「在」有「土」字，代表企喺某個地方。"
+    },
+    {
+      "id": "p1-003",
+      "word": "已經",
+      "jyutping": "ji5 ging1",
+      "pinyin": "yǐ jīng",
+      "category": "易錯字",
+      "meaning": "表示事情早於現在完成",
+      "example": "天空已經黑了，我們回家吧。",
+      "answer": "已經",
+      "radical": "己",
+      "strokes": 3,
+      "wrongCandidates": [
+        "己經",
+        "已徑"
+      ],
+      "tip": "「已」左邊開口出咗半截；「己」全開口，解作自己。"
+    },
+    {
+      "id": "p1-004",
+      "word": "自己",
+      "jyutping": "zi6 gei2",
+      "pinyin": "zì jǐ",
+      "category": "易錯字",
+      "meaning": "指本人、自身",
+      "example": "小學生要學會自己執拾書包。",
+      "answer": "自己",
+      "radical": "己",
+      "strokes": 3,
+      "wrongCandidates": [
+        "自已",
+        "自巳"
+      ],
+      "tip": "記口訣：「己」開口對自己，「已」半封已經做完。"
+    },
+    {
+      "id": "p1-005",
+      "word": "整齊",
+      "jyutping": "zing2 cai4",
+      "pinyin": "zhěng qí",
+      "category": "易錯字",
+      "meaning": "排列有秩序，唔凌亂",
+      "example": "妹妹把課本放得很整齊。",
+      "answer": "整齊",
+      "radical": "齊",
+      "strokes": 14,
+      "wrongCandidates": [
+        "正齊",
+        "整濟"
+      ],
+      "tip": "注意「齊」字上面是「文」加左右兩邊撇捺，下面勿漏短橫。"
+    },
+    {
+      "id": "p1-006",
+      "word": "照顧",
+      "jyutping": "ziu3 gu3",
+      "pinyin": "zhào gù",
+      "category": "易錯字",
+      "meaning": "細心關懷同照料別人",
+      "example": "哥哥每天幫忙照顧小貓。",
+      "answer": "照顧",
+      "radical": "頁",
+      "strokes": 21,
+      "wrongCandidates": [
+        "照固",
+        "昭顧"
+      ],
+      "tip": "「顧」右邊是「頁」（與頭、看有關），意思係回頭看顧。"
+    },
+    {
+      "id": "p1-007",
+      "word": "勇敢",
+      "jyutping": "jung5 gam2",
+      "pinyin": "yǒng gǎn",
+      "category": "易錯字",
+      "meaning": "唔怕困難或者危險",
+      "example": "他勇敢地向老師承認錯了。",
+      "answer": "勇敢",
+      "radical": "力／攴",
+      "strokes": 9,
+      "wrongCandidates": [
+        "勇感",
+        "湧敢"
+      ],
+      "tip": "「敢」不是「感」；有勇氣去做用「敢」，心入面感受用「感」。"
+    },
+    {
+      "id": "p1-008",
+      "word": "謝謝",
+      "jyutping": "ze6 ze6",
+      "pinyin": "xiè xie",
+      "category": "易錯字",
+      "meaning": "對別人的幫助表示感謝",
+      "example": "收到禮物後，要記得說謝謝。",
+      "answer": "謝謝",
+      "radical": "言",
+      "strokes": 17,
+      "wrongCandidates": [
+        "射射",
+        "謝射"
+      ],
+      "tip": "「謝」左邊係言字旁，因為要講出嚟多謝人。"
+    },
+    {
+      "id": "p1-009",
+      "word": "誠實",
+      "jyutping": "sing4 sat6",
+      "pinyin": "chéng shí",
+      "category": "易錯字",
+      "meaning": "言行真心，唔講大話",
+      "example": "做個誠實的孩子，大家都信任你。",
+      "answer": "誠實",
+      "radical": "言",
+      "strokes": 13,
+      "wrongCandidates": [
+        "城實",
+        "成實"
+      ],
+      "tip": "「誠」係言字旁，代表講真話；「城」先係城市。"
+    },
+    {
+      "id": "p1-010",
+      "word": "準備",
+      "jyutping": "zeon2 bei6",
+      "pinyin": "zhǔn bèi",
+      "category": "易錯字",
+      "meaning": "事前預備好",
+      "example": "我們要為明天的測驗做好準備。",
+      "answer": "準備",
+      "radical": "水",
+      "strokes": 13,
+      "wrongCandidates": [
+        "準借",
+        "准倍"
+      ],
+      "tip": "「準」左邊係三點水「氵」，中間右上係「隼」字嘅「隹」，下面係「十」。"
+    },
+    {
+      "id": "p1-011",
+      "word": "一匹馬",
+      "jyutping": "jat1 pat1 maa5",
+      "pinyin": "yì pǐ mǎ",
+      "category": "量詞／搭配",
+      "meaning": "量詞「匹」用來數馬（或布）",
+      "example": "草原上有一匹馬正在奔跑。",
+      "answer": "匹",
+      "radical": "匚",
+      "strokes": 4,
+      "wrongCandidates": [
+        "隻",
+        "條"
+      ],
+      "tip": "數馬用「匹」；數牛用「頭」；數狗貓多用「隻」。"
+    },
+    {
+      "id": "p1-012",
+      "word": "一艘船",
+      "jyutping": "jat1 sau1 syun4",
+      "pinyin": "yì sōu chuán",
+      "category": "量詞／搭配",
+      "meaning": "量詞「艘」用來數較大隻的船",
+      "example": "維多利亞港有一艘船慢慢駛過。",
+      "answer": "艘",
+      "radical": "舟",
+      "strokes": 16,
+      "wrongCandidates": [
+        "架",
+        "隻"
+      ],
+      "tip": "大船用「艘」（舟部）；細艇或飛機用「隻／架」。"
+    },
+    {
+      "id": "p1-013",
+      "word": "一頂帽",
+      "jyutping": "jat1 deng2 mou6",
+      "pinyin": "yì dǐng mào",
+      "category": "量詞／搭配",
+      "meaning": "量詞「頂」用來數帽、轎或帳篷",
+      "example": "晴天出街最好戴上這一頂帽。",
+      "answer": "頂",
+      "radical": "頁",
+      "strokes": 11,
+      "wrongCandidates": [
+        "件",
+        "條"
+      ],
+      "tip": "數帽用「頂」，因為帽戴喺頭「頂」上！"
+    },
+    {
+      "id": "p1-014",
+      "word": "一盞燈",
+      "jyutping": "jat1 zaan2 dang1",
+      "pinyin": "yì zhǎn dēng",
+      "category": "量詞／搭配",
+      "meaning": "量詞「盞」用來數燈",
+      "example": "書枱上面亮着一盞燈。",
+      "answer": "盞",
+      "radical": "皿",
+      "strokes": 13,
+      "wrongCandidates": [
+        "支",
+        "把"
+      ],
+      "tip": "「盞」下面係「皿」（盛器），古時油燈裝喺小皿度。"
+    },
+    {
+      "id": "p1-015",
+      "word": "一束花",
+      "jyutping": "jat1 cuk1 faa1",
+      "pinyin": "yì shù huā",
+      "category": "量詞／搭配",
+      "meaning": "量詞「束」用來數紥起一紮的物件",
+      "example": "媽媽生日，我們送她一束花。",
+      "answer": "束",
+      "radical": "木",
+      "strokes": 7,
+      "wrongCandidates": [
+        "枝",
+        "朵"
+      ],
+      "tip": "一朵花（單個）、一枝花（連莖）、一束花（成紮）。"
+    },
+    {
+      "id": "p1-016",
+      "word": "一輛車",
+      "jyutping": "jat1 loeng2 ce1",
+      "pinyin": "yì liàng chē",
+      "category": "量詞／搭配",
+      "meaning": "量詞「輛」用來數有轆的車",
+      "example": "馬路邊停了一輛車。",
+      "answer": "輛",
+      "radical": "車",
+      "strokes": 15,
+      "wrongCandidates": [
+        "台",
+        "張"
+      ],
+      "tip": "「輛」係車部，常用於汽車、單車、巴士。"
+    },
+    {
+      "id": "p1-017",
+      "word": "一棟樓",
+      "jyutping": "jat1 dung6 lau4",
+      "pinyin": "yì dòng lóu",
+      "category": "量詞／搭配",
+      "meaning": "量詞「棟」用來數成棟的房屋或大廈",
+      "example": "學校對面建好了一棟樓。",
+      "answer": "棟",
+      "radical": "木",
+      "strokes": 12,
+      "wrongCandidates": [
+        "間",
+        "個"
+      ],
+      "tip": "成棟大廈用「棟／幢」；一個單位或房用「間」。"
+    },
+    {
+      "id": "p1-018",
+      "word": "一陣風",
+      "jyutping": "jat1 zan6 fung1",
+      "pinyin": "yì zhèn fēng",
+      "category": "量詞／搭配",
+      "meaning": "量詞「陣」表示短暫出現的自然現象或動作",
+      "example": "窗外吹來一陣風，非常涼快。",
+      "answer": "陣",
+      "radical": "阜",
+      "strokes": 10,
+      "wrongCandidates": [
+        "條",
+        "隻"
+      ],
+      "tip": "常配：一陣風、一陣雨、一陣笑聲。"
+    },
+    {
+      "id": "p1-019",
+      "word": "守株待兔",
+      "jyutping": "sau2 zyu1 doi6 tou3",
+      "pinyin": "shǒu zhū dài tù",
+      "category": "成語／四字詞",
+      "meaning": "比喻唔肯主動努力，只係死等好運氣",
+      "example": "我們不能像農夫一樣守株待兔，要主動溫習。",
+      "answer": "守株待兔",
+      "tip": "出自《韓非子》：宋國農夫見兔仔撞樹死，就坐喺樹頭等。"
+    },
+    {
+      "id": "p1-020",
+      "word": "畫蛇添足",
+      "jyutping": "waak6 se4 tim1 zuk1",
+      "pinyin": "huà shé tiān zú",
+      "category": "成語／四字詞",
+      "meaning": "比喻多此一舉，反而搞砸咗件事",
+      "example": "這篇文章已經很好，再加空話反而是畫蛇添足。",
+      "answer": "畫蛇添足",
+      "tip": "蛇本來冇腳，畫咗腳反而唔似蛇。"
+    },
+    {
+      "id": "p1-021",
+      "word": "一心一意",
+      "jyutping": "jat1 sam1 jat1 ji3",
+      "pinyin": "yì xīn yí yì",
+      "category": "成語／四字詞",
+      "meaning": "形容非常專心，唔會分心",
+      "example": "他一心一意地練習寫毛筆字。",
+      "answer": "一心一意",
+      "antonym": "三心兩意"
+    },
+    {
+      "id": "p1-022",
+      "word": "七嘴八舌",
+      "jyutping": "cat1 zeoi2 baat3 sit3",
+      "pinyin": "qī zuǐ bā shé",
+      "category": "成語／四字詞",
+      "meaning": "形容好多人同時爭住講嘢，好吵鬧",
+      "example": "同學們七嘴八舌地討論旅行地點。",
+      "answer": "七嘴八舌",
+      "synonym": "議論紛紛"
+    },
+    {
+      "id": "p1-023",
+      "word": "快快樂樂",
+      "jyutping": "faai3 faai3 lok6 lok6",
+      "pinyin": "kuài kuài lè lè",
+      "category": "成語／四字詞",
+      "meaning": "非常開心（AABB 疊詞）",
+      "example": "一家人快快樂樂地度過週末。",
+      "answer": "快快樂樂",
+      "tip": "同類結構：整整齊齊、乾乾淨淨、開開心心。"
+    },
+    {
+      "id": "p1-024",
+      "word": "尊師重道",
+      "jyutping": "zyun1 si1 zung6 dou6",
+      "pinyin": "zūn shī zhòng dào",
+      "category": "成語／四字詞",
+      "meaning": "尊敬老師，重視老師教導的道理",
+      "example": "在學校裏，我們應該尊師重道。",
+      "answer": "尊師重道",
+      "tip": "「尊」下面係「寸」，唔好少寫一橫。"
+    },
+    {
+      "id": "p1-025",
+      "word": "勤奮",
+      "jyutping": "kan4 fan5",
+      "pinyin": "qín fèn",
+      "category": "近反義／辨析",
+      "meaning": "做嘢、讀書好努力，唔偷懶",
+      "example": "她是一個勤奮的學生，每天都準時交功課。",
+      "answer": "勤奮",
+      "synonym": "努力、勤勞",
+      "antonym": "懶惰",
+      "tip": "「奮」下面係「田」字。"
+    },
+    {
+      "id": "p1-026",
+      "word": "寬闊",
+      "jyutping": "fun1 fut3",
+      "pinyin": "kuān kuò",
+      "category": "近反義／辨析",
+      "meaning": "面積或距離好大、好闊",
+      "example": "這條新開的馬路非常寬闊。",
+      "answer": "寬闊",
+      "synonym": "遼闊、廣闊",
+      "antonym": "狹窄"
+    },
+    {
+      "id": "p1-027",
+      "word": "安靜",
+      "jyutping": "on1 zing6",
+      "pinyin": "ān jìng",
+      "category": "近反義／辨析",
+      "meaning": "冇嘈雜聲，環境靜謐",
+      "example": "進入圖書館後，請保持安靜。",
+      "answer": "安靜",
+      "synonym": "寧靜",
+      "antonym": "吵鬧、喧嘩"
+    },
+    {
+      "id": "p1-028",
+      "word": "危險",
+      "jyutping": "ngai4 him2",
+      "pinyin": "wēi xiǎn",
+      "category": "近反義／辨析",
+      "meaning": "有可能發生傷害或意外",
+      "example": "在馬路上追逐十分危險。",
+      "answer": "危險",
+      "synonym": "險惡",
+      "antonym": "安全"
+    },
+    {
+      "id": "p1-029",
+      "word": "謙虛",
+      "jyutping": "him1 heoi1",
+      "pinyin": "qiān xū",
+      "category": "近反義／辨析",
+      "meaning": "唔自大，肯接受別人意見",
+      "example": "他拿了冠軍仍然很謙虛。",
+      "answer": "謙虛",
+      "synonym": "虛心",
+      "antonym": "驕傲"
+    },
+    {
+      "id": "p1-030",
+      "word": "愛惜",
+      "jyutping": "oi3 sik1",
+      "pinyin": "ài xī",
+      "category": "近反義／辨析",
+      "meaning": "珍惜並細心保護",
+      "example": "我們要愛惜公物，不要隨便塗鴉。",
+      "answer": "愛惜",
+      "synonym": "珍惜、愛護",
+      "antonym": "浪費、糟蹋"
+    },
+    {
+      "id": "p1-031",
+      "word": "春眠不覺曉",
+      "jyutping": "ceon1 min4 bat1 gok3 hiu2",
+      "pinyin": "chūn mián bù jué xiǎo",
+      "category": "文言／詩詞",
+      "meaning": "春天瞓得好甜，唔覺天已經光咗",
+      "example": "春眠不覺曉，處處聞啼鳥。",
+      "answer": "曉",
+      "source": "孟浩然《春曉》",
+      "classicalNote": "「曉」解作天剛亮、拂曉。"
+    },
+    {
+      "id": "p1-032",
+      "word": "更上一層樓",
+      "jyutping": "gang3 soeng5 jat1 cang4 lau4",
+      "pinyin": "gèng shàng yì céng lóu",
+      "category": "文言／詩詞",
+      "meaning": "想睇得更遠，就要再行高一層",
+      "example": "欲窮千里目，更上一層樓。",
+      "answer": "更上",
+      "source": "王之渙《登鸛鵲樓》",
+      "classicalNote": "現常用來鼓勵別人繼續進步。"
+    },
+    {
+      "id": "p1-033",
+      "word": "白毛浮綠水",
+      "jyutping": "baak6 mou4 fau4 luk6 seoi2",
+      "pinyin": "bái máo fú lǜ shuǐ",
+      "category": "文言／詩詞",
+      "meaning": "雪白的鵝毛浮喺碧綠的水面上",
+      "example": "白毛浮綠水，紅掌撥清波。",
+      "answer": "浮",
+      "source": "駱賓王《詠鵝》",
+      "classicalNote": "描寫色彩對比鮮明：白毛、綠水、紅掌、清波。"
+    },
+    {
+      "id": "p1-034",
+      "word": "粒粒皆辛苦",
+      "jyutping": "lap1 lap1 gaai1 san1 fu2",
+      "pinyin": "lì lì jiē xīn kǔ",
+      "category": "文言／詩詞",
+      "meaning": "碗入面每一粒米都係農夫辛苦種出嚟",
+      "example": "誰知盤中餐，粒粒皆辛苦。",
+      "answer": "皆",
+      "source": "李紳《憫農》",
+      "classicalNote": "「皆」係文言常見字，解作「全部、都」。"
+    },
+    {
+      "id": "p1-035",
+      "word": "低頭思故鄉",
+      "jyutping": "dai1 tau4 si1 gu3 hoeng1",
+      "pinyin": "dī tóu sī gù xiāng",
+      "category": "文言／詩詞",
+      "meaning": "望完月光後低頭掛住遠方屋企",
+      "example": "舉頭望明月，低頭思故鄉。",
+      "answer": "思",
+      "source": "李白《靜夜思》",
+      "classicalNote": "「思」解作思念、掛念。"
+    },
+    {
+      "id": "p1-036",
+      "word": "慈母手中線",
+      "jyutping": "ci4 mou5 sau2 zung1 sin3",
+      "pinyin": "cí mǔ shǒu zhōng xiàn",
+      "category": "文言／詩詞",
+      "meaning": "慈祥媽媽手上面嘅針線，表達母愛",
+      "example": "慈母手中線，遊子身上衣。",
+      "answer": "慈",
+      "source": "孟郊《遊子吟》",
+      "classicalNote": "「遊子」指離開家鄉遠行嘅仔女。"
+    }
+  ]
+}

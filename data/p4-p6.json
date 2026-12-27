@@ -1,0 +1,478 @@
+{
+  "level": "p4-p6",
+  "label": "高小",
+  "subtitle": "小四至小六（P4–P6）錯別字・成語・多音字與書面語",
+  "updated": "2026-12-27",
+  "words": [
+    {
+      "id": "p4-001",
+      "word": "畢竟",
+      "jyutping": "bit1 ging2",
+      "pinyin": "bì jìng",
+      "category": "易錯字",
+      "meaning": "到底、終歸（追根究柢後的結論）",
+      "example": "他畢竟年紀還小，我們多包容一點。",
+      "answer": "畢竟",
+      "radical": "田",
+      "strokes": 11,
+      "wrongCandidates": [
+        "必竟",
+        "畢境"
+      ],
+      "tip": "「畢」解作完結，如「畢業」；唔好錯寫「必」。"
+    },
+    {
+      "id": "p4-002",
+      "word": "必須",
+      "jyutping": "bit1 seoi1",
+      "pinyin": "bì xū",
+      "category": "易錯字",
+      "meaning": "表示事理上一定需要（後多接動詞）",
+      "example": "過馬路時，我們必須遵守交通燈號。",
+      "answer": "必須",
+      "radical": "頁",
+      "strokes": 12,
+      "wrongCandidates": [
+        "必需",
+        "必預"
+      ],
+      "tip": "「必須」＋動詞（必須去做）；「必需」＋名詞（必需品）。"
+    },
+    {
+      "id": "p4-003",
+      "word": "必需",
+      "jyutping": "bit1 seoi1",
+      "pinyin": "bì xū",
+      "category": "易錯字",
+      "meaning": "一定要有，唔可以缺少嘅（後多接名詞）",
+      "example": "空氣和水是人類生存的必需品。",
+      "answer": "必需",
+      "radical": "雨",
+      "strokes": 14,
+      "wrongCandidates": [
+        "必須",
+        "必輸"
+      ],
+      "tip": "記法：「需」係雨字頭，似水咁唔少得（生活必需品）。"
+    },
+    {
+      "id": "p4-004",
+      "word": "竟然",
+      "jyutping": "ging2 jin4",
+      "pinyin": "jìng rán",
+      "category": "易錯字",
+      "meaning": "表示出乎意料之外",
+      "example": "天氣預報說會放晴，下午竟然下起大雨。",
+      "answer": "竟然",
+      "radical": "立",
+      "strokes": 11,
+      "wrongCandidates": [
+        "既然",
+        "競然"
+      ],
+      "tip": "「竟然」= 估唔到；「既然」= 已經咁（配「就」字用）。"
+    },
+    {
+      "id": "p4-005",
+      "word": "既然",
+      "jyutping": "gei3 jin4",
+      "pinyin": "jì rán",
+      "category": "易錯字",
+      "meaning": "既然已經咁（常配「就／便／那麼」）",
+      "example": "既然大家同意了，我們就立即動身吧。",
+      "answer": "既然",
+      "radical": "无",
+      "strokes": 11,
+      "wrongCandidates": [
+        "竟然",
+        "即然"
+      ],
+      "tip": "記句式：「既然……，就……」。"
+    },
+    {
+      "id": "p4-006",
+      "word": "應該",
+      "jyutping": "jing1 goi1",
+      "pinyin": "yīng gāi",
+      "category": "易錯字",
+      "meaning": "表示理所當然要咁做",
+      "example": "我們應該尊重每個人的不同意見。",
+      "answer": "應該",
+      "radical": "言",
+      "strokes": 13,
+      "wrongCandidates": [
+        "因該",
+        "應核"
+      ],
+      "tip": "廣東話／普通話都常將「應」誤寫成「因」或「應該」寫錯「核」。"
+    },
+    {
+      "id": "p4-007",
+      "word": "影響",
+      "jyutping": "jing2 hoeng2",
+      "pinyin": "yǐng xiǎng",
+      "category": "易錯字",
+      "meaning": "對人或事物產生作用或改變",
+      "example": "睡眠不足會嚴重影響上課專注力。",
+      "answer": "影響",
+      "radical": "音",
+      "strokes": 20,
+      "wrongCandidates": [
+        "影嚮",
+        "景響"
+      ],
+      "tip": "「響」有「音」字（回響）；「嚮」解作嚮往。"
+    },
+    {
+      "id": "p4-008",
+      "word": "觀察",
+      "jyutping": "gun1 caat3",
+      "pinyin": "guān chá",
+      "category": "易錯字",
+      "meaning": "細心睇清楚事物嘅變化同特點",
+      "example": "科學家每天觀察植物生長的情況。",
+      "answer": "觀察",
+      "radical": "宀",
+      "strokes": 14,
+      "wrongCandidates": [
+        "觀查",
+        "權察"
+      ],
+      "tip": "細心看查證用寶蓋頭「察」；簡單問查用「查」。"
+    },
+    {
+      "id": "p4-009",
+      "word": "鼓勵",
+      "jyutping": "gu2 lai6",
+      "pinyin": "gǔ lì",
+      "category": "易錯字",
+      "meaning": "激發別人嘅勇氣同信心",
+      "example": "老師一番鼓勵令我重拾自信。",
+      "answer": "鼓勵",
+      "radical": "力",
+      "strokes": 17,
+      "wrongCandidates": [
+        "鼓厲",
+        "股勵"
+      ],
+      "tip": "「勵」有「力」字，代表俾力量人向前衝。"
+    },
+    {
+      "id": "p4-010",
+      "word": "立即",
+      "jyutping": "lap6 zik1",
+      "pinyin": "lì jí",
+      "category": "易錯字",
+      "meaning": "即刻、馬上",
+      "example": "聽到火警鐘響起，大家立即有序離開。",
+      "answer": "立即",
+      "radical": "卩",
+      "strokes": 7,
+      "wrongCandidates": [
+        "立既",
+        "立節"
+      ],
+      "tip": "「即」左窄右短（單耳旁卩）；「既」右邊係「无」。"
+    },
+    {
+      "id": "p4-011",
+      "word": "溫故知新",
+      "jyutping": "wan1 gu3 zi1 san1",
+      "pinyin": "wēn gù zhī xīn",
+      "category": "成語／四字詞",
+      "meaning": "重溫學過嘅知識，從而得到新嘅體會",
+      "example": "考試前要溫故知新，才能把課題融會貫通。",
+      "answer": "溫故知新",
+      "source": "《論語‧為政》",
+      "tip": "「故」指舊知識。"
+    },
+    {
+      "id": "p4-012",
+      "word": "拔苗助長",
+      "jyutping": "bat6 miu4 zo6 zoeng2",
+      "pinyin": "bá miáo zhù zhǎng",
+      "category": "成語／四字詞",
+      "meaning": "比喻違反規律急於求成，反而壞事",
+      "example": "學習要按部就班，不可拔苗助長。",
+      "answer": "拔苗助長",
+      "tip": "亦作「揠苗助長」，出自《孟子》。"
+    },
+    {
+      "id": "p4-013",
+      "word": "掩耳盜鈴",
+      "jyutping": "jim2 ji5 dou6 ling4",
+      "pinyin": "yǎn ěr dào líng",
+      "category": "成語／四字詞",
+      "meaning": "比喻自己呃自己，以為遮掩就冇人知",
+      "example": "犯了錯還想隱藏，根本是掩耳盜鈴。",
+      "answer": "掩耳盜鈴",
+      "tip": "遮住自己對耳仔去偷鐘，別人照樣聽得到。"
+    },
+    {
+      "id": "p4-014",
+      "word": "亡羊補牢",
+      "jyutping": "mong4 joeng4 bou2 lou4",
+      "pinyin": "wáng yáng bǔ láo",
+      "category": "成語／四字詞",
+      "meaning": "出錯後及時補救，為時未晚",
+      "example": "發現溫習方法有問題便馬上改，亡羊補牢還來得及。",
+      "answer": "亡羊補牢",
+      "classicalNote": "「亡」解作遺失；「牢」指羊圈。"
+    },
+    {
+      "id": "p4-015",
+      "word": "塞翁失馬",
+      "jyutping": "coi3 jung1 sat1 maa5",
+      "pinyin": "sài wēng shī mǎ",
+      "category": "成語／四字詞",
+      "meaning": "壞事喺特定條件下可能變成好事",
+      "example": "落選了反而多了時間準備比賽，真是塞翁失馬。",
+      "answer": "塞翁失馬",
+      "tip": "注意粵音「塞」讀 coi3（邊塞），普通話讀 sài。"
+    },
+    {
+      "id": "p4-016",
+      "word": "一舉兩得",
+      "jyutping": "jat1 geoi2 loeng5 dak1",
+      "pinyin": "yì jǔ liǎng dé",
+      "category": "成語／四字詞",
+      "meaning": "做一件事同時得到兩種好處",
+      "example": "踏單車返學既環保又鍛鍊身體，真是一舉兩得。",
+      "answer": "一舉兩得",
+      "synonym": "一石二鳥"
+    },
+    {
+      "id": "p4-017",
+      "word": "半途而廢",
+      "jyutping": "bun3 tou4 ji4 fai3",
+      "pinyin": "bàn tú ér fèi",
+      "category": "成語／四字詞",
+      "meaning": "做嘢做到一半就放棄",
+      "example": "學樂器必須堅持，切忌半途而廢。",
+      "answer": "半途而廢",
+      "antonym": "堅持不懈、持之以恆"
+    },
+    {
+      "id": "p4-018",
+      "word": "井底之蛙",
+      "jyutping": "zeng2 dai2 zi1 waa1",
+      "pinyin": "jǐng dǐ zhī wā",
+      "category": "成語／四字詞",
+      "meaning": "比喻見識非常淺陋狹窄嘅人",
+      "example": "多閱讀不同書籍，才不會變成井底之蛙。",
+      "answer": "井底之蛙",
+      "synonym": "坐井觀天"
+    },
+    {
+      "id": "p4-019",
+      "word": "胸有成竹",
+      "jyutping": "hung1 jau5 sing4 zuk1",
+      "pinyin": "xiōng yǒu chéng zhú",
+      "category": "成語／四字詞",
+      "meaning": "做事之前已經有周詳計劃同把握",
+      "example": "他演講前準備充足，站在台上胸有成竹。",
+      "answer": "胸有成竹",
+      "tip": "原指北宋文同畫竹前，竹嘅模樣早已印喺心入面。"
+    },
+    {
+      "id": "p4-020",
+      "word": "循序漸進",
+      "jyutping": "ceon4 zeoi6 zim6 zeon3",
+      "pinyin": "xún xù jiàn jìn",
+      "category": "成語／四字詞",
+      "meaning": "跟住次序一步步慢慢推進",
+      "example": "背生字應循序漸進，每天記十個已很不錯。",
+      "answer": "循序漸進",
+      "synonym": "按部就班"
+    },
+    {
+      "id": "p4-021",
+      "word": "重",
+      "jyutping": "cung4 / zung6",
+      "pinyin": "chóng / zhòng",
+      "category": "近反義／辨析",
+      "meaning": "讀 cung4 表「再／疊」；讀 zung6 表「分量大／要緊」",
+      "example": "請把這段重要筆記重新抄寫一遍。",
+      "answer": "重新",
+      "tip": "多音字：cung4（重新／重複）vs zung6（重要／重量）"
+    },
+    {
+      "id": "p4-022",
+      "word": "長",
+      "jyutping": "coeng4 / zoeng2",
+      "pinyin": "cháng / zhǎng",
+      "category": "近反義／辨析",
+      "meaning": "讀 coeng4 表距離／時間久；讀 zoeng2 表生長／排行大",
+      "example": "春天的雨水讓小樹苗慢慢長高。",
+      "answer": "長高",
+      "tip": "多音字：coeng4（長短／長城）vs zoeng2（長高／校長）"
+    },
+    {
+      "id": "p4-023",
+      "word": "行",
+      "jyutping": "haang4 / hong4",
+      "pinyin": "xíng / háng",
+      "category": "近反義／辨析",
+      "meaning": "讀 haang4 表走路／可以；讀 hong4 表行列／行業",
+      "example": "我和媽媽走到街角那間銀行排隊。",
+      "answer": "銀行",
+      "tip": "多音字：haang4（行路／進行）vs hong4（銀行／行列）"
+    },
+    {
+      "id": "p4-024",
+      "word": "鼓舞",
+      "jyutping": "gu2 mou5",
+      "pinyin": "gǔ wǔ",
+      "category": "近反義／辨析",
+      "meaning": "令別人感到興奮、有鬥志",
+      "example": "隊長的發言大大鼓舞了全隊士氣。",
+      "answer": "鼓舞",
+      "synonym": "激勵、振奮",
+      "antonym": "打擊、沮喪"
+    },
+    {
+      "id": "p4-025",
+      "word": "珍惜",
+      "jyutping": "zan1 sik1",
+      "pinyin": "zhēn xī",
+      "category": "近反義／辨析",
+      "meaning": "睇重寶貴嘅事物並好好善待",
+      "example": "我們應珍惜與家人相處的時光。",
+      "answer": "珍惜",
+      "synonym": "珍重、愛惜",
+      "antonym": "浪費、忽視"
+    },
+    {
+      "id": "p4-026",
+      "word": "改善",
+      "jyutping": "goi2 sin6",
+      "pinyin": "gǎi shàn",
+      "category": "近反義／辨析",
+      "meaning": "將原本唔夠好嘅情況變得更好",
+      "example": "社區增設回收箱，大大改善了環境。",
+      "answer": "改善",
+      "synonym": "改進、改良",
+      "antonym": "惡化"
+    },
+    {
+      "id": "p4-027",
+      "word": "複雜",
+      "jyutping": "fuk1 zaap6",
+      "pinyin": "fù zá",
+      "category": "近反義／辨析",
+      "meaning": "包含好多部分或層次，唔簡單",
+      "example": "這道數學題的步驟相當複雜。",
+      "answer": "複雜",
+      "synonym": "繁複",
+      "antonym": "簡單"
+    },
+    {
+      "id": "p4-028",
+      "word": "節省",
+      "jyutping": "zit3 saang2",
+      "pinyin": "jié shěng",
+      "category": "近反義／辨析",
+      "meaning": "盡量少用金錢、時間或資源",
+      "example": "乘搭港鐵比搭的士更能節省開支。",
+      "answer": "節省",
+      "synonym": "節約、節儉",
+      "antonym": "浪費、揮霍"
+    },
+    {
+      "id": "p4-029",
+      "word": "野火燒不盡",
+      "jyutping": "je5 fo2 siu1 bat1 zeon6",
+      "pinyin": "yě huǒ shāo bú jìn",
+      "category": "文言／詩詞",
+      "meaning": "形容小草生命力頑強，春風一吹又再生",
+      "example": "野火燒不盡，春風吹又生。",
+      "answer": "盡",
+      "source": "白居易《賦得古原草送別》",
+      "classicalNote": "「盡」解作完全、徹底。"
+    },
+    {
+      "id": "p4-030",
+      "word": "隨風潛入夜",
+      "jyutping": "ceoi4 fung1 cim4 jap6 je6",
+      "pinyin": "suí fēng qián rù yè",
+      "category": "文言／詩詞",
+      "meaning": "春雨靜悄悄跟住微風喺夜晚降落",
+      "example": "隨風潛入夜，潤物細無聲。",
+      "answer": "潛",
+      "source": "杜甫《春夜喜雨》",
+      "classicalNote": "「潛」解作暗中、悄悄地。"
+    },
+    {
+      "id": "p4-031",
+      "word": "千里江陵一日還",
+      "jyutping": "cin1 lei5 gong1 ling4 jat1 jat6 waan4",
+      "pinyin": "qiān lǐ jiāng líng yí rì huán",
+      "category": "文言／詩詞",
+      "meaning": "形容水流湍急，坐船行得極快",
+      "example": "千里江陵一日還，兩岸猿聲啼不住。",
+      "answer": "還",
+      "source": "李白《早發白帝城》",
+      "classicalNote": "「還」讀 waan4，解作返回。"
+    },
+    {
+      "id": "p4-032",
+      "word": "孤帆遠影碧空盡",
+      "jyutping": "gu1 faan4 jyun5 jing2 bik1 hung1 zeon6",
+      "pinyin": "gū fān yuǎn yǐng bì kōng jìn",
+      "category": "文言／詩詞",
+      "meaning": "朋友隻船越飄越遠，消失喺藍天盡頭",
+      "example": "孤帆遠影碧空盡，唯見長江天際流。",
+      "answer": "唯見",
+      "source": "李白《黃鶴樓送孟浩然之廣陵》",
+      "classicalNote": "「唯」解作只、僅僅。"
+    },
+    {
+      "id": "p4-033",
+      "word": "盼望",
+      "jyutping": "paan3 mong6",
+      "pinyin": "pàn wàng",
+      "category": "書面語",
+      "meaning": "殷切地期待",
+      "example": "同學們都盼望學校旅行早日來臨。",
+      "answer": "盼望",
+      "synonym": "期待、期望",
+      "tip": "口語「好想快啲」書面語可用「盼望」。"
+    },
+    {
+      "id": "p4-034",
+      "word": "倘若",
+      "jyutping": "tong2 joek6",
+      "pinyin": "tǎng ruò",
+      "category": "書面語",
+      "meaning": "如果、假如",
+      "example": "倘若明天下雨，戶外比賽將會改期。",
+      "answer": "倘若",
+      "synonym": "假如、若是",
+      "tip": "書面語條件連接詞，比「如果」更具文采。"
+    },
+    {
+      "id": "p4-035",
+      "word": "不僅",
+      "jyutping": "bat1 gan2",
+      "pinyin": "bù jǐn",
+      "category": "書面語",
+      "meaning": "唔止（常配「而且／還／更」）",
+      "example": "閱讀不僅能增加知識，更能拓闊視野。",
+      "answer": "不僅",
+      "synonym": "不但、不單",
+      "tip": "句式：不僅……，更……。"
+    },
+    {
+      "id": "p4-036",
+      "word": "因此",
+      "jyutping": "jan1 ci2",
+      "pinyin": "yīn cǐ",
+      "category": "書面語",
+      "meaning": "因為咁、所以",
+      "example": "他每天堅持跑步，因此身體非常健壯。",
+      "answer": "因此",
+      "synonym": "於是、故此",
+      "tip": "代替口語重複用「所以」。"
+    }
+  ]
+}

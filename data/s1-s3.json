@@ -1,0 +1,473 @@
+{
+  "level": "s1-s3",
+  "label": "初中",
+  "subtitle": "中一至中三（S1–S3）成語辨析・文言虛實詞與書面語",
+  "updated": "2026-12-27",
+  "words": [
+    {
+      "id": "s1-001",
+      "word": "震撼",
+      "jyutping": "zan3 ham6",
+      "pinyin": "zhèn hàn",
+      "category": "易錯字",
+      "meaning": "內心受到強烈震動或衝擊",
+      "example": "這部紀錄片的畫面令人深感震撼。",
+      "answer": "震撼",
+      "radical": "手",
+      "strokes": 16,
+      "wrongCandidates": [
+        "震憾",
+        "振憾"
+      ],
+      "tip": "「撼」係提手旁（搖撼）；「憾」係豎心旁（遺憾）。"
+    },
+    {
+      "id": "s1-002",
+      "word": "遺憾",
+      "jyutping": "wai4 ham6",
+      "pinyin": "yí hàn",
+      "category": "易錯字",
+      "meaning": "感到可惜、唔圓滿嘅心情",
+      "example": "未能出席隊友的告別賽，他感到非常遺憾。",
+      "answer": "遺憾",
+      "radical": "心",
+      "strokes": 16,
+      "wrongCandidates": [
+        "遺撼",
+        "遺堪"
+      ],
+      "tip": "心情可惜用豎心旁「憾」；搖動衝擊用提手旁「撼」。"
+    },
+    {
+      "id": "s1-003",
+      "word": "部署",
+      "jyutping": "bou6 cyu5",
+      "pinyin": "bù shǔ",
+      "category": "易錯字",
+      "meaning": "周密安排人力或計劃",
+      "example": "天文台已為颱風來襲做好防風部署。",
+      "answer": "部署",
+      "radical": "網",
+      "strokes": 13,
+      "wrongCandidates": [
+        "佈署",
+        "部暑"
+      ],
+      "tip": "「署」上面係「罒」（署理／部署）；「暑」上面係「日」（暑假）。"
+    },
+    {
+      "id": "s1-004",
+      "word": "一籌莫展",
+      "jyutping": "jat1 cau4 mok6 zin2",
+      "pinyin": "yì chóu mò zhǎn",
+      "category": "易錯字",
+      "meaning": "一點辦法都諗唔到",
+      "example": "面對突如其來的系統故障，眾人一籌莫展。",
+      "answer": "一籌莫展",
+      "wrongCandidates": [
+        "一愁莫展",
+        "一籌末展"
+      ],
+      "tip": "「籌」係竹部（計策、籌碼），唔係憂愁嘅「愁」。"
+    },
+    {
+      "id": "s1-005",
+      "word": "迫不及待",
+      "jyutping": "bik1 bat1 kap6 doi6",
+      "pinyin": "pò bù jí dài",
+      "category": "易錯字",
+      "meaning": "急切到唔可以再等落去",
+      "example": "大家迫不及待想拆開生日禮物。",
+      "answer": "迫不及待",
+      "wrongCandidates": [
+        "迫不急待",
+        "迫不及代"
+      ],
+      "tip": "「及」解作來得及（急到等唔切），勿寫作「急」。"
+    },
+    {
+      "id": "s1-006",
+      "word": "再接再厲",
+      "jyutping": "zoi3 zip3 zoi3 lai6",
+      "pinyin": "zài jiē zài lì",
+      "category": "易錯字",
+      "meaning": "繼續努力、越做越起勁",
+      "example": "比賽雖有小失誤，希望同學再接再厲。",
+      "answer": "再接再厲",
+      "wrongCandidates": [
+        "再接再勵",
+        "在接再厲"
+      ],
+      "tip": "「厲」原指磨刀石（磨勵鬥志），標準寫法用「厲」唔係「勵」。"
+    },
+    {
+      "id": "s1-007",
+      "word": "走投無路",
+      "jyutping": "zau2 tau4 mou4 lou6",
+      "pinyin": "zǒu tóu wú lù",
+      "category": "易錯字",
+      "meaning": "陷入絕境，冇地方可去／冇計可施",
+      "example": "歹徒被警員包圍，已走投無路。",
+      "answer": "走投無路",
+      "wrongCandidates": [
+        "走頭無路",
+        "走投亡路"
+      ],
+      "tip": "「投」解作投奔、投靠；記住「無處投靠」所以寫「投」。"
+    },
+    {
+      "id": "s1-008",
+      "word": "安詳",
+      "jyutping": "on1 coeng4",
+      "pinyin": "ān xiáng",
+      "category": "易錯字",
+      "meaning": "神態平靜、從容鎮定",
+      "example": "老人躺在椅子上，面容十分安詳。",
+      "answer": "安詳",
+      "wrongCandidates": [
+        "安祥",
+        "安翔"
+      ],
+      "tip": "「安詳」用言字旁「詳」；「吉祥／祥和」先用示字旁「祥」。"
+    },
+    {
+      "id": "s1-009",
+      "word": "負荊請罪",
+      "jyutping": "fu6 ging1 cing2 zeoi6",
+      "pinyin": "fù jīng qǐng zuì",
+      "category": "成語／四字詞",
+      "meaning": "主動承認錯誤，誠心向對方道歉",
+      "example": "他知道自己誤會了好友，便登門負荊請罪。",
+      "answer": "負荊請罪",
+      "source": "《史記‧廉頗藺相如列傳》",
+      "tip": "「負」= 背負；「荊」= 荊條，代表任對方責罰。"
+    },
+    {
+      "id": "s1-010",
+      "word": "刻舟求劍",
+      "jyutping": "hak1 zau1 kau4 gim3",
+      "pinyin": "kè zhōu qiú jiàn",
+      "category": "成語／四字詞",
+      "meaning": "拘泥僵化，唔識隨客觀情況變化變通",
+      "example": "科技日新月異，若沿用舊方法無異於刻舟求劍。",
+      "answer": "刻舟求劍",
+      "source": "《呂氏春秋》"
+    },
+    {
+      "id": "s1-011",
+      "word": "破釜沉舟",
+      "jyutping": "po3 fu2 cam4 zau1",
+      "pinyin": "pò fǔ chén zhōu",
+      "category": "成語／四字詞",
+      "meaning": "下定決心，唔留後路，奮戰到底",
+      "example": "他辭去高薪工作創業，抱著破釜沉舟的決心。",
+      "answer": "破釜沉舟",
+      "source": "《史記‧項羽本紀》",
+      "classicalNote": "「釜」指煮食嘅鐵鍋。"
+    },
+    {
+      "id": "s1-012",
+      "word": "水落石出",
+      "jyutping": "seoi2 lok6 sek6 ceot1",
+      "pinyin": "shuǐ luò shí chū",
+      "category": "成語／四字詞",
+      "meaning": "比喻事情真相終於大白",
+      "example": "經過調查後，這宗失竊案終於水落石出。",
+      "answer": "水落石出",
+      "source": "歐陽修《醉翁亭記》"
+    },
+    {
+      "id": "s1-013",
+      "word": "舉一反三",
+      "jyutping": "geoi2 jat1 faan2 saam1",
+      "pinyin": "jǔ yī fǎn sān",
+      "category": "成語／四字詞",
+      "meaning": "從一件事推論出其他同類事情，領悟力強",
+      "example": "掌握了字根規律，就能在學習上舉一反三。",
+      "answer": "舉一反三",
+      "source": "《論語‧述而》"
+    },
+    {
+      "id": "s1-014",
+      "word": "相輔相成",
+      "jyutping": "soeng1 fu6 soeng1 sing4",
+      "pinyin": "xiāng fǔ xiāng chéng",
+      "category": "成語／四字詞",
+      "meaning": "兩件事互相配合、互相幫助而達成效果",
+      "example": "讀書與實踐相輔相成，缺一不可。",
+      "answer": "相輔相成",
+      "synonym": "相得益彰"
+    },
+    {
+      "id": "s1-015",
+      "word": "之",
+      "jyutping": "zi1",
+      "pinyin": "zhī",
+      "category": "文言／詩詞",
+      "meaning": "可解作「的」（結構助詞），或者「他／她／它」（代詞）",
+      "example": "學而時習之，不亦說乎？",
+      "answer": "之",
+      "source": "《論語‧學而》",
+      "classicalNote": "「學而時習之」之 = 代指所學知識；「赤子之心」之 = 的。",
+      "tip": "文言常見虛詞：解作「的」或「他／她／它／這」。"
+    },
+    {
+      "id": "s1-016",
+      "word": "而",
+      "jyutping": "ji4",
+      "pinyin": "ér",
+      "category": "文言／詩詞",
+      "meaning": "可表並列（又、而且），或表轉折（卻、但是）",
+      "example": "溫故而知新，可以為師矣。",
+      "answer": "而",
+      "source": "《論語‧為政》",
+      "classicalNote": "表轉折例：「出淤泥而不染」＝從淤泥長出卻唔受污染。"
+    },
+    {
+      "id": "s1-017",
+      "word": "以",
+      "jyutping": "ji5",
+      "pinyin": "yǐ",
+      "category": "文言／詩詞",
+      "meaning": "常見意思：用、憑藉、因為、為了",
+      "example": "不以物喜，不以己悲。",
+      "answer": "以",
+      "source": "范仲淹《岳陽樓記》",
+      "classicalNote": "此句「以」解作「因為」：唔因為外物或自己得失而喜悲。"
+    },
+    {
+      "id": "s1-018",
+      "word": "於",
+      "jyutping": "jyu1",
+      "pinyin": "yú",
+      "category": "文言／詩詞",
+      "meaning": "可解作「在」、「到」、「比」、「被」、「向」",
+      "example": "青，取之於藍，而青於藍。",
+      "answer": "於",
+      "source": "《荀子‧勸學》",
+      "classicalNote": "前一個「於」= 從；後一個「於」= 比。"
+    },
+    {
+      "id": "s1-019",
+      "word": "乃",
+      "jyutping": "naai5",
+      "pinyin": "nǎi",
+      "category": "文言／詩詞",
+      "meaning": "常見解作「於是／就」、「竟然」或「是」",
+      "example": "問今是何世，乃不知有漢，無論魏晉。",
+      "answer": "乃",
+      "source": "陶淵明《桃花源記》",
+      "classicalNote": "此處「乃」解作「竟然」。"
+    },
+    {
+      "id": "s1-020",
+      "word": "疾",
+      "jyutping": "zat6",
+      "pinyin": "jí",
+      "category": "文言／詩詞",
+      "meaning": "古文除咗解「病」，亦常解作「快速」或「痛恨」",
+      "example": "順風而呼，聲非加疾也，而聞者彰。",
+      "answer": "疾",
+      "source": "《荀子‧勸學》",
+      "classicalNote": "此句「疾」解作聲音洪亮急促／猛烈；「彰」＝清楚。"
+    },
+    {
+      "id": "s1-021",
+      "word": "兵",
+      "jyutping": "bing1",
+      "pinyin": "bīng",
+      "category": "文言／詩詞",
+      "meaning": "古漢語多指「兵器」或「戰爭」，唔止士兵",
+      "example": "收天下之兵，聚之咸陽。",
+      "answer": "兵",
+      "source": "賈誼《過秦論》",
+      "classicalNote": "古今異義：「棄甲曳兵」嘅「兵」亦係兵器。"
+    },
+    {
+      "id": "s1-022",
+      "word": "走",
+      "jyutping": "zau2",
+      "pinyin": "zǒu",
+      "category": "文言／詩詞",
+      "meaning": "文言「走」多解作「奔跑」（慢行先叫「行」）",
+      "example": "兩兔傍地走，安能辨我是雄雌？",
+      "answer": "走",
+      "source": "《木蘭詩》",
+      "classicalNote": "古今異義：成語「走馬看花」、「奔走相告」仍保留跑嘅意思。"
+    },
+    {
+      "id": "s1-023",
+      "word": "湯",
+      "jyutping": "tong1",
+      "pinyin": "tāng",
+      "category": "文言／詩詞",
+      "meaning": "古漢語「湯」指「滾水、熱水」",
+      "example": "日初出滄滄涼涼，及其日中如探湯。",
+      "answer": "湯",
+      "source": "《列子‧湯問》",
+      "classicalNote": "古今異義：「赴湯蹈火」＝跳入滾水、踏入火海。"
+    },
+    {
+      "id": "s1-024",
+      "word": "說",
+      "jyutping": "jyut6",
+      "pinyin": "yuè",
+      "category": "文言／詩詞",
+      "meaning": "通「悅」，高興、喜悅",
+      "example": "學而時習之，不亦說乎？",
+      "answer": "說",
+      "source": "《論語‧學而》",
+      "classicalNote": "讀音要注意：粵音讀 jyut6，普通話讀 yuè。"
+    },
+    {
+      "id": "s1-025",
+      "word": "亡",
+      "jyutping": "mong4",
+      "pinyin": "wáng",
+      "category": "文言／詩詞",
+      "meaning": "除「死亡」外，古文常解「遺失／逃跑」",
+      "example": "暮而果大亡其財。",
+      "answer": "亡",
+      "source": "《韓非子‧說難》",
+      "classicalNote": "成語「亡羊補牢」都係「遺失」嘅意思。"
+    },
+    {
+      "id": "s1-026",
+      "word": "絕",
+      "jyutping": "zyut6",
+      "pinyin": "jué",
+      "category": "文言／詩詞",
+      "meaning": "可解作「斷絕」、「極其」，或「橫渡」",
+      "example": "空谷傳響，哀轉久絕。",
+      "answer": "絕",
+      "source": "酈道元《三峽》",
+      "classicalNote": "「絕巘多生怪柏」嘅「絕」則解作極高、極陡。"
+    },
+    {
+      "id": "s1-027",
+      "word": "釐清",
+      "jyutping": "lei4 cing1",
+      "pinyin": "lí qīng",
+      "category": "書面語",
+      "meaning": "整理清楚，消除誤會或模糊",
+      "example": "發言人召開記者會，以釐清外界對政策的誤解。",
+      "answer": "釐清",
+      "synonym": "澄清、弄清",
+      "wrongCandidates": [
+        "離清",
+        "麗清"
+      ],
+      "tip": "「釐清」多配觀點、界線、概念。"
+    },
+    {
+      "id": "s1-028",
+      "word": "衡量",
+      "jyutping": "hang4 loeng4",
+      "pinyin": "héng liáng",
+      "category": "書面語",
+      "meaning": "比較、估量得失輕重",
+      "example": "做決定前必須衡量利弊與風險。",
+      "answer": "衡量",
+      "synonym": "權衡、評估"
+    },
+    {
+      "id": "s1-029",
+      "word": "促使",
+      "jyutping": "cuk1 si2",
+      "pinyin": "cù shǐ",
+      "category": "書面語",
+      "meaning": "推動事情向某方向發展",
+      "example": "網上教學普及，促使學校改善資訊科技設備。",
+      "answer": "促使",
+      "synonym": "推動、引致"
+    },
+    {
+      "id": "s1-030",
+      "word": "彰顯",
+      "jyutping": "zoeng1 hin2",
+      "pinyin": "zhāng xiǎn",
+      "category": "書面語",
+      "meaning": "鮮明地表現出嚟",
+      "example": "義工的無私奉獻彰顯了社區的關愛精神。",
+      "answer": "彰顯",
+      "synonym": "體現、展現"
+    },
+    {
+      "id": "s1-031",
+      "word": "隱患",
+      "jyutping": "jan2 waan6",
+      "pinyin": "yǐn huàn",
+      "category": "書面語",
+      "meaning": "潛伏住暫未爆發嘅問題或危險",
+      "example": "工程人員定期檢查電線，防止安全隱患。",
+      "answer": "隱患",
+      "synonym": "危機、隱憂"
+    },
+    {
+      "id": "s1-032",
+      "word": "不可或缺",
+      "jyutping": "bat1 ho2 waat6 kyut3",
+      "pinyin": "bù kě huò quē",
+      "category": "書面語",
+      "meaning": "非常重要，絕對唔可以缺少",
+      "example": "團隊精神是贏得比賽不可或缺的因素。",
+      "answer": "不可或缺",
+      "synonym": "舉足輕重",
+      "tip": "注意「或」解作稍微、一絲。"
+    },
+    {
+      "id": "s1-033",
+      "word": "瀏覽",
+      "jyutping": "lau4 laam5",
+      "pinyin": "liú lǎn",
+      "category": "近反義／辨析",
+      "meaning": "大致快速睇過（書籍、網頁等）",
+      "example": "閒暇時我喜歡瀏覽科學雜誌。",
+      "answer": "瀏覽",
+      "wrongCandidates": [
+        "流覽",
+        "瀏懶"
+      ],
+      "tip": "對照：「瀏覽」= 粗略快看；「細讀」= 深入研讀。"
+    },
+    {
+      "id": "s1-034",
+      "word": "斟酌",
+      "jyutping": "zam1 zoek3",
+      "pinyin": "zhēn zhuó",
+      "category": "近反義／辨析",
+      "meaning": "仔細考慮、反覆推敲",
+      "example": "寫議論文時，每一個論據都需要仔細斟酌。",
+      "answer": "斟酌",
+      "synonym": "推敲、揣摩",
+      "tip": "「斟」解倒酒，「酌」解飲酒，引申細細品味衡量。"
+    },
+    {
+      "id": "s1-035",
+      "word": "蔓延",
+      "jyutping": "maan4 jin4",
+      "pinyin": "màn yán",
+      "category": "近反義／辨析",
+      "meaning": "好似蔓草咁不斷向外擴展",
+      "example": "假消息在網上迅速蔓延，令人防不勝防。",
+      "answer": "蔓延",
+      "wrongCandidates": [
+        "漫延",
+        "曼延"
+      ],
+      "tip": "「蔓」係草部（擴散伸展）；「漫」多指水滿溢出（彌漫／漫長）。"
+    },
+    {
+      "id": "s1-036",
+      "word": "豁達",
+      "jyutping": "kut3 daat6",
+      "pinyin": "huò dá",
+      "category": "近反義／辨析",
+      "meaning": "胸襟開闊，看得開唔計較",
+      "example": "面對一時得失，保持豁達心態最為重要。",
+      "answer": "豁達",
+      "synonym": "開朗、大度",
+      "antonym": "狹隘、計較"
+    }
+  ]
+}
