@@ -24,7 +24,8 @@
     phoneticMode: "both", // both | yue | cmn | none
     rate: 0.92,
     showMeaning: true,
-    showExample: true
+    showExample: true,
+    fontSize: "lg"
   };
 
   function loadStore(k, fb) {
@@ -472,7 +473,7 @@
               <div class="card-accent-bar" aria-hidden="true"></div>
               <div class="card-top">
                 <span class="pos-badge">${esc(w.category)}</span>
-                <button type="button" class="mini-btn" style="height:26px;font-size:11.5px;" data-jump-writer="${esc(w.word)}" data-card-control>✎ 練筆順 →</button>
+                <button type="button" class="mini-btn" style="min-height:30px;font-size:0.78rem;" data-jump-writer="${esc(w.word)}" data-card-control>✎ 練筆順 →</button>
               </div>
             </div>
             <div class="back-sections">
@@ -578,7 +579,7 @@
         ${resumeIdx >= 0 || isSeq ? `<button type="button" class="mini-btn" id="btn-seq-restart">從頭開始</button>` : ""}
         <button type="button" class="mini-btn tog-meaning${showMeaning ? " active" : ""}" id="btn-tog-m">${showMeaning ? "解釋：開" : "解釋：遮"}</button>
         <button type="button" class="mini-btn tog-example${showExample ? " active" : ""}" id="btn-tog-e">${showExample ? "例句：開" : "例句：關"}</button>
-        <span style="margin-left:auto;font-size:11.5px;color:var(--muted);">${state.prefs.voiceLang === "yue" ? "廣東話" : "普通話"}</span>
+        <span style="margin-left:auto;font-size:0.78rem;color:var(--muted);">${state.prefs.voiceLang === "yue" ? "廣東話" : "普通話"}</span>
         <p class="read-bar-note">每詞清楚分開「字詞／解釋／例句／貼士」；按「由此」即由該詞開始連讀，按「筆順」直接描紅練習。</p>
       </div>
       ${words.length === 0 ? `<div class="empty-state">呢個分類暫時未有生字。</div>` : `
@@ -618,7 +619,7 @@
                         <span class="sec-tag sec-tag-ex" style="margin-bottom:3px;">${w.source ? "原文" : "例句"}</span>
                         <p class="vi-ex-txt">${esc(w.example)}</p>
                       </div>
-                      <button type="button" class="speak-btn speak-seal" style="height:26px;padding:0 8px;font-size:11px;" data-speak-id="le:${esc(w.id)}" data-speak-text="${esc(w.example)}" data-idle-label="讀句">🔊 讀句</button>
+                      <button type="button" class="speak-btn speak-seal" style="min-height:30px;padding:3px 10px;font-size:0.78rem;" data-speak-id="le:${esc(w.id)}" data-speak-text="${esc(w.example)}" data-idle-label="讀句">🔊 讀句</button>
                     </div>
                     ${w.source ? `<p class="vi-ex-src">出處：${esc(w.source)}</p>` : ""}
                   </div>
@@ -780,6 +781,11 @@
   // ------------------------------------------------------------
   function syncUI() {
     document.documentElement.setAttribute("data-stage", state.prefs.level);
+    const fsize = state.prefs.fontSize || "lg";
+    document.documentElement.setAttribute("data-font", fsize);
+    const fBtn = document.getElementById("btn-font-cycle");
+    if (fBtn) fBtn.textContent = fsize === "md" ? "字：中" : fsize === "xl" ? "字：特大" : "字：大";
+    document.querySelectorAll("[data-fsize]").forEach((b) => b.setAttribute("aria-pressed", String(b.getAttribute("data-fsize") === fsize)));
     document.querySelectorAll(".level-pill").forEach((b) => {
       b.setAttribute("aria-pressed", String(b.getAttribute("data-level") === state.prefs.level));
     });
@@ -852,6 +858,21 @@
     document.querySelectorAll("[data-rate]").forEach((b) => {
       b.onclick = () => { state.prefs.rate = Number(b.getAttribute("data-rate")) || 0.92; saveStore(KEYS.prefs, state.prefs); syncUI(); };
     });
+    document.querySelectorAll("[data-fsize]").forEach((b) => {
+      b.onclick = () => { state.prefs.fontSize = b.getAttribute("data-fsize") || "lg"; saveStore(KEYS.prefs, state.prefs); syncUI(); };
+    });
+    const fontCycleBtn = document.getElementById("btn-font-cycle");
+    if (fontCycleBtn) {
+      fontCycleBtn.onclick = () => {
+        const order = ["lg", "xl", "md"];
+        const cur = state.prefs.fontSize || "lg";
+        const next = order[(order.indexOf(cur) + 1) % order.length];
+        state.prefs.fontSize = next;
+        saveStore(KEYS.prefs, state.prefs);
+        syncUI();
+        toast(next === "xl" ? "已轉做「特大」字體" : next === "md" ? "已轉做「標準」字體" : "已轉做「大字」字體");
+      };
+    }
 
     document.getElementById("btn-sync").onclick = () => loadAllData(true);
     document.getElementById("import-file").onchange = async (e) => {

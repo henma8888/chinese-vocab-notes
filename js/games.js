@@ -257,7 +257,7 @@
           ${!r.answered ? `
             <div style="margin-top:8px;display:flex;justify-content:space-between;align-items:center;">
               <button type="button" class="mini-btn" id="f-hint">${r.hint ? `提示：${E.esc(hintStr)}` : "顯示首字提示"}</button>
-              <span style="font-size:12px;color:var(--muted);">共 ${ansLen} 字</span>
+              <span style="font-size:0.8rem;color:var(--muted);">共 ${ansLen} 字</span>
             </div>
           ` : ""}
         `}
@@ -561,7 +561,7 @@
         </div>
         <div class="${isW2M ? "gp-box-en" : "gp-box-zh"}">
           <span class="sec-tag ${isW2M ? "sec-tag-word" : "sec-tag-zh"}" style="margin-bottom:4px;">${isW2M ? E.esc(q.target.category) : "解釋"}</span>
-          <p class="game-prompt-big" style="${isW2M ? "" : "font-size:19px;font-family:var(--font-sans);"}">${E.esc(isW2M ? q.target.word : shortMeaning(q.target.meaning))}</p>
+          <p class="game-prompt-big" style="${isW2M ? "" : "font-size:1.18rem;font-family:var(--font-sans);"}">${E.esc(isW2M ? q.target.word : shortMeaning(q.target.meaning))}</p>
           ${isW2M && q.target.source ? `<p class="game-prompt-sub">出處：${E.esc(q.target.source)}</p>` : ""}
           ${isW2M ? `<button type="button" class="speak-btn" id="q-sp" style="margin-top:8px;">🔊 讀音</button>` : ""}
         </div>

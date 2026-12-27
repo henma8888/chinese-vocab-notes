@@ -179,7 +179,7 @@
       <div class="dict-stage">
         <div class="block-meaning" style="margin:0;">
           <span class="sec-tag sec-tag-zh">默書聽寫模式</span>
-          <p style="margin:4px 0 0;font-size:13.5px;line-height:1.5;color:var(--body);">
+          <p style="margin:4px 0 0;font-size:0.92rem;line-height:1.5;color:var(--body);">
             自動隱藏字詞，只讀出讀音同例句。可以喺紙上寫完再揭曉核對，或者直接用下面螢幕草稿板試寫！
           </p>
         </div>
@@ -232,7 +232,7 @@
           目前朗讀語言：<strong>${langLabel}</strong>（可於右上角「管理」切換）。如遇到瀏覽器讀錯個別文言音，揭曉時可對照粵拼／拼音。
         </p>
 
-        <button type="button" class="btn-primary" id="d-start" style="min-height:46px;font-size:15.5px;">▶ 開始默書</button>
+        <button type="button" class="btn-primary" id="d-start" style="min-height:46px;font-size:1rem;">▶ 開始默書</button>
       </div>
     `;
 
@@ -294,7 +294,7 @@
             </div>
             <div class="block-meaning">
               <span class="sec-tag sec-tag-zh">解釋</span>
-              <p class="card-meaning" style="font-size:16px;">${E.esc(item.meaning)}</p>
+              <p class="card-meaning" style="font-size:1.08rem;">${E.esc(item.meaning)}</p>
             </div>
             ${item.example ? `
               <div class="block-example">
@@ -315,7 +315,7 @@
         ${ds.showPad ? `
           <div class="dict-pad-wrap">
             <div style="width:100%;display:flex;justify-content:space-between;align-items:center;">
-              <span style="font-size:12px;color:var(--muted);font-weight:600;">手寫草稿板（核對自己寫嘅字）</span>
+              <span style="font-size:0.82rem;color:var(--muted);font-weight:600;">手寫草稿板（核對自己寫嘅字）</span>
               <div style="display:flex;gap:5px;">
                 <button type="button" class="mini-btn" id="d-pad-undo">復原</button>
                 <button type="button" class="mini-btn danger-text" id="d-pad-clear">清除</button>
@@ -326,7 +326,7 @@
         ` : ""}
 
         ${!ds.revealed ? `
-          <button type="button" class="btn-primary" id="d-reveal" style="min-height:46px;font-size:15px;">揭曉答案</button>
+          <button type="button" class="btn-primary" id="d-reveal" style="min-height:46px;font-size:0.98rem;">揭曉答案</button>
         ` : `
           <div class="mastery-row" style="margin-top:2px;">
             <button type="button" class="btn-review" id="d-wrong">寫錯（再練）</button>
