@@ -953,6 +953,142 @@
       "answer": "逐漸",
       "synonym": "漸漸、逐步",
       "tip": "口語「慢慢」喺書面語可以用「逐漸」。"
+    },
+    {
+      "id": "p4-073",
+      "word": "抱歉",
+      "jyutping": "pou5 hip3",
+      "pinyin": "bào qiàn",
+      "category": "易錯字",
+      "meaning": "覺得對唔住別人，表示歉意",
+      "example": "很抱歉，我今天忘了帶你的書來。",
+      "answer": "抱歉",
+      "radical": "欠",
+      "strokes": 14,
+      "wrongCandidates": [
+        "報歉",
+        "抱謙"
+      ],
+      "tip": "「抱歉」嘅「歉」右邊係「欠」，表示心中有虧欠；「謙」係謙虛。"
+    },
+    {
+      "id": "p4-074",
+      "word": "欣賞",
+      "jyutping": "jan1 soeng2",
+      "pinyin": "xīn shǎng",
+      "category": "易錯字",
+      "meaning": "用心觀看或聆聽，享受美好事物；亦指喜歡同讚許",
+      "example": "我們到公園欣賞盛開的紫荊花。",
+      "answer": "欣賞",
+      "radical": "貝",
+      "strokes": 15,
+      "wrongCandidates": [
+        "欣嘗",
+        "欣償"
+      ],
+      "tip": "「賞」下面係「貝」；「嘗」係嘗試、品嘗，唔好混淆。"
+    },
+    {
+      "id": "p4-075",
+      "word": "杞人憂天",
+      "jyutping": "gei2 jan4 jau1 tin1",
+      "pinyin": "qǐ rén yōu tiān",
+      "category": "成語／四字詞",
+      "meaning": "比喻為冇必要嘅事情擔心",
+      "example": "他總擔心天上的星星會掉下來砸中自己，朋友笑他杞人憂天。",
+      "answer": "杞人憂天",
+      "source": "《列子‧天瑞》",
+      "tip": "「杞」係古代國家名，讀 gei2，左邊係木字旁。",
+      "wrongCandidates": [
+        "杞人優天",
+        "紀人憂天"
+      ]
+    },
+    {
+      "id": "p4-076",
+      "word": "望梅止渴",
+      "jyutping": "mong6 mui4 zi2 hot3",
+      "pinyin": "wàng méi zhǐ kě",
+      "category": "成語／四字詞",
+      "meaning": "比喻用想像安慰自己，但實際問題冇解決",
+      "example": "只是想像自己考第一名，不過是望梅止渴，還是要認真溫習。",
+      "answer": "望梅止渴",
+      "source": "《世說新語‧假譎》",
+      "tip": "「渴」係三點水，指口乾；「喝」先係飲嘢。",
+      "wrongCandidates": [
+        "望梅止喝",
+        "望梅止揭"
+      ]
+    },
+    {
+      "id": "p4-077",
+      "word": "錦上添花",
+      "jyutping": "gam2 soeng6 tim1 faa1",
+      "pinyin": "jǐn shàng tiān huā",
+      "category": "成語／四字詞",
+      "meaning": "喺美好嘅事物上再加美好，令佢更好",
+      "example": "這幅畫加上幾隻小鳥，真是錦上添花。",
+      "answer": "錦上添花",
+      "tip": "「錦」指有花紋嘅絲織品；可同「雪中送炭」比較，後者指危難時提供幫助。"
+    },
+    {
+      "id": "p4-078",
+      "word": "好",
+      "jyutping": "hou2 / hou3",
+      "pinyin": "hǎo / hào",
+      "category": "近反義／辨析",
+      "meaning": "讀 hou2 表「良好、優點多」；讀 hou3 表「喜愛」",
+      "example": "姐姐十分好學，每天都會看書。",
+      "answer": "好",
+      "tip": "多音字：hou2（好人／好看）vs hou3（好學／好奇）。例句中嘅「好」讀 hou3。"
+    },
+    {
+      "id": "p4-079",
+      "word": "豐富",
+      "jyutping": "fung1 fu3",
+      "pinyin": "fēng fù",
+      "category": "近反義／辨析",
+      "meaning": "種類多、數量充足",
+      "example": "這間圖書館收藏了豐富的圖書。",
+      "answer": "豐富",
+      "synonym": "豐盛、充足",
+      "antonym": "貧乏、缺乏"
+    },
+    {
+      "id": "p4-080",
+      "word": "少壯不努力",
+      "jyutping": "siu3 zong3 bat1 nou5 lik6",
+      "pinyin": "shào zhuàng bù nǔ lì",
+      "category": "文言／詩詞",
+      "meaning": "年輕力壯時唔努力",
+      "example": "少壯不努力，老大徒傷悲。",
+      "answer": "少壯不努力",
+      "source": "漢樂府《長歌行》",
+      "classicalNote": "「少」讀 siu3，指年輕；「老大」解作年紀大；「徒」解作白白地。"
+    },
+    {
+      "id": "p4-081",
+      "word": "由於",
+      "jyutping": "jau4 jyu1",
+      "pinyin": "yóu yú",
+      "category": "書面語",
+      "meaning": "因為（表示原因）",
+      "example": "由於天氣惡劣，學校取消了今天的旅行。",
+      "answer": "由於",
+      "synonym": "因為、因",
+      "tip": "句式：由於……，所以／因此……。"
+    },
+    {
+      "id": "p4-082",
+      "word": "況且",
+      "jyutping": "fong3 ce2",
+      "pinyin": "kuàng qiě",
+      "category": "書面語",
+      "meaning": "表示進一步補充原因或理由",
+      "example": "天色已晚，況且外面還在下雨，我們明天再出發吧。",
+      "answer": "況且",
+      "synonym": "而且、何況",
+      "tip": "「況且」通常放喺後一句開頭，補充另一個理由。"
     }
   ]
 }

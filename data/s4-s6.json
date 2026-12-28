@@ -907,6 +907,129 @@
       "example": "每個學生的需要不同，教學方法不能一概而論。",
       "answer": "一概而論",
       "tip": "「一概」＝一律；常用於否定句「不能一概而論」。"
+    },
+    {
+      "id": "s4-073",
+      "word": "微",
+      "jyutping": "mei4",
+      "pinyin": "wēi",
+      "category": "文言／詩詞",
+      "meaning": "解作「如果沒有」",
+      "example": "微斯人，吾誰與歸！",
+      "answer": "微",
+      "source": "范仲淹《岳陽樓記》",
+      "classicalNote": "「微斯人」＝如果沒有這樣的人；此處唔係「微小」。"
+    },
+    {
+      "id": "s4-074",
+      "word": "遷客",
+      "jyutping": "cin1 haak3",
+      "pinyin": "qiān kè",
+      "category": "文言／詩詞",
+      "meaning": "被貶謫到外地嘅官員",
+      "example": "遷客騷人，多會於此，覽物之情，得無異乎？",
+      "answer": "遷客",
+      "source": "范仲淹《岳陽樓記》",
+      "classicalNote": "「遷」指貶謫、調離；「騷人」指詩人、文人。"
+    },
+    {
+      "id": "s4-075",
+      "word": "速",
+      "jyutping": "cuk1",
+      "pinyin": "sù",
+      "category": "文言／詩詞",
+      "meaning": "解作「招致、引來」",
+      "example": "至丹以荊卿為計，始速禍焉。",
+      "answer": "速",
+      "source": "蘇洵《六國論》",
+      "classicalNote": "「速禍」＝招來禍患；燕太子丹派荊軻刺秦王，反而引來秦國報復。"
+    },
+    {
+      "id": "s4-076",
+      "word": "向使",
+      "jyutping": "hoeng3 si2",
+      "pinyin": "xiàng shǐ",
+      "category": "文言／詩詞",
+      "meaning": "假使、假如（多假設過去未發生嘅情況）",
+      "example": "向使三國各愛其地，齊人勿附於秦。",
+      "answer": "向使",
+      "source": "蘇洵《六國論》",
+      "classicalNote": "「向使」引出對過去情況嘅假設，後文推論六國未必會敗。"
+    },
+    {
+      "id": "s4-077",
+      "word": "孰",
+      "jyutping": "suk6",
+      "pinyin": "shú",
+      "category": "文言／詩詞",
+      "meaning": "文言疑問代詞，解作「誰」、「哪一個」",
+      "example": "人非生而知之者，孰能無惑？",
+      "answer": "孰",
+      "source": "韓愈《師說》",
+      "classicalNote": "「孰能無惑」＝誰能夠沒有疑惑？"
+    },
+    {
+      "id": "s4-078",
+      "word": "不毛",
+      "jyutping": "bat1 mou4",
+      "pinyin": "bù máo",
+      "category": "文言／詩詞",
+      "meaning": "指不長草木、荒涼貧瘠嘅地方",
+      "example": "故五月渡瀘，深入不毛。",
+      "answer": "不毛",
+      "source": "諸葛亮《出師表》",
+      "classicalNote": "「毛」指草木、莊稼；「不毛」指草木不生之地，此處指當時南方荒僻地區。"
+    },
+    {
+      "id": "s4-079",
+      "word": "有司",
+      "jyutping": "jau5 si1",
+      "pinyin": "yǒu sī",
+      "category": "文言／詩詞",
+      "meaning": "指主管某項事務嘅官員或部門",
+      "example": "若有作奸犯科及為忠善者，宜付有司論其刑賞。",
+      "answer": "有司",
+      "source": "諸葛亮《出師表》",
+      "classicalNote": "「司」解作主管；「有司」係古代對官吏嘅通稱。"
+    },
+    {
+      "id": "s4-080",
+      "word": "歸咎",
+      "jyutping": "gwai1 gau3",
+      "pinyin": "guī jiù",
+      "category": "書面語",
+      "meaning": "將錯誤或責任推到某人、某事身上",
+      "example": "我們不能把所有社會問題都歸咎於科技的發展。",
+      "answer": "歸咎",
+      "synonym": "歸罪",
+      "wrongCandidates": [
+        "歸究",
+        "規咎"
+      ],
+      "tip": "「咎」解作過錯、罪過；常見搭配係「歸咎於」。"
+    },
+    {
+      "id": "s4-081",
+      "word": "佐證",
+      "jyutping": "zo3 zing3",
+      "pinyin": "zuǒ zhèng",
+      "category": "書面語",
+      "meaning": "輔助證明，或者用來輔助證明嘅證據",
+      "example": "這組調查數據可以佐證作者的論點。",
+      "answer": "佐證",
+      "synonym": "證明、證據",
+      "tip": "議論文常用事實、數據或名言作為論點嘅佐證。"
+    },
+    {
+      "id": "s4-082",
+      "word": "斷章取義",
+      "jyutping": "dyun6 zoeng1 ceoi2 ji6",
+      "pinyin": "duàn zhāng qǔ yì",
+      "category": "成語／四字詞",
+      "meaning": "只截取文章或說話中嘅片段，忽略原意",
+      "example": "引用別人的話時要顧及上下文，不可斷章取義。",
+      "answer": "斷章取義",
+      "tip": "「章」指文章段落；批評引用失實時可用此詞，帶貶義。"
     }
   ]
 }

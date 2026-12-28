@@ -958,6 +958,141 @@
         "檢陋",
         "簡漏"
       ]
+    },
+    {
+      "id": "s1-073",
+      "word": "按部就班",
+      "jyutping": "on3 bou6 zau6 baan1",
+      "pinyin": "àn bù jiù bān",
+      "category": "易錯字",
+      "meaning": "按照一定次序或步驟做事",
+      "example": "只要按部就班地完成實驗，就能得到可靠的結果。",
+      "answer": "按部就班",
+      "radical": "手",
+      "strokes": 9,
+      "wrongCandidates": [
+        "按步就班",
+        "按部就搬"
+      ],
+      "tip": "「部」指門類、次序；「班」指排列嘅次序，唔好寫成「步」。"
+    },
+    {
+      "id": "s1-074",
+      "word": "出類拔萃",
+      "jyutping": "ceot1 leoi6 bat6 seoi6",
+      "pinyin": "chū lèi bá cuì",
+      "category": "易錯字",
+      "meaning": "才能超出同類嘅人或事物",
+      "example": "她在繪畫比賽中表現出類拔萃，奪得冠軍。",
+      "answer": "出類拔萃",
+      "radical": "艸",
+      "strokes": 12,
+      "wrongCandidates": [
+        "出類拔粹",
+        "出類拔翠"
+      ],
+      "tip": "「萃」係草頭，解作聚集；「拔萃」指從眾人中突出。"
+    },
+    {
+      "id": "s1-075",
+      "word": "臥薪嘗膽",
+      "jyutping": "ngo6 san1 soeng4 daam2",
+      "pinyin": "wò xīn cháng dǎn",
+      "category": "成語／四字詞",
+      "meaning": "比喻刻苦自勵，發憤圖強",
+      "example": "球隊在失敗後臥薪嘗膽，終於在今年奪得冠軍。",
+      "answer": "臥薪嘗膽",
+      "synonym": "發憤圖強",
+      "tip": "典故出自越王勾踐：睡柴草、嘗苦膽，提醒自己不忘失敗。"
+    },
+    {
+      "id": "s1-076",
+      "word": "買櫝還珠",
+      "jyutping": "maai5 duk6 waan4 zyu1",
+      "pinyin": "mǎi dú huán zhū",
+      "category": "成語／四字詞",
+      "meaning": "比喻冇眼光，取次要而捨棄主要嘅東西",
+      "example": "買書只看封面是否漂亮，卻不看書的內容，就像買櫝還珠。",
+      "answer": "買櫝還珠",
+      "source": "《韓非子‧外儲說左上》",
+      "classicalNote": "「櫝」解作木盒；「還」讀 waan4，解作歸還。"
+    },
+    {
+      "id": "s1-077",
+      "word": "遂",
+      "jyutping": "seoi6",
+      "pinyin": "suì",
+      "category": "文言／詩詞",
+      "meaning": "古文常解作「於是」、「就」",
+      "example": "自云先世避秦時亂，率妻子邑人來此絕境，不復出焉，遂與外人間隔。",
+      "answer": "遂",
+      "source": "陶淵明《桃花源記》",
+      "classicalNote": "「遂與外人間隔」＝於是同外面嘅人隔絕。"
+    },
+    {
+      "id": "s1-078",
+      "word": "延",
+      "jyutping": "jin4",
+      "pinyin": "yán",
+      "category": "文言／詩詞",
+      "meaning": "古文可解作「邀請」",
+      "example": "餘人各復延至其家，皆出酒食。",
+      "answer": "延",
+      "source": "陶淵明《桃花源記》",
+      "classicalNote": "「延至其家」＝邀請（漁人）到自己屋企；唔係現代常用嘅「延長」。"
+    },
+    {
+      "id": "s1-079",
+      "word": "交通",
+      "jyutping": "gaau1 tung1",
+      "pinyin": "jiāo tōng",
+      "category": "文言／詩詞",
+      "meaning": "古文可解作「交錯相通」",
+      "example": "阡陌交通，雞犬相聞。",
+      "answer": "交通",
+      "source": "陶淵明《桃花源記》",
+      "classicalNote": "「阡陌」指田間小路；「阡陌交通」＝田間小路交錯相通，唔同現代「交通運輸」。"
+    },
+    {
+      "id": "s1-080",
+      "word": "歸納",
+      "jyutping": "gwai1 naap6",
+      "pinyin": "guī nà",
+      "category": "書面語",
+      "meaning": "將個別資料或事例整理，得出共同規律或結論",
+      "example": "閱讀文章後，請歸納作者提出的三個理由。",
+      "answer": "歸納",
+      "synonym": "總結、概括",
+      "tip": "「歸納」係由個別事例推出一般結論；「演繹」係由一般原理推出個別情況。"
+    },
+    {
+      "id": "s1-081",
+      "word": "旨在",
+      "jyutping": "zi2 zoi6",
+      "pinyin": "zhǐ zài",
+      "category": "書面語",
+      "meaning": "目的在於",
+      "example": "這項活動旨在提高市民的環保意識。",
+      "answer": "旨在",
+      "synonym": "目的在於",
+      "tip": "「旨」解作目的、意圖，後面通常接動詞短語。"
+    },
+    {
+      "id": "s1-082",
+      "word": "瑣碎",
+      "jyutping": "so2 seoi3",
+      "pinyin": "suǒ suì",
+      "category": "近反義／辨析",
+      "meaning": "細小零碎，多指唔重要嘅事情",
+      "example": "他把瑣碎的家務一一處理好。",
+      "answer": "瑣碎",
+      "synonym": "零碎、繁瑣",
+      "antonym": "重要、重大",
+      "wrongCandidates": [
+        "鎖碎",
+        "瑣粹"
+      ],
+      "tip": "「瑣」左邊係「王」（玉字旁），唔係「鎖」。"
     }
   ]
 }

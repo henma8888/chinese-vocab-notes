@@ -1040,6 +1040,144 @@
       "answer": "鳴",
       "source": "杜甫《絕句》",
       "classicalNote": "「鳴」解作鳥叫；「翠」解作青綠色。"
+    },
+    {
+      "id": "p1-073",
+      "word": "游泳",
+      "jyutping": "jau4 wing6",
+      "pinyin": "yóu yǒng",
+      "category": "易錯字",
+      "meaning": "在水中划動身體前進",
+      "example": "我們星期六到泳池游泳。",
+      "answer": "游泳",
+      "radical": "水",
+      "strokes": 12,
+      "wrongCandidates": [
+        "遊永",
+        "游永"
+      ],
+      "tip": "「游泳」兩個字都係三點水，因為同水有關。"
+    },
+    {
+      "id": "p1-074",
+      "word": "運動",
+      "jyutping": "wan6 dung6",
+      "pinyin": "yùn dòng",
+      "category": "易錯字",
+      "meaning": "令身體活動嘅鍛煉，例如跑步、跳繩",
+      "example": "每天運動可以讓身體更健康。",
+      "answer": "運動",
+      "radical": "力",
+      "strokes": 11,
+      "wrongCandidates": [
+        "雲動",
+        "運洞"
+      ],
+      "tip": "「動」右邊係「力」，運動要用力氣。"
+    },
+    {
+      "id": "p1-075",
+      "word": "一朵花",
+      "jyutping": "jat1 do2 faa1",
+      "pinyin": "yì duǒ huā",
+      "category": "量詞／搭配",
+      "meaning": "量詞「朵」用來數花朵、雲朵",
+      "example": "媽媽在我的畫紙上畫了一朵花。",
+      "answer": "一朵花",
+      "radical": "木",
+      "strokes": 6,
+      "wrongCandidates": [
+        "一條花",
+        "一匹花"
+      ],
+      "tip": "花朵同雲朵用「朵」：一朵花、一朵雲。"
+    },
+    {
+      "id": "p1-076",
+      "word": "一封信",
+      "jyutping": "jat1 fung1 seon3",
+      "pinyin": "yì fēng xìn",
+      "category": "量詞／搭配",
+      "meaning": "量詞「封」用來數信件",
+      "example": "我寫了一封信給住在遠方的外婆。",
+      "answer": "一封信",
+      "radical": "寸",
+      "strokes": 9,
+      "wrongCandidates": [
+        "一頂信",
+        "一艘信"
+      ],
+      "tip": "信件用「封」：一封信、一封家書。"
+    },
+    {
+      "id": "p1-077",
+      "word": "手舞足蹈",
+      "jyutping": "sau2 mou5 zuk1 dou6",
+      "pinyin": "shǒu wǔ zú dǎo",
+      "category": "成語／四字詞",
+      "meaning": "雙手揮動、雙腳跳動，形容非常開心",
+      "example": "聽到明天去旅行，同學們高興得手舞足蹈。",
+      "answer": "手舞足蹈",
+      "tip": "「蹈」係足字旁，解作踏、跳。"
+    },
+    {
+      "id": "p1-078",
+      "word": "鳥語花香",
+      "jyutping": "niu5 jyu5 faa1 hoeng1",
+      "pinyin": "niǎo yǔ huā xiāng",
+      "category": "成語／四字詞",
+      "meaning": "鳥兒鳴叫，花朵飄香，形容景色美好",
+      "example": "春天的公園裏鳥語花香，大家都喜歡去散步。",
+      "answer": "鳥語花香",
+      "tip": "「鳥語」指鳥兒嘅叫聲。"
+    },
+    {
+      "id": "p1-079",
+      "word": "前進",
+      "jyutping": "cin4 zeon3",
+      "pinyin": "qián jìn",
+      "category": "近反義／辨析",
+      "meaning": "向前行、向前走",
+      "example": "小烏龜慢慢地向河邊前進。",
+      "answer": "前進",
+      "synonym": "向前",
+      "antonym": "後退"
+    },
+    {
+      "id": "p1-080",
+      "word": "柔軟",
+      "jyutping": "jau4 jyun5",
+      "pinyin": "róu ruǎn",
+      "category": "近反義／辨析",
+      "meaning": "軟綿綿，唔硬",
+      "example": "小貓的毛摸起來十分柔軟。",
+      "answer": "柔軟",
+      "synonym": "綿軟",
+      "antonym": "堅硬"
+    },
+    {
+      "id": "p1-081",
+      "word": "接天蓮葉無窮碧",
+      "jyutping": "zip3 tin1 lin4 jip6 mou4 kung4 bik1",
+      "pinyin": "jiē tiān lián yè wú qióng bì",
+      "category": "文言／詩詞",
+      "meaning": "蓮葉一直伸展到天邊，望唔到盡頭，一片碧綠",
+      "example": "接天蓮葉無窮碧，映日荷花別樣紅。",
+      "answer": "接天蓮葉無窮碧",
+      "source": "楊萬里《曉出淨慈寺送林子方》",
+      "classicalNote": "「無窮」解作冇盡頭；「碧」解作青綠色。"
+    },
+    {
+      "id": "p1-082",
+      "word": "月落烏啼霜滿天",
+      "jyutping": "jyut6 lok6 wu1 tai4 soeng1 mun5 tin1",
+      "pinyin": "yuè luò wū tí shuāng mǎn tiān",
+      "category": "文言／詩詞",
+      "meaning": "月亮落下，烏鴉啼叫，寒冷嘅霜氣瀰漫天空",
+      "example": "月落烏啼霜滿天，江楓漁火對愁眠。",
+      "answer": "月落烏啼霜滿天",
+      "source": "張繼《楓橋夜泊》",
+      "classicalNote": "「啼」解作鳥叫；「霜」指寒冷天氣形成嘅白色冰晶。"
     }
   ]
 }
