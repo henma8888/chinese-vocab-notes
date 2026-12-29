@@ -1030,6 +1030,130 @@
       "example": "引用別人的話時要顧及上下文，不可斷章取義。",
       "answer": "斷章取義",
       "tip": "「章」指文章段落；批評引用失實時可用此詞，帶貶義。"
+    },
+    {
+      "id": "s4-083",
+      "word": "彰",
+      "jyutping": "zoeng1",
+      "pinyin": "zhāng",
+      "category": "文言／詩詞",
+      "meaning": "解作「清楚、顯著」",
+      "example": "順風而呼，聲非加疾也，而聞者彰。",
+      "answer": "彰",
+      "source": "《荀子‧勸學》",
+      "classicalNote": "「聞者彰」＝聽的人聽得清楚。"
+    },
+    {
+      "id": "s4-084",
+      "word": "須臾",
+      "jyutping": "seoi1 jyu4",
+      "pinyin": "xū yú",
+      "category": "文言／詩詞",
+      "meaning": "解作「片刻、很短的時間」",
+      "example": "吾嘗終日而思矣，不如須臾之所學也。",
+      "answer": "須臾",
+      "source": "《荀子‧勸學》",
+      "classicalNote": "「須臾」同前面嘅「終日」相對，強調學習嘅重要。"
+    },
+    {
+      "id": "s4-085",
+      "word": "余",
+      "jyutping": "jyu4",
+      "pinyin": "yú",
+      "category": "文言／詩詞",
+      "meaning": "第一人稱代詞，解作「我」",
+      "example": "自余為僇人，居是州，恆惴慄。",
+      "answer": "余",
+      "source": "柳宗元《始得西山宴游記》",
+      "classicalNote": "「余」指作者自己；「僇人」指受過刑罰或羞辱嘅人。"
+    },
+    {
+      "id": "s4-086",
+      "word": "聊",
+      "jyutping": "liu4",
+      "pinyin": "liáo",
+      "category": "文言／詩詞",
+      "meaning": "解作「姑且」",
+      "example": "可憐後主還祠廟，日暮聊為梁甫吟。",
+      "answer": "聊",
+      "source": "杜甫《登樓》",
+      "classicalNote": "「聊為梁甫吟」＝姑且吟誦《梁甫吟》；《梁甫吟》係古歌曲名。"
+    },
+    {
+      "id": "s4-087",
+      "word": "闌珊",
+      "jyutping": "laan4 saan1",
+      "pinyin": "lán shān",
+      "category": "文言／詩詞",
+      "meaning": "解作「零落、稀疏」",
+      "example": "眾裏尋他千百度，驀然回首，那人卻在燈火闌珊處。",
+      "answer": "闌珊",
+      "source": "辛棄疾《青玉案‧元夕》",
+      "classicalNote": "「燈火闌珊處」指燈火稀疏、較冷清嘅地方。"
+    },
+    {
+      "id": "s4-088",
+      "word": "喧",
+      "jyutping": "hyun1",
+      "pinyin": "xuān",
+      "category": "文言／詩詞",
+      "meaning": "解作「聲音喧鬧」",
+      "example": "竹喧歸浣女，蓮動下漁舟。",
+      "answer": "喧",
+      "source": "王維《山居秋暝》",
+      "classicalNote": "「竹喧歸浣女」係倒裝句，指洗衣女子笑語喧鬧，穿過竹林歸來。"
+    },
+    {
+      "id": "s4-089",
+      "word": "崩殂",
+      "jyutping": "bang1 cou4",
+      "pinyin": "bēng cú",
+      "category": "文言／詩詞",
+      "meaning": "古代指帝王去世",
+      "example": "先帝創業未半而中道崩殂。",
+      "answer": "崩殂",
+      "source": "諸葛亮《出師表》",
+      "classicalNote": "「崩」同「殂」都指帝王死亡；「中道」解作中途。"
+    },
+    {
+      "id": "s4-090",
+      "word": "闡述",
+      "jyutping": "zin2 seot6",
+      "pinyin": "chǎn shù",
+      "category": "書面語",
+      "meaning": "詳細說明或論述",
+      "example": "作者在文章中闡述了閱讀對培養思考能力的重要性。",
+      "answer": "闡述",
+      "synonym": "論述、說明",
+      "wrongCandidates": [
+        "闡術",
+        "闡束"
+      ],
+      "tip": "「闡」解作說明、講明白，常接「觀點」、「理由」、「立場」。"
+    },
+    {
+      "id": "s4-091",
+      "word": "制約",
+      "jyutping": "zai3 joek3",
+      "pinyin": "zhì yuē",
+      "category": "書面語",
+      "meaning": "限制，或指事物之間相互影響、約束",
+      "example": "資源不足會制約一個地區的經濟發展。",
+      "answer": "制約",
+      "synonym": "限制、約束",
+      "antonym": "促進、推動",
+      "tip": "「制約」帶有限制條件、互相牽制嘅意思，常用於分析原因。"
+    },
+    {
+      "id": "s4-092",
+      "word": "適得其反",
+      "jyutping": "sik1 dak1 kei4 faan2",
+      "pinyin": "shì dé qí fǎn",
+      "category": "成語／四字詞",
+      "meaning": "結果恰好與原本希望的相反",
+      "example": "過度保護孩子，可能適得其反，令他們缺乏獨立能力。",
+      "answer": "適得其反",
+      "tip": "「適」解作恰好；多用來指出方法不當，導致相反效果。"
     }
   ]
 }

@@ -1178,6 +1178,147 @@
       "answer": "月落烏啼霜滿天",
       "source": "張繼《楓橋夜泊》",
       "classicalNote": "「啼」解作鳥叫；「霜」指寒冷天氣形成嘅白色冰晶。"
+    },
+    {
+      "id": "p1-083",
+      "word": "籃球",
+      "jyutping": "laam4 kau4",
+      "pinyin": "lán qiú",
+      "category": "易錯字",
+      "meaning": "一種把球投入高處籃框得分的球類運動",
+      "example": "我們在操場上打籃球。",
+      "answer": "籃球",
+      "radical": "竹",
+      "strokes": 20,
+      "wrongCandidates": [
+        "藍球",
+        "籃求"
+      ],
+      "tip": "「籃」上面係竹字頭，因為舊時籃子多用竹編織；「藍」係草字頭，指顏色。"
+    },
+    {
+      "id": "p1-084",
+      "word": "季節",
+      "jyutping": "gwai3 zit3",
+      "pinyin": "jì jié",
+      "category": "易錯字",
+      "meaning": "一年中按氣候變化劃分的時期，通常指春、夏、秋、冬",
+      "example": "秋天是我最喜歡的季節。",
+      "answer": "季節",
+      "radical": "子",
+      "strokes": 8,
+      "wrongCandidates": [
+        "李節",
+        "季截"
+      ],
+      "tip": "「季」上面係「禾」，下面係「子」；「李」上面係「木」。"
+    },
+    {
+      "id": "p1-085",
+      "word": "一串葡萄",
+      "jyutping": "jat1 cyun3 pou4 tou4",
+      "pinyin": "yí chuàn pú táo",
+      "category": "量詞／搭配",
+      "meaning": "量詞「串」用來數連在一起的東西",
+      "example": "外婆在市場買了一串葡萄。",
+      "answer": "一串葡萄",
+      "radical": "丨",
+      "strokes": 7,
+      "wrongCandidates": [
+        "一匹葡萄",
+        "一艘葡萄"
+      ],
+      "tip": "葡萄一粒粒連接成串，所以用「串」：一串葡萄、一串鑰匙。"
+    },
+    {
+      "id": "p1-086",
+      "word": "一架飛機",
+      "jyutping": "jat1 gaa3 fei1 gei1",
+      "pinyin": "yí jià fēi jī",
+      "category": "量詞／搭配",
+      "meaning": "量詞「架」用來數飛機等交通工具或機器",
+      "example": "天空中飛過一架飛機。",
+      "answer": "一架飛機",
+      "radical": "木",
+      "strokes": 9,
+      "wrongCandidates": [
+        "一朵飛機",
+        "一匹飛機"
+      ],
+      "tip": "飛機用「架」來數：一架飛機。"
+    },
+    {
+      "id": "p1-087",
+      "word": "十全十美",
+      "jyutping": "sap6 cyun4 sap6 mei5",
+      "pinyin": "shí quán shí měi",
+      "category": "成語／四字詞",
+      "meaning": "樣樣都好，十分完美，沒有缺點",
+      "example": "世界上沒有十全十美的人。",
+      "answer": "十全十美",
+      "synonym": "完美無缺",
+      "tip": "「十全」同「十美」都表示完滿，形容冇缺點。"
+    },
+    {
+      "id": "p1-088",
+      "word": "興高采烈",
+      "jyutping": "hing3 gou1 coi2 lit6",
+      "pinyin": "xìng gāo cǎi liè",
+      "category": "成語／四字詞",
+      "meaning": "興致很高，情緒熱烈",
+      "example": "同學們興高采烈地到郊外旅行。",
+      "answer": "興高采烈",
+      "synonym": "興致勃勃",
+      "antonym": "無精打采",
+      "tip": "「興」喺呢度讀 hing3，解作興致；「采」解作神采。"
+    },
+    {
+      "id": "p1-089",
+      "word": "開心",
+      "jyutping": "hoi1 sam1",
+      "pinyin": "kāi xīn",
+      "category": "近反義／辨析",
+      "meaning": "心裏感到很快樂",
+      "example": "收到生日禮物，我非常開心。",
+      "answer": "開心",
+      "synonym": "快樂",
+      "antonym": "難過"
+    },
+    {
+      "id": "p1-090",
+      "word": "害羞",
+      "jyutping": "hoi6 sau1",
+      "pinyin": "hài xiū",
+      "category": "近反義／辨析",
+      "meaning": "因膽怯或不好意思而不敢見人或說話",
+      "example": "妹妹第一次上台唱歌，有點害羞。",
+      "answer": "害羞",
+      "synonym": "羞怯",
+      "antonym": "大方"
+    },
+    {
+      "id": "p1-091",
+      "word": "松下問童子",
+      "jyutping": "cung4 haa6 man6 tung4 zi2",
+      "pinyin": "sōng xià wèn tóng zǐ",
+      "category": "文言／詩詞",
+      "meaning": "在松樹下向小孩詢問",
+      "example": "松下問童子，言師採藥去。",
+      "answer": "松下問童子",
+      "source": "賈島《尋隱者不遇》",
+      "classicalNote": "「童子」指小孩；下句「言師採藥去」解作小孩說師父採藥去了。"
+    },
+    {
+      "id": "p1-092",
+      "word": "春江水暖鴨先知",
+      "jyutping": "ceon1 gong1 seoi2 nyun5 aap3 sin1 zi1",
+      "pinyin": "chūn jiāng shuǐ nuǎn yā xiān zhī",
+      "category": "文言／詩詞",
+      "meaning": "春天的江水變暖了，鴨子最先察覺到",
+      "example": "竹外桃花三兩枝，春江水暖鴨先知。",
+      "answer": "春江水暖鴨先知",
+      "source": "蘇軾《惠崇春江晚景》",
+      "classicalNote": "「先」解作最早；「知」解作知道、察覺。詩句上句寫桃花盛開。"
     }
   ]
 }

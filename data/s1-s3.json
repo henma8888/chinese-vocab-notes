@@ -1093,6 +1093,134 @@
         "瑣粹"
       ],
       "tip": "「瑣」左邊係「王」（玉字旁），唔係「鎖」。"
+    },
+    {
+      "id": "s1-083",
+      "word": "融會貫通",
+      "jyutping": "jung4 wui6 gun3 tung1",
+      "pinyin": "róng huì guàn tōng",
+      "category": "易錯字",
+      "meaning": "把各方面的知識融合起來，從而得到全面透徹的理解",
+      "example": "她把不同科目的知識融會貫通，解決了這個難題。",
+      "answer": "融會貫通",
+      "radical": "貝",
+      "strokes": 11,
+      "wrongCandidates": [
+        "融匯管通",
+        "溶會貫通"
+      ],
+      "tip": "「融會」指融合；「貫通」指徹底明白，要寫「貫」，唔係「管」。"
+    },
+    {
+      "id": "s1-084",
+      "word": "鍥而不捨",
+      "jyutping": "kit3 ji4 bat1 se2",
+      "pinyin": "qiè ér bù shě",
+      "category": "易錯字",
+      "meaning": "不斷雕刻，比喻有恆心、堅持不懈",
+      "example": "他鍥而不捨地研究這個問題，終於找到了答案。",
+      "answer": "鍥而不捨",
+      "radical": "金",
+      "strokes": 17,
+      "wrongCandidates": [
+        "契而不捨",
+        "鍥而不射"
+      ],
+      "tip": "「鍥」係金字旁，讀 kit3，解作刻；「捨」解作放棄。"
+    },
+    {
+      "id": "s1-085",
+      "word": "東施效顰",
+      "jyutping": "dung1 si1 haau6 pan4",
+      "pinyin": "dōng shī xiào pín",
+      "category": "成語／四字詞",
+      "meaning": "比喻盲目模仿別人，結果反而露出自己的醜態",
+      "example": "寫作要有自己的風格，盲目模仿名家只會變成東施效顰。",
+      "answer": "東施效顰",
+      "tip": "「顰」讀 pan4，解作皺眉。"
+    },
+    {
+      "id": "s1-086",
+      "word": "紙上談兵",
+      "jyutping": "zi2 soeng6 taam4 bing1",
+      "pinyin": "zhǐ shàng tán bīng",
+      "category": "成語／四字詞",
+      "meaning": "比喻只空談理論，不能解決實際問題",
+      "example": "學習急救不能只靠紙上談兵，還需要親身練習。",
+      "answer": "紙上談兵",
+      "tip": "源自趙括只會空談兵法、缺乏實戰經驗嘅故事。"
+    },
+    {
+      "id": "s1-087",
+      "word": "悉",
+      "jyutping": "sik1",
+      "pinyin": "xī",
+      "category": "文言／詩詞",
+      "meaning": "古文常解作「全部、都」",
+      "example": "其中往來種作，男女衣著，悉如外人。",
+      "answer": "悉",
+      "source": "陶淵明《桃花源記》",
+      "classicalNote": "「悉如外人」＝全都同外面的人一樣。"
+    },
+    {
+      "id": "s1-088",
+      "word": "濯",
+      "jyutping": "zok6",
+      "pinyin": "zhuó",
+      "category": "文言／詩詞",
+      "meaning": "古文解作「洗滌」",
+      "example": "出淤泥而不染，濯清漣而不妖。",
+      "answer": "濯",
+      "source": "周敦頤《愛蓮說》",
+      "classicalNote": "「濯清漣而不妖」＝在清水中洗滌過，卻不顯得妖媚。"
+    },
+    {
+      "id": "s1-089",
+      "word": "白丁",
+      "jyutping": "baak6 ding1",
+      "pinyin": "bái dīng",
+      "category": "文言／詩詞",
+      "meaning": "指平民，這裏指沒有功名或文化修養的人",
+      "example": "談笑有鴻儒，往來無白丁。",
+      "answer": "白丁",
+      "source": "劉禹錫《陋室銘》",
+      "classicalNote": "「白丁」同「鴻儒」相對；「鴻儒」指學識淵博嘅人。"
+    },
+    {
+      "id": "s1-090",
+      "word": "由此可見",
+      "jyutping": "jau4 ci2 ho2 gin3",
+      "pinyin": "yóu cǐ kě jiàn",
+      "category": "書面語",
+      "meaning": "由上文所述的情況可以看出",
+      "example": "由此可見，保護環境需要每個人付出努力。",
+      "answer": "由此可見",
+      "synonym": "因此可知、可見",
+      "tip": "常用喺論據之後，引出結論。"
+    },
+    {
+      "id": "s1-091",
+      "word": "趨於",
+      "jyutping": "ceoi1 jyu1",
+      "pinyin": "qū yú",
+      "category": "書面語",
+      "meaning": "向某個方向發展或逐漸接近某種狀態",
+      "example": "經過雙方商討，大家的意見趨於一致。",
+      "answer": "趨於",
+      "synonym": "傾向於、走向",
+      "tip": "「趨」解作走向；「趨於」後面常接表示狀態嘅詞，如「趨於穩定」。"
+    },
+    {
+      "id": "s1-092",
+      "word": "積極",
+      "jyutping": "zik1 gik6",
+      "pinyin": "jī jí",
+      "category": "近反義／辨析",
+      "meaning": "主動、努力向上",
+      "example": "他積極參與學校的義務工作。",
+      "answer": "積極",
+      "synonym": "主動、進取",
+      "antonym": "消極、被動"
     }
   ]
 }

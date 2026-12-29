@@ -1089,6 +1089,134 @@
       "answer": "況且",
       "synonym": "而且、何況",
       "tip": "「況且」通常放喺後一句開頭，補充另一個理由。"
+    },
+    {
+      "id": "p4-083",
+      "word": "模仿",
+      "jyutping": "mou4 fong2",
+      "pinyin": "mó fǎng",
+      "category": "易錯字",
+      "meaning": "照著別人的樣子做",
+      "example": "小鸚鵡喜歡模仿主人的聲音。",
+      "answer": "模仿",
+      "radical": "木",
+      "strokes": 15,
+      "wrongCandidates": [
+        "模防",
+        "模妨"
+      ],
+      "tip": "「模仿」係學習別人嘅樣子。「仿」係人字旁，「妨」係妨礙。"
+    },
+    {
+      "id": "p4-084",
+      "word": "忽略",
+      "jyutping": "fat1 loek6",
+      "pinyin": "hū lüè",
+      "category": "易錯字",
+      "meaning": "沒有注意到，或沒有重視",
+      "example": "做功課時，不要忽略題目中的小提示。",
+      "answer": "忽略",
+      "radical": "心",
+      "strokes": 8,
+      "wrongCandidates": [
+        "勿略",
+        "忽路"
+      ],
+      "tip": "「忽」下面有「心」，表示一時冇留心；「勿」解作不要。"
+    },
+    {
+      "id": "p4-085",
+      "word": "聞雞起舞",
+      "jyutping": "man4 gai1 hei2 mou5",
+      "pinyin": "wén jī qǐ wǔ",
+      "category": "成語／四字詞",
+      "meaning": "聽到雞叫就起來練劍，比喻有志者及時努力",
+      "example": "為了參加校際游泳比賽，他每天聞雞起舞，堅持練習。",
+      "answer": "聞雞起舞",
+      "source": "《晉書‧祖逖傳》",
+      "synonym": "發奮圖強",
+      "tip": "「聞」解作聽到。典故講述祖逖同劉琨聽到雞叫，便起床練劍。"
+    },
+    {
+      "id": "p4-086",
+      "word": "熟能生巧",
+      "jyutping": "suk6 nang4 sang1 haau2",
+      "pinyin": "shú néng shēng qiǎo",
+      "category": "成語／四字詞",
+      "meaning": "做得熟練了，自然能找到巧妙的方法",
+      "example": "姐姐每天練習彈琴，真是熟能生巧。",
+      "answer": "熟能生巧",
+      "tip": "出自賣油翁嘅故事，講長期練習就會掌握技巧。"
+    },
+    {
+      "id": "p4-087",
+      "word": "杯弓蛇影",
+      "jyutping": "bui1 gung1 se4 jing2",
+      "pinyin": "bēi gōng shé yǐng",
+      "category": "成語／四字詞",
+      "meaning": "比喻因懷疑而自己嚇自己",
+      "example": "他看見窗邊的樹影就以為有人闖進來，真是杯弓蛇影，自己嚇自己。",
+      "answer": "杯弓蛇影",
+      "tip": "源自把杯中映出嘅弓影誤認為蛇嘅故事，形容疑神疑鬼。"
+    },
+    {
+      "id": "p4-088",
+      "word": "傳",
+      "jyutping": "cyun4 / zyun6",
+      "pinyin": "chuán / zhuàn",
+      "category": "近反義／辨析",
+      "meaning": "讀 cyun4 表「傳遞、傳播」；讀 zyun6 表「記述人物生平的文章」",
+      "example": "我最近讀了一本科學家的傳記。",
+      "answer": "傳",
+      "tip": "多音字：cyun4（傳遞／傳說）vs zyun6（傳記／自傳）。例句中嘅「傳」讀 zyun6。"
+    },
+    {
+      "id": "p4-089",
+      "word": "寬容",
+      "jyutping": "fun1 jung4",
+      "pinyin": "kuān róng",
+      "category": "近反義／辨析",
+      "meaning": "心胸寬大，能原諒別人的過失",
+      "example": "對於同學無心的小錯，我們應該寬容一些。",
+      "answer": "寬容",
+      "synonym": "寬大、包容",
+      "antonym": "苛刻、嚴苛"
+    },
+    {
+      "id": "p4-090",
+      "word": "海上生明月",
+      "jyutping": "hoi2 soeng6 sang1 ming4 jyut6",
+      "pinyin": "hǎi shàng shēng míng yuè",
+      "category": "文言／詩詞",
+      "meaning": "明月從海上升起來",
+      "example": "海上生明月，天涯共此時。",
+      "answer": "海上生明月",
+      "source": "張九齡《望月懷遠》",
+      "classicalNote": "「生」解作升起；下句「天涯共此時」指分隔遠方嘅人共享同一時刻嘅月色。"
+    },
+    {
+      "id": "p4-091",
+      "word": "無論",
+      "jyutping": "mou4 leon6",
+      "pinyin": "wú lùn",
+      "category": "書面語",
+      "meaning": "表示在任何條件下結果都不受影響",
+      "example": "無論天氣晴朗還是下雨，他每天都會晨跑。",
+      "answer": "無論",
+      "synonym": "不論、不管",
+      "tip": "句式：無論……都……。「無論」後面常接兩個或以上嘅條件。"
+    },
+    {
+      "id": "p4-092",
+      "word": "總之",
+      "jyutping": "zung2 zi1",
+      "pinyin": "zǒng zhī",
+      "category": "書面語",
+      "meaning": "概括上文，作出總結",
+      "example": "總之，大家只要互相合作，就能完成這項任務。",
+      "answer": "總之",
+      "synonym": "總而言之、總括來說",
+      "tip": "通常放喺句首，用來總結前面講過嘅內容。"
     }
   ]
 }
