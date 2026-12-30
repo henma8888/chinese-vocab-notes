@@ -1217,6 +1217,135 @@
       "answer": "總之",
       "synonym": "總而言之、總括來說",
       "tip": "通常放喺句首，用來總結前面講過嘅內容。"
+    },
+    {
+      "id": "p4-093",
+      "word": "猶豫",
+      "jyutping": "jau4 jyu6",
+      "pinyin": "yóu yù",
+      "category": "易錯字",
+      "meaning": "拿不定主意，遲遲不能決定",
+      "example": "面對兩種選擇，他猶豫了很久。",
+      "answer": "猶豫",
+      "radical": "豕",
+      "strokes": 16,
+      "wrongCandidates": [
+        "尤豫",
+        "猶預"
+      ],
+      "tip": "「猶豫」指遲疑不決；「豫」係豕部，唔好寫成預測嘅「預」。"
+    },
+    {
+      "id": "p4-094",
+      "word": "貢獻",
+      "jyutping": "gung3 hin3",
+      "pinyin": "gòng xiàn",
+      "category": "易錯字",
+      "meaning": "拿出自己的力量或成果，對別人有所幫助",
+      "example": "每位同學都為班際比賽作出了貢獻。",
+      "answer": "貢獻",
+      "radical": "貝",
+      "strokes": 10,
+      "wrongCandidates": [
+        "共獻",
+        "貢憲"
+      ],
+      "tip": "「貢」下面係「貝」，解作進奉，唔好寫成「共」或「供」。"
+    },
+    {
+      "id": "p4-095",
+      "word": "水滴石穿",
+      "jyutping": "seoi2 dik6 sek6 cyun1",
+      "pinyin": "shuǐ dī shí chuān",
+      "category": "成語／四字詞",
+      "meaning": "水不斷滴下能把石頭滴穿，比喻持之以恆就能成功",
+      "example": "他每天背誦五個生字，水滴石穿，一年後學會了許多詞語。",
+      "answer": "水滴石穿",
+      "synonym": "持之以恆",
+      "tip": "強調長期積累細小嘅努力。「滴」呢度讀 dik6。"
+    },
+    {
+      "id": "p4-096",
+      "word": "聚精會神",
+      "jyutping": "zeoi6 zing1 wui6 san4",
+      "pinyin": "jù jīng huì shén",
+      "category": "成語／四字詞",
+      "meaning": "注意力高度集中",
+      "example": "同學們聚精會神地聽老師講解。",
+      "answer": "聚精會神",
+      "synonym": "全神貫注",
+      "antonym": "心不在焉",
+      "tip": "「聚」同「會」都有集中嘅意思；「精」同「神」指精神。"
+    },
+    {
+      "id": "p4-097",
+      "word": "依依不捨",
+      "jyutping": "ji1 ji1 bat1 se2",
+      "pinyin": "yī yī bù shě",
+      "category": "成語／四字詞",
+      "meaning": "離別時捨不得分開",
+      "example": "夏令營結束時，大家依依不捨地道別。",
+      "answer": "依依不捨",
+      "tip": "「依依」形容留戀；「捨」解作放棄。常用於形容離別。"
+    },
+    {
+      "id": "p4-098",
+      "word": "種",
+      "jyutping": "zung2 / zung3",
+      "pinyin": "zhǒng / zhòng",
+      "category": "近反義／辨析",
+      "meaning": "讀 zung2 指「種子、種類」；讀 zung3 指「栽種植物」",
+      "example": "爸爸在花園裏種了兩棵果樹。",
+      "answer": "種",
+      "tip": "多音字：zung2（種子／品種）vs zung3（種樹／種花）。例句中嘅「種」讀 zung3。"
+    },
+    {
+      "id": "p4-099",
+      "word": "短暫",
+      "jyutping": "dyun2 zaam6",
+      "pinyin": "duǎn zàn",
+      "category": "近反義／辨析",
+      "meaning": "時間很短",
+      "example": "雖然旅程短暫，我們還是留下了美好的回憶。",
+      "answer": "短暫",
+      "synonym": "短促",
+      "antonym": "漫長、長久"
+    },
+    {
+      "id": "p4-100",
+      "word": "家書抵萬金",
+      "jyutping": "gaa1 syu1 dai2 maan6 gam1",
+      "pinyin": "jiā shū dǐ wàn jīn",
+      "category": "文言／詩詞",
+      "meaning": "家中寄來的書信，比萬兩黃金還珍貴",
+      "example": "烽火連三月，家書抵萬金。",
+      "answer": "家書抵萬金",
+      "source": "杜甫《春望》",
+      "classicalNote": "「抵」解作值得；「萬金」形容極之珍貴。詩句寫戰亂時急切盼望收到家人消息。"
+    },
+    {
+      "id": "p4-101",
+      "word": "以免",
+      "jyutping": "ji5 min5",
+      "pinyin": "yǐ miǎn",
+      "category": "書面語",
+      "meaning": "免得，用來引出要避免的不好結果",
+      "example": "請把食物放進冰箱，以免變壞。",
+      "answer": "以免",
+      "synonym": "免得、省得",
+      "tip": "「以免」後面接唔希望發生嘅事，前面通常係預防嘅做法。"
+    },
+    {
+      "id": "p4-102",
+      "word": "否則",
+      "jyutping": "fau2 zak1",
+      "pinyin": "fǒu zé",
+      "category": "書面語",
+      "meaning": "如果不這樣，就會引出另一種結果",
+      "example": "你要早點出門，否則便會遲到。",
+      "answer": "否則",
+      "synonym": "不然、要不然",
+      "tip": "「否」解作不；「則」表示結果。前半句通常係建議或條件。"
     }
   ]
 }

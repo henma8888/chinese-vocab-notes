@@ -1154,6 +1154,135 @@
       "example": "過度保護孩子，可能適得其反，令他們缺乏獨立能力。",
       "answer": "適得其反",
       "tip": "「適」解作恰好；多用來指出方法不當，導致相反效果。"
+    },
+    {
+      "id": "s4-093",
+      "word": "謫",
+      "jyutping": "zaak6",
+      "pinyin": "zhé",
+      "category": "文言／詩詞",
+      "meaning": "解作「官員因過錯或失寵而被降職、流放到遠方」",
+      "example": "慶曆四年春，滕子京謫守巴陵郡。",
+      "answer": "謫",
+      "source": "范仲淹《岳陽樓記》",
+      "classicalNote": "「謫守巴陵郡」＝被貶官到巴陵郡做太守。"
+    },
+    {
+      "id": "s4-094",
+      "word": "廟堂",
+      "jyutping": "miu6 tong4",
+      "pinyin": "miào táng",
+      "category": "文言／詩詞",
+      "meaning": "指朝廷",
+      "example": "居廟堂之高，則憂其民。",
+      "answer": "廟堂",
+      "source": "范仲淹《岳陽樓記》",
+      "classicalNote": "「廟堂」指朝廷；同下一句嘅「江湖」相對，「江湖」指民間或遠離朝廷嘅地方。"
+    },
+    {
+      "id": "s4-095",
+      "word": "弊",
+      "jyutping": "bai6",
+      "pinyin": "bì",
+      "category": "文言／詩詞",
+      "meaning": "解作「毛病、弊端」",
+      "example": "六國破滅，非兵不利，戰不善，弊在賂秦。",
+      "answer": "弊",
+      "source": "蘇洵《六國論》",
+      "classicalNote": "「弊在賂秦」＝六國滅亡嘅弊病在於向秦國賄賂。呢句係全文嘅中心論點。"
+    },
+    {
+      "id": "s4-096",
+      "word": "弗",
+      "jyutping": "fat1",
+      "pinyin": "fú",
+      "category": "文言／詩詞",
+      "meaning": "解作「不」",
+      "example": "嘑爾而與之，行道之人弗受。",
+      "answer": "弗",
+      "source": "孟子《魚我所欲也》",
+      "classicalNote": "「弗受」＝不接受；「嘑爾」形容沒有禮貌地喝叫。"
+    },
+    {
+      "id": "s4-097",
+      "word": "諛",
+      "jyutping": "jyu4",
+      "pinyin": "yú",
+      "category": "文言／詩詞",
+      "meaning": "解作「奉承、討好」",
+      "example": "位卑則足羞，官盛則近諛。",
+      "answer": "諛",
+      "source": "韓愈《師說》",
+      "classicalNote": "「近諛」＝接近於奉承；呢句寫當時士大夫認為，向地位低嘅人學習很羞恥，而向地位高嘅人學習又近乎奉承。"
+    },
+    {
+      "id": "s4-098",
+      "word": "菲薄",
+      "jyutping": "fei2 bok6",
+      "pinyin": "fěi bó",
+      "category": "文言／詩詞",
+      "meaning": "解作「輕視、看不起」",
+      "example": "不宜妄自菲薄，引喻失義，以塞忠諫之路也。",
+      "answer": "菲薄",
+      "source": "諸葛亮《出師表》",
+      "classicalNote": "「妄自菲薄」＝隨便看輕自己；呢度係諸葛亮勸勉後主劉禪。"
+    },
+    {
+      "id": "s4-099",
+      "word": "緣",
+      "jyutping": "jyun4",
+      "pinyin": "yuán",
+      "category": "文言／詩詞",
+      "meaning": "解作「沿著」",
+      "example": "遂命僕人過湘江，緣染溪，斫榛莽，焚茅茷。",
+      "answer": "緣",
+      "source": "柳宗元《始得西山宴游記》",
+      "classicalNote": "「緣染溪」＝沿著染溪前進，記述柳宗元前往西山嘅路線。"
+    },
+    {
+      "id": "s4-100",
+      "word": "加劇",
+      "jyutping": "gaa1 kek6",
+      "pinyin": "jiā jù",
+      "category": "書面語",
+      "meaning": "使嚴重程度增加，或情況變得更嚴重",
+      "example": "長期睡眠不足會加劇學生的疲勞。",
+      "answer": "加劇",
+      "synonym": "惡化、加重",
+      "antonym": "緩解、減輕",
+      "wrongCandidates": [
+        "加據",
+        "家劇"
+      ],
+      "tip": "「加劇」多用喺負面情況，例如矛盾、痛楚、危機。"
+    },
+    {
+      "id": "s4-101",
+      "word": "摒棄",
+      "jyutping": "bing3 hei3",
+      "pinyin": "bìng qì",
+      "category": "書面語",
+      "meaning": "拋棄不好的思想、做法或事物",
+      "example": "討論時應摒棄成見，認真聆聽對方的意見。",
+      "answer": "摒棄",
+      "synonym": "拋棄、捨棄",
+      "antonym": "保留、採納",
+      "wrongCandidates": [
+        "併棄",
+        "摒器"
+      ],
+      "tip": "「摒」係手提旁，讀 bing3，解作排除。"
+    },
+    {
+      "id": "s4-102",
+      "word": "以偏概全",
+      "jyutping": "ji5 pin1 koi3 cyun4",
+      "pinyin": "yǐ piān gài quán",
+      "category": "成語／四字詞",
+      "meaning": "用局部的情況來概括全部",
+      "example": "只訪問一位顧客便斷定整間商店服務欠佳，是以偏概全。",
+      "answer": "以偏概全",
+      "tip": "「偏」指部分；議論文可用此詞批評論據不足、推論過急。"
     }
   ]
 }

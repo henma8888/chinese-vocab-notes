@@ -1221,6 +1221,135 @@
       "answer": "積極",
       "synonym": "主動、進取",
       "antonym": "消極、被動"
+    },
+    {
+      "id": "s1-093",
+      "word": "不知所措",
+      "jyutping": "bat1 zi1 so2 cou3",
+      "pinyin": "bù zhī suǒ cuò",
+      "category": "易錯字",
+      "meaning": "不知道應該怎麼辦，形容非常慌張",
+      "example": "突然停電，大家一時不知所措。",
+      "answer": "不知所措",
+      "radical": "手",
+      "strokes": 11,
+      "wrongCandidates": [
+        "不知所錯",
+        "不知所借"
+      ],
+      "tip": "「措」係手提旁，解作處置、安排；唔好寫成「錯」。"
+    },
+    {
+      "id": "s1-094",
+      "word": "燦爛",
+      "jyutping": "caan3 laan6",
+      "pinyin": "càn làn",
+      "category": "易錯字",
+      "meaning": "光輝鮮明，或形容笑容十分開朗",
+      "example": "她露出燦爛的笑容，向大家揮手。",
+      "answer": "燦爛",
+      "radical": "火",
+      "strokes": 17,
+      "wrongCandidates": [
+        "燦濫",
+        "燦欄"
+      ],
+      "tip": "「燦爛」兩字都係火字旁，表示光彩鮮明。"
+    },
+    {
+      "id": "s1-095",
+      "word": "毛遂自薦",
+      "jyutping": "mou4 seoi6 zi6 zin3",
+      "pinyin": "máo suì zì jiàn",
+      "category": "成語／四字詞",
+      "meaning": "比喻主動推薦自己去擔任某項工作",
+      "example": "班際話劇缺一位旁白，小明毛遂自薦，主動承擔這個角色。",
+      "answer": "毛遂自薦",
+      "tip": "典故講述毛遂主動向平原君推薦自己，隨同出使楚國。「薦」解作推薦。"
+    },
+    {
+      "id": "s1-096",
+      "word": "朝三暮四",
+      "jyutping": "ziu1 saam1 mou6 sei3",
+      "pinyin": "zhāo sān mù sì",
+      "category": "成語／四字詞",
+      "meaning": "比喻常常改變主意，反覆無常",
+      "example": "訂好計劃後就要堅持，不要朝三暮四。",
+      "answer": "朝三暮四",
+      "synonym": "反覆無常、出爾反爾",
+      "tip": "「朝」讀 ziu1，指早上；「暮」指晚上。"
+    },
+    {
+      "id": "s1-097",
+      "word": "儼然",
+      "jyutping": "jim5 jin4",
+      "pinyin": "yǎn rán",
+      "category": "文言／詩詞",
+      "meaning": "古文解作「整齊的樣子」",
+      "example": "土地平曠，屋舍儼然。",
+      "answer": "儼然",
+      "source": "陶淵明《桃花源記》",
+      "classicalNote": "「屋舍儼然」＝房屋排列得整整齊齊。現代漢語中，「儼然」亦常用作「好像、簡直」。"
+    },
+    {
+      "id": "s1-098",
+      "word": "蕃",
+      "jyutping": "faan4",
+      "pinyin": "fán",
+      "category": "文言／詩詞",
+      "meaning": "古文解作「繁多」",
+      "example": "水陸草木之花，可愛者甚蕃。",
+      "answer": "蕃",
+      "source": "周敦頤《愛蓮說》",
+      "classicalNote": "「甚蕃」＝非常多。「蕃」係草字頭，呢度讀 faan4。"
+    },
+    {
+      "id": "s1-099",
+      "word": "案牘",
+      "jyutping": "on3 duk6",
+      "pinyin": "àn dú",
+      "category": "文言／詩詞",
+      "meaning": "指官府的公文",
+      "example": "無絲竹之亂耳，無案牘之勞形。",
+      "answer": "案牘",
+      "source": "劉禹錫《陋室銘》",
+      "classicalNote": "「案牘之勞形」＝處理公文令身體勞累；前文「絲竹」指音樂。"
+    },
+    {
+      "id": "s1-100",
+      "word": "引發",
+      "jyutping": "jan5 faat3",
+      "pinyin": "yǐn fā",
+      "category": "書面語",
+      "meaning": "引起、導致某種情況發生",
+      "example": "這部電影引發了同學對環保問題的討論。",
+      "answer": "引發",
+      "synonym": "引起、導致",
+      "tip": "後面接討論、爭議、問題或事故等結果，可用於好壞不同嘅情況。"
+    },
+    {
+      "id": "s1-101",
+      "word": "反之",
+      "jyutping": "faan2 zi1",
+      "pinyin": "fǎn zhī",
+      "category": "書面語",
+      "meaning": "反過來說，指相反的情況",
+      "example": "每天運動有助保持健康；反之，長期缺乏運動會令體能下降。",
+      "answer": "反之",
+      "synonym": "相反",
+      "tip": "常用喺句首，帶出同前文相反嘅情況。"
+    },
+    {
+      "id": "s1-102",
+      "word": "樂觀",
+      "jyutping": "lok6 gun1",
+      "pinyin": "lè guān",
+      "category": "近反義／辨析",
+      "meaning": "對事情抱有良好的預期，心情開朗",
+      "example": "雖然比賽遇到困難，隊員仍然保持樂觀。",
+      "answer": "樂觀",
+      "synonym": "開朗、豁達",
+      "antonym": "悲觀"
     }
   ]
 }

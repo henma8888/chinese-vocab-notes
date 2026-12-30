@@ -1319,6 +1319,144 @@
       "answer": "春江水暖鴨先知",
       "source": "蘇軾《惠崇春江晚景》",
       "classicalNote": "「先」解作最早；「知」解作知道、察覺。詩句上句寫桃花盛開。"
+    },
+    {
+      "id": "p1-093",
+      "word": "鉛筆",
+      "jyutping": "jyun4 bat1",
+      "pinyin": "qiān bǐ",
+      "category": "易錯字",
+      "meaning": "筆芯由石墨製成、寫下的字可以用橡皮擦掉的筆",
+      "example": "我用鉛筆在圖畫紙上畫畫。",
+      "answer": "鉛筆",
+      "radical": "金",
+      "strokes": 13,
+      "wrongCandidates": [
+        "沿筆",
+        "鉛畢"
+      ],
+      "tip": "「鉛」係金字旁。鉛筆嘅筆芯其實係石墨，並唔係金屬鉛。"
+    },
+    {
+      "id": "p1-094",
+      "word": "公園",
+      "jyutping": "gung1 jyun2",
+      "pinyin": "gōng yuán",
+      "category": "易錯字",
+      "meaning": "供大眾休息、遊玩的園林或場地",
+      "example": "放學後，我和同學在公園野餐。",
+      "answer": "公園",
+      "radical": "囗",
+      "strokes": 13,
+      "wrongCandidates": [
+        "公圓",
+        "公遠"
+      ],
+      "tip": "「園」外面係大口框，入面有「袁」，指有範圍嘅園林；「圓」指圓形。"
+    },
+    {
+      "id": "p1-095",
+      "word": "一面鏡子",
+      "jyutping": "jat1 min6 geng3 zi2",
+      "pinyin": "yí miàn jìng zi",
+      "category": "量詞／搭配",
+      "meaning": "量詞「面」用來數鏡子、旗幟等有平面的東西",
+      "example": "睡房的牆上掛著一面鏡子。",
+      "answer": "一面鏡子",
+      "radical": "面",
+      "strokes": 9,
+      "wrongCandidates": [
+        "一匹鏡子",
+        "一艘鏡子"
+      ],
+      "tip": "鏡子有平面，所以用「面」：一面鏡子、一面旗。"
+    },
+    {
+      "id": "p1-096",
+      "word": "一滴水",
+      "jyutping": "jat1 dik6 seoi2",
+      "pinyin": "yì dī shuǐ",
+      "category": "量詞／搭配",
+      "meaning": "量詞「滴」用來數一點點落下的液體",
+      "example": "樹葉上掛著一滴水，在陽光下閃閃發亮。",
+      "answer": "一滴水",
+      "radical": "水",
+      "strokes": 14,
+      "wrongCandidates": [
+        "一棟水",
+        "一頂水"
+      ],
+      "tip": "「滴」係三點水，同液體有關：一滴水、一滴眼淚。"
+    },
+    {
+      "id": "p1-097",
+      "word": "春暖花開",
+      "jyutping": "ceon1 nyun5 faa1 hoi1",
+      "pinyin": "chūn nuǎn huā kāi",
+      "category": "成語／四字詞",
+      "meaning": "春天天氣轉暖，百花開放",
+      "example": "春暖花開的時候，我們到郊外看看各種花朵。",
+      "answer": "春暖花開",
+      "tip": "由「春暖」同「花開」組成，形容春日景色美好。"
+    },
+    {
+      "id": "p1-098",
+      "word": "人山人海",
+      "jyutping": "jan4 saan1 jan4 hoi2",
+      "pinyin": "rén shān rén hǎi",
+      "category": "成語／四字詞",
+      "meaning": "形容聚集的人非常多",
+      "example": "廟會上人山人海，十分熱鬧。",
+      "answer": "人山人海",
+      "tip": "將人群比作山同海，形容人多。"
+    },
+    {
+      "id": "p1-099",
+      "word": "疲倦",
+      "jyutping": "pei4 gyun6",
+      "pinyin": "pí juàn",
+      "category": "近反義／辨析",
+      "meaning": "因為勞累而想休息",
+      "example": "跑了三圈之後，我覺得很疲倦。",
+      "answer": "疲倦",
+      "synonym": "疲累",
+      "antonym": "精神飽滿"
+    },
+    {
+      "id": "p1-100",
+      "word": "溫柔",
+      "jyutping": "wan1 jau4",
+      "pinyin": "wēn róu",
+      "category": "近反義／辨析",
+      "meaning": "性情、聲音或動作和順而不粗暴",
+      "example": "媽媽用溫柔的聲音哄弟弟睡覺。",
+      "answer": "溫柔",
+      "synonym": "柔和",
+      "antonym": "粗暴"
+    },
+    {
+      "id": "p1-101",
+      "word": "兒童散學歸來早",
+      "jyutping": "ji4 tung4 saan3 hok6 gwai1 loi4 zou2",
+      "pinyin": "ér tóng sàn xué guī lái zǎo",
+      "category": "文言／詩詞",
+      "meaning": "孩子們放學後很早回家",
+      "example": "兒童散學歸來早，忙趁東風放紙鳶。",
+      "answer": "兒童散學歸來早",
+      "source": "高鼎《村居》",
+      "classicalNote": "「散學」解作放學；「紙鳶」指風箏。鳶讀 jyun1。"
+    },
+    {
+      "id": "p1-102",
+      "word": "野渡無人舟自橫",
+      "jyutping": "je5 dou6 mou4 jan4 zau1 zi6 waang4",
+      "pinyin": "yě dù wú rén zhōu zì héng",
+      "category": "文言／詩詞",
+      "meaning": "荒野的渡口沒有人，小船獨自橫在水面上",
+      "example": "春潮帶雨晚來急，野渡無人舟自橫。",
+      "answer": "野渡無人舟自橫",
+      "source": "韋應物《滁州西澗》",
+      "classicalNote": "「野渡」指郊野嘅渡口；「舟」解作船。"
     }
   ]
 }
