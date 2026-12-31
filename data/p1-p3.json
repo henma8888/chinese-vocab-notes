@@ -1457,6 +1457,146 @@
       "answer": "野渡無人舟自橫",
       "source": "韋應物《滁州西澗》",
       "classicalNote": "「野渡」指郊野嘅渡口；「舟」解作船。"
+    },
+    {
+      "id": "p1-103",
+      "word": "蜜蜂",
+      "jyutping": "mat6 fung1",
+      "pinyin": "mì fēng",
+      "category": "易錯字",
+      "meaning": "會採集花蜜、釀蜜的昆蟲",
+      "example": "一隻蜜蜂在花叢中飛來飛去。",
+      "answer": "蜜蜂",
+      "radical": "虫",
+      "strokes": 13,
+      "wrongCandidates": [
+        "蜜峰",
+        "密蜂"
+      ],
+      "tip": "「蜂」係蟲字旁，指昆蟲；「峰」係山字旁，指山峰。"
+    },
+    {
+      "id": "p1-104",
+      "word": "等待",
+      "jyutping": "dang2 doi6",
+      "pinyin": "děng dài",
+      "category": "易錯字",
+      "meaning": "停下來等候某人來到或某事發生",
+      "example": "我們在車站排隊等待校車。",
+      "answer": "等待",
+      "radical": "彳",
+      "strokes": 9,
+      "wrongCandidates": [
+        "等侍",
+        "等特"
+      ],
+      "tip": "「待」左邊係雙人旁；「侍」左邊係單人旁，指侍候別人。"
+    },
+    {
+      "id": "p1-105",
+      "word": "一座山",
+      "jyutping": "jat1 zo6 saan1",
+      "pinyin": "yí zuò shān",
+      "category": "量詞／搭配",
+      "meaning": "量詞「座」用來數山、橋樑等大型而固定的物體",
+      "example": "我們的學校後面有一座山。",
+      "answer": "一座山",
+      "radical": "广",
+      "strokes": 10,
+      "wrongCandidates": [
+        "一滴山",
+        "一匹山"
+      ],
+      "tip": "「座」常用嚟數大型而且固定嘅事物：一座山、一座橋。"
+    },
+    {
+      "id": "p1-106",
+      "word": "一杯茶",
+      "jyutping": "jat1 bui1 caa4",
+      "pinyin": "yì bēi chá",
+      "category": "量詞／搭配",
+      "meaning": "量詞「杯」用來數以杯子盛載的飲品",
+      "example": "媽媽給外婆倒了一杯茶。",
+      "answer": "一杯茶",
+      "radical": "木",
+      "strokes": 8,
+      "wrongCandidates": [
+        "一艘茶",
+        "一頂茶"
+      ],
+      "tip": "用杯子裝嘅飲品可以用「杯」：一杯茶、一杯牛奶。"
+    },
+    {
+      "id": "p1-107",
+      "word": "山清水秀",
+      "jyutping": "saan1 cing1 seoi2 sau3",
+      "pinyin": "shān qīng shuǐ xiù",
+      "category": "成語／四字詞",
+      "meaning": "形容山和水的景色清麗優美",
+      "example": "爺爺的家鄉山清水秀，吸引了許多遊客。",
+      "answer": "山清水秀",
+      "synonym": "風景秀麗",
+      "tip": "將山水寫得清澈秀麗，形容自然風景好靚。"
+    },
+    {
+      "id": "p1-108",
+      "word": "東張西望",
+      "jyutping": "dung1 zoeng1 sai1 mong6",
+      "pinyin": "dōng zhāng xī wàng",
+      "category": "成語／四字詞",
+      "meaning": "向四周觀看，形容好奇地尋找或觀察",
+      "example": "小狗在公園門口東張西望，尋找主人。",
+      "answer": "東張西望",
+      "synonym": "左顧右盼",
+      "tip": "「張望」解作向遠處或四周看；「東」同「西」代表各個方向。"
+    },
+    {
+      "id": "p1-109",
+      "word": "漂亮",
+      "jyutping": "piu3 loeng6",
+      "pinyin": "piào liang",
+      "category": "近反義／辨析",
+      "meaning": "外表好看",
+      "example": "妹妹穿了一條漂亮的裙子。",
+      "answer": "漂亮",
+      "synonym": "美麗",
+      "antonym": "醜陋"
+    },
+    {
+      "id": "p1-110",
+      "word": "喜歡",
+      "jyutping": "hei2 fun1",
+      "pinyin": "xǐ huan",
+      "category": "近反義／辨析",
+      "meaning": "對人或事物有好感，或對某件事感興趣",
+      "example": "我最喜歡在下雨天看書。",
+      "answer": "喜歡",
+      "synonym": "喜愛",
+      "antonym": "討厭"
+    },
+    {
+      "id": "p1-111",
+      "word": "孤舟蓑笠翁",
+      "jyutping": "gu1 zau1 so1 lap1 jung1",
+      "pinyin": "gū zhōu suō lì wēng",
+      "category": "文言／詩詞",
+      "meaning": "一位穿蓑衣、戴斗笠的老人獨自坐在小船上",
+      "example": "孤舟蓑笠翁，獨釣寒江雪。",
+      "answer": "孤舟蓑笠翁",
+      "source": "柳宗元《江雪》",
+      "classicalNote": "「孤」解作單獨；「舟」指小船；「蓑笠翁」指穿蓑衣、戴斗笠嘅老人。"
+    },
+    {
+      "id": "p1-112",
+      "word": "小娃撐小艇",
+      "jyutping": "siu2 waa1 caang1 siu2 teng5",
+      "pinyin": "xiǎo wá chēng xiǎo tǐng",
+      "category": "文言／詩詞",
+      "meaning": "小孩子撐著一艘小船",
+      "example": "小娃撐小艇，偷採白蓮回。",
+      "answer": "小娃撐小艇",
+      "source": "白居易《池上》",
+      "classicalNote": "「小娃」指小孩；「小艇」指小船。下句寫小孩偷偷採了白蓮回來。"
     }
   ]
 }

@@ -1283,6 +1283,136 @@
       "example": "只訪問一位顧客便斷定整間商店服務欠佳，是以偏概全。",
       "answer": "以偏概全",
       "tip": "「偏」指部分；議論文可用此詞批評論據不足、推論過急。"
+    },
+    {
+      "id": "s4-103",
+      "word": "集",
+      "jyutping": "zaap6",
+      "pinyin": "jí",
+      "category": "文言／詩詞",
+      "meaning": "解作「鳥停歇、棲止」",
+      "example": "沙鷗翔集，錦鱗游泳。",
+      "answer": "集",
+      "source": "范仲淹《岳陽樓記》",
+      "classicalNote": "「沙鷗翔集」＝沙鷗時而飛翔，時而停歇。「集」本義係群鳥停喺樹木上。"
+    },
+    {
+      "id": "s4-104",
+      "word": "備",
+      "jyutping": "bei6",
+      "pinyin": "bèi",
+      "category": "文言／詩詞",
+      "meaning": "解作「詳盡、完備」",
+      "example": "此則岳陽樓之大觀也，前人之述備矣。",
+      "answer": "備",
+      "source": "范仲淹《岳陽樓記》",
+      "classicalNote": "「前人之述備矣」＝前人對岳陽樓景色嘅描述已經好詳盡。"
+    },
+    {
+      "id": "s4-105",
+      "word": "厥",
+      "jyutping": "kyut3",
+      "pinyin": "jué",
+      "category": "文言／詩詞",
+      "meaning": "解作「其、他們的」",
+      "example": "思厥先祖父，暴霜露，斬荊棘，以有尺寸之地。",
+      "answer": "厥",
+      "source": "蘇洵《六國論》",
+      "classicalNote": "「厥先祖父」＝六國諸侯嘅先人。作者感嘆六國後人唔珍惜祖先開創嘅土地。"
+    },
+    {
+      "id": "s4-106",
+      "word": "躬",
+      "jyutping": "gung1",
+      "pinyin": "gōng",
+      "category": "文言／詩詞",
+      "meaning": "解作「親身、親自」",
+      "example": "臣本布衣，躬耕於南陽。",
+      "answer": "躬",
+      "source": "諸葛亮《出師表》",
+      "classicalNote": "「躬耕」＝親自耕種，寫諸葛亮出仕前喺南陽過著平民生活。"
+    },
+    {
+      "id": "s4-107",
+      "word": "顧",
+      "jyutping": "gu3",
+      "pinyin": "gù",
+      "category": "文言／詩詞",
+      "meaning": "解作「拜訪」",
+      "example": "猥自枉屈，三顧臣於草廬之中。",
+      "answer": "顧",
+      "source": "諸葛亮《出師表》",
+      "classicalNote": "「三顧臣」＝三次拜訪我。呢度寫劉備親身到草廬拜訪諸葛亮。"
+    },
+    {
+      "id": "s4-108",
+      "word": "庸",
+      "jyutping": "jung4",
+      "pinyin": "yōng",
+      "category": "文言／詩詞",
+      "meaning": "解作「豈、難道」",
+      "example": "夫庸知其年之先後生於吾乎？",
+      "answer": "庸",
+      "source": "韓愈《師說》",
+      "classicalNote": "「庸」係反問副詞，解作豈、難道。韓愈表示只要學習道理，就唔會計較對方年紀比自己大定細。"
+    },
+    {
+      "id": "s4-109",
+      "word": "貽",
+      "jyutping": "ji4",
+      "pinyin": "yí",
+      "category": "文言／詩詞",
+      "meaning": "解作「贈送」",
+      "example": "余嘉其能行古道，作《師說》以貽之。",
+      "answer": "貽",
+      "source": "韓愈《師說》",
+      "classicalNote": "「以貽之」＝用嚟贈送畀李蟠。「嘉」解作讚許。"
+    },
+    {
+      "id": "s4-110",
+      "word": "鞏固",
+      "jyutping": "gung2 gu3",
+      "pinyin": "gǒng gù",
+      "category": "書面語",
+      "meaning": "使原有的基礎更加牢固，或形容牢固而不易動搖",
+      "example": "定期溫習有助鞏固學生所學的知識。",
+      "answer": "鞏固",
+      "synonym": "穩固、加強",
+      "antonym": "動搖、削弱",
+      "wrongCandidates": [
+        "恐固",
+        "鞏故"
+      ],
+      "tip": "常用於鞏固知識、鞏固地位、鞏固關係等搭配。"
+    },
+    {
+      "id": "s4-111",
+      "word": "體現",
+      "jyutping": "tai2 jin6",
+      "pinyin": "tǐ xiàn",
+      "category": "書面語",
+      "meaning": "透過具體的事物或行為表現出某種性質或思想",
+      "example": "這項城市規劃體現了照顧長者需要的理念。",
+      "answer": "體現",
+      "synonym": "彰顯、反映",
+      "antonym": "掩蓋、隱藏",
+      "wrongCandidates": [
+        "替現",
+        "禮現"
+      ],
+      "tip": "「體現」嘅主語多係具體事物或行為，賓語多係抽象嘅理念、精神或價值。"
+    },
+    {
+      "id": "s4-112",
+      "word": "眾說紛紜",
+      "jyutping": "zung3 syut3 fan1 wan4",
+      "pinyin": "zhòng shuō fēn yún",
+      "category": "成語／四字詞",
+      "meaning": "形容人多嘴雜，各有各的說法",
+      "example": "對於這項新政策的成效，社會上眾說紛紜。",
+      "answer": "眾說紛紜",
+      "synonym": "莫衷一是",
+      "tip": "「紛紜」形容多而雜亂。議論文章可喺開頭用呢個詞帶出爭議。"
     }
   ]
 }

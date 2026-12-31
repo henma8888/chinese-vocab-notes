@@ -1350,6 +1350,136 @@
       "answer": "樂觀",
       "synonym": "開朗、豁達",
       "antonym": "悲觀"
+    },
+    {
+      "id": "s1-103",
+      "word": "辜負",
+      "jyutping": "gu1 fu6",
+      "pinyin": "gū fù",
+      "category": "易錯字",
+      "meaning": "沒有做到別人的期望，或沒有好好利用機會",
+      "example": "我一定會努力練習，不辜負教練的期望。",
+      "answer": "辜負",
+      "radical": "辛",
+      "strokes": 12,
+      "wrongCandidates": [
+        "孤負",
+        "辜復"
+      ],
+      "tip": "「辜負」嘅「辜」下半係「辛」，唔好寫成孤獨嘅「孤」。"
+    },
+    {
+      "id": "s1-104",
+      "word": "妨礙",
+      "jyutping": "fong4 ngoi6",
+      "pinyin": "fáng ài",
+      "category": "易錯字",
+      "meaning": "阻礙事情進行，或使事情受到不利影響",
+      "example": "施工的噪音妨礙了居民休息。",
+      "answer": "妨礙",
+      "radical": "石",
+      "strokes": 19,
+      "wrongCandidates": [
+        "防礙",
+        "妨疑"
+      ],
+      "tip": "「妨」解作阻礙、損害；「防」指防範、防止。兩個字讀音相同，但意思不同。"
+    },
+    {
+      "id": "s1-105",
+      "word": "指鹿為馬",
+      "jyutping": "zi2 luk6 wai4 maa5",
+      "pinyin": "zhǐ lù wéi mǎ",
+      "category": "成語／四字詞",
+      "meaning": "比喻故意顛倒是非黑白",
+      "example": "他明知這是事實，卻指鹿為馬，聲稱事情從未發生。",
+      "answer": "指鹿為馬",
+      "source": "《史記‧秦始皇本紀》",
+      "tip": "典故講述趙高向秦二世獻鹿，並故意說那是馬。「為」讀 wai4，解作作為、當作。"
+    },
+    {
+      "id": "s1-106",
+      "word": "削足適履",
+      "jyutping": "soek3 zuk1 sik1 lei5",
+      "pinyin": "xuē zú shì lǚ",
+      "category": "成語／四字詞",
+      "meaning": "比喻無理遷就現成條件，或不顧實際情況硬套某種規定",
+      "example": "應按學生的需要調整課程，不要削足適履，令所有人接受完全相同的安排。",
+      "answer": "削足適履",
+      "source": "《淮南子‧說林訓》",
+      "tip": "「適」解作適應；「履」指鞋。原意係削去腳趾去遷就鞋子。"
+    },
+    {
+      "id": "s1-107",
+      "word": "落英",
+      "jyutping": "lok6 jing1",
+      "pinyin": "luò yīng",
+      "category": "文言／詩詞",
+      "meaning": "古文指「落下的花瓣」",
+      "example": "芳草鮮美，落英繽紛。",
+      "answer": "落英",
+      "source": "陶淵明《桃花源記》",
+      "classicalNote": "「落英」＝落下嘅花瓣；「繽紛」形容繁多而雜亂。一說「落」解作初開。"
+    },
+    {
+      "id": "s1-108",
+      "word": "阡陌",
+      "jyutping": "cin1 mak6",
+      "pinyin": "qiān mò",
+      "category": "文言／詩詞",
+      "meaning": "指田間縱橫交錯的小路",
+      "example": "阡陌交通，雞犬相聞。",
+      "answer": "阡陌",
+      "source": "陶淵明《桃花源記》",
+      "classicalNote": "「阡陌交通」＝田間小路縱橫交錯、互相相通。「阡」同「陌」都係左耳旁。"
+    },
+    {
+      "id": "s1-109",
+      "word": "馨",
+      "jyutping": "hing1",
+      "pinyin": "xīn",
+      "category": "文言／詩詞",
+      "meaning": "古文解作「香氣，比喻美好的品德」",
+      "example": "斯是陋室，惟吾德馨。",
+      "answer": "馨",
+      "source": "劉禹錫《陋室銘》",
+      "classicalNote": "「惟吾德馨」＝只因我嘅品德美好，令簡陋嘅屋子都顯得高雅。「馨」本指散布到遠處嘅香氣。"
+    },
+    {
+      "id": "s1-110",
+      "word": "以致",
+      "jyutping": "ji5 zi3",
+      "pinyin": "yǐ zhì",
+      "category": "書面語",
+      "meaning": "用來引出上文原因所造成的結果，多指不好的結果",
+      "example": "他昨晚睡得太晚，以致今早起不來，上學遲到了。",
+      "answer": "以致",
+      "synonym": "導致、因而",
+      "tip": "分清「以至」同「以致」：「以致」強調不良結果；「以至」多表示程度加深或範圍延伸。"
+    },
+    {
+      "id": "s1-111",
+      "word": "針對",
+      "jyutping": "zam1 deoi3",
+      "pinyin": "zhēn duì",
+      "category": "書面語",
+      "meaning": "對準某一對象或問題來採取行動",
+      "example": "學校針對課室噪音問題，制定了新的守則。",
+      "answer": "針對",
+      "synonym": "對準、面向",
+      "tip": "「針對」後面通常接具體嘅問題、情況或對象，多用於書面報告。"
+    },
+    {
+      "id": "s1-112",
+      "word": "謹慎",
+      "jyutping": "gan2 san6",
+      "pinyin": "jǐn shèn",
+      "category": "近反義／辨析",
+      "meaning": "說話或做事小心，不輕率",
+      "example": "過馬路時要謹慎，先看清楚左右兩邊。",
+      "answer": "謹慎",
+      "synonym": "小心、慎重",
+      "antonym": "魯莽、草率"
     }
   ]
 }

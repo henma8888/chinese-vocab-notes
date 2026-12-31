@@ -1346,6 +1346,136 @@
       "answer": "否則",
       "synonym": "不然、要不然",
       "tip": "「否」解作不；「則」表示結果。前半句通常係建議或條件。"
+    },
+    {
+      "id": "p4-103",
+      "word": "秘密",
+      "jyutping": "bei3 mat6",
+      "pinyin": "mì mì",
+      "category": "易錯字",
+      "meaning": "不讓別人知道的事情",
+      "example": "我答應替好朋友保守秘密。",
+      "answer": "秘密",
+      "radical": "宀",
+      "strokes": 11,
+      "wrongCandidates": [
+        "秘蜜",
+        "泌密"
+      ],
+      "tip": "「秘密」嘅「密」指隱藏；「蜜」下半係「虫」，同蜂蜜有關。"
+    },
+    {
+      "id": "p4-104",
+      "word": "浪費",
+      "jyutping": "long6 fai3",
+      "pinyin": "làng fèi",
+      "category": "易錯字",
+      "meaning": "無謂地使用錢財、時間或物品",
+      "example": "用完自來水要關水龍頭，不要浪費水。",
+      "answer": "浪費",
+      "radical": "貝",
+      "strokes": 12,
+      "wrongCandidates": [
+        "浪廢",
+        "狼費"
+      ],
+      "tip": "「浪費」嘅「費」係貝部，同花費有關；「廢」指廢棄、沒有用。"
+    },
+    {
+      "id": "p4-105",
+      "word": "爭先恐後",
+      "jyutping": "zang1 sin1 hung2 hau6",
+      "pinyin": "zhēng xiān kǒng hòu",
+      "category": "成語／四字詞",
+      "meaning": "爭著往前，唯恐落在別人後面",
+      "example": "下課鐘一響，同學們爭先恐後地跑到操場。",
+      "answer": "爭先恐後",
+      "synonym": "你追我趕",
+      "tip": "「恐後」解作恐怕落後。呢個詞可形容積極，但喺樓梯或門口爭先恐後就會有危險。"
+    },
+    {
+      "id": "p4-106",
+      "word": "不約而同",
+      "jyutping": "bat1 joek3 ji4 tung4",
+      "pinyin": "bù yuē ér tóng",
+      "category": "成語／四字詞",
+      "meaning": "沒有事先商量，彼此的想法或行動卻相同",
+      "example": "看到精彩的表演，觀眾不約而同地站起來鼓掌。",
+      "answer": "不約而同",
+      "synonym": "不謀而合",
+      "tip": "「約」解作約定；形容大家巧合地做同一件事或有相同想法。"
+    },
+    {
+      "id": "p4-107",
+      "word": "津津有味",
+      "jyutping": "zeon1 zeon1 jau5 mei6",
+      "pinyin": "jīn jīn yǒu wèi",
+      "category": "成語／四字詞",
+      "meaning": "形容吃東西或聽故事、看書時很有滋味或興趣",
+      "example": "弟弟津津有味地吃著奶奶做的餃子。",
+      "answer": "津津有味",
+      "synonym": "興致勃勃",
+      "antonym": "索然無味",
+      "tip": "「津津」形容有滋味、有興趣，常用於飲食、閱讀或聽故事。"
+    },
+    {
+      "id": "p4-108",
+      "word": "分",
+      "jyutping": "fan1 / fan6",
+      "pinyin": "fēn / fèn",
+      "category": "近反義／辨析",
+      "meaning": "讀 fan1 指「分開」或時間、成績的單位；讀 fan6 指「本分、名分、分量」",
+      "example": "老師把全班同學分成四組。",
+      "answer": "分",
+      "tip": "多音字：fan1（分開／分數）vs fan6（本分／過分）。例句中嘅「分」讀 fan1。"
+    },
+    {
+      "id": "p4-109",
+      "word": "敏捷",
+      "jyutping": "man5 zit6",
+      "pinyin": "mǐn jié",
+      "category": "近反義／辨析",
+      "meaning": "動作或反應迅速而靈活",
+      "example": "那隻猴子敏捷地跳到另一棵樹上。",
+      "answer": "敏捷",
+      "synonym": "靈敏、靈活",
+      "antonym": "遲鈍"
+    },
+    {
+      "id": "p4-110",
+      "word": "海內存知己",
+      "jyutping": "hoi2 noi6 cyun4 zi1 gei2",
+      "pinyin": "hǎi nèi cún zhī jǐ",
+      "category": "文言／詩詞",
+      "meaning": "四海之內總有瞭解自己的知心朋友",
+      "example": "海內存知己，天涯若比鄰。",
+      "answer": "海內存知己",
+      "source": "王勃《送杜少府之任蜀州》",
+      "classicalNote": "「海內」指四海之內，即全國；「知己」指互相瞭解嘅朋友。下句解作即使遠在天邊，兩人仍然像鄰居一樣親近。"
+    },
+    {
+      "id": "p4-111",
+      "word": "例如",
+      "jyutping": "lai6 jyu4",
+      "pinyin": "lì rú",
+      "category": "書面語",
+      "meaning": "用來引出說明前文的例子",
+      "example": "我們可以吃多些水果，例如蘋果和香蕉。",
+      "answer": "例如",
+      "synonym": "比如、譬如",
+      "tip": "「例如」後面接住具體例子，常見於說明文。"
+    },
+    {
+      "id": "p4-112",
+      "word": "以便",
+      "jyutping": "ji5 bin6",
+      "pinyin": "yǐ biàn",
+      "category": "書面語",
+      "meaning": "表示為了使下文所說的目的容易實現",
+      "example": "請提前把資料交給我，以便我安排明天的活動。",
+      "answer": "以便",
+      "synonym": "好讓",
+      "tip": "「以便」後面通常接想達成嘅目的；「以免」後面就接想避免嘅壞事。"
     }
   ]
 }
