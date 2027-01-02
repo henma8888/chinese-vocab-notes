@@ -1413,6 +1413,136 @@
       "answer": "眾說紛紜",
       "synonym": "莫衷一是",
       "tip": "「紛紜」形容多而雜亂。議論文章可喺開頭用呢個詞帶出爭議。"
+    },
+    {
+      "id": "s4-113",
+      "word": "陟",
+      "jyutping": "zik1",
+      "pinyin": "zhì",
+      "category": "文言／詩詞",
+      "meaning": "解作「提升、獎賞」",
+      "example": "陟罰臧否，不宜異同。",
+      "answer": "陟",
+      "source": "諸葛亮《出師表》",
+      "classicalNote": "「陟罰臧否」＝獎賞、懲罰，評定好壞。諸葛亮勸後主賞罰分明，宮中府中不應有差別。"
+    },
+    {
+      "id": "s4-114",
+      "word": "臧",
+      "jyutping": "zong1",
+      "pinyin": "zāng",
+      "category": "文言／詩詞",
+      "meaning": "解作「善、好」",
+      "example": "陟罰臧否，不宜異同。",
+      "answer": "臧",
+      "source": "諸葛亮《出師表》",
+      "classicalNote": "「臧」指善；「否」讀 pei2，指惡。「臧否」即評論人物好壞。"
+    },
+    {
+      "id": "s4-115",
+      "word": "咨",
+      "jyutping": "zi1",
+      "pinyin": "zī",
+      "category": "文言／詩詞",
+      "meaning": "解作「詢問、商量」",
+      "example": "愚以為宮中之事，事無大小，悉以咨之，然後施行。",
+      "answer": "咨",
+      "source": "諸葛亮《出師表》",
+      "classicalNote": "「悉以咨之」＝全部拿去詢問他們（郭攸之、費禕、董允）。「悉」解作全部。"
+    },
+    {
+      "id": "s4-116",
+      "word": "裨",
+      "jyutping": "bei1",
+      "pinyin": "bì",
+      "category": "文言／詩詞",
+      "meaning": "解作「補益、彌補」",
+      "example": "必能裨補闕漏，有所廣益。",
+      "answer": "裨",
+      "source": "諸葛亮《出師表》",
+      "classicalNote": "「裨補闕漏」＝補救缺點和疏漏。「闕」通「缺」。"
+    },
+    {
+      "id": "s4-117",
+      "word": "偕",
+      "jyutping": "gaai1",
+      "pinyin": "xié",
+      "category": "文言／詩詞",
+      "meaning": "解作「一起、一同」",
+      "example": "登斯樓也，則有心曠神怡，寵辱偕忘，把酒臨風，其喜洋洋者矣。",
+      "answer": "偕",
+      "source": "范仲淹《岳陽樓記》",
+      "classicalNote": "「寵辱偕忘」＝榮耀和屈辱一起忘記。「偕」亦讀 haai4。"
+    },
+    {
+      "id": "s4-118",
+      "word": "彌",
+      "jyutping": "nei4",
+      "pinyin": "mí",
+      "category": "文言／詩詞",
+      "meaning": "解作「更加、越」",
+      "example": "奉之彌繁，侵之愈急。",
+      "answer": "彌",
+      "source": "蘇洵《六國論》",
+      "classicalNote": "「奉之彌繁，侵之愈急」＝送給秦國嘅土地越多，秦國侵略就越急。「彌」同「愈」都解作更加。"
+    },
+    {
+      "id": "s4-119",
+      "word": "嚮",
+      "jyutping": "hoeng3",
+      "pinyin": "xiàng",
+      "category": "文言／詩詞",
+      "meaning": "解作「從前、先前」",
+      "example": "然後知吾嚮之未始游，游於是乎始。",
+      "answer": "嚮",
+      "source": "柳宗元《始得西山宴游記》",
+      "classicalNote": "「吾嚮之未始游」＝我以前未曾真正遊覽過。作者登上西山後，才明白從前的遊玩不算真正的遊覽。"
+    },
+    {
+      "id": "s4-120",
+      "word": "凸顯",
+      "jyutping": "dat6 hin2",
+      "pinyin": "tū xiǎn",
+      "category": "書面語",
+      "meaning": "清楚地顯露出來，或使某事物顯得突出",
+      "example": "這次調查結果凸顯了青少年睡眠不足的問題。",
+      "answer": "凸顯",
+      "synonym": "突顯、彰顯",
+      "antonym": "掩蓋、淡化",
+      "wrongCandidates": [
+        "凹顯",
+        "凸賢"
+      ],
+      "tip": "「凸」指鼓起、突出；「凸顯」常用於問題、矛盾、特點等抽象事物。"
+    },
+    {
+      "id": "s4-121",
+      "word": "蘊含",
+      "jyutping": "wan2 ham4",
+      "pinyin": "yùn hán",
+      "category": "書面語",
+      "meaning": "包含在事物內部而未明顯表露",
+      "example": "這則寓言蘊含深刻的道理，值得細心體會。",
+      "answer": "蘊含",
+      "synonym": "包含、蘊藏",
+      "antonym": "表露、顯露",
+      "wrongCandidates": [
+        "溫含",
+        "蘊函"
+      ],
+      "tip": "「蘊含」多指內在嘅道理、情感或意義；「蘊涵」意思相近，但較常用於邏輯學。"
+    },
+    {
+      "id": "s4-122",
+      "word": "莫衷一是",
+      "jyutping": "mok6 cung1 jat1 si6",
+      "pinyin": "mò zhōng yí shì",
+      "category": "成語／四字詞",
+      "meaning": "形容意見分歧，不能得出一致的結論",
+      "example": "對於應否延長開放時間，居民意見莫衷一是。",
+      "answer": "莫衷一是",
+      "synonym": "眾說紛紜",
+      "tip": "「衷」解作決斷；「莫衷一是」指不能斷定哪一方正確。議論文可用嚟交代爭議背景。"
     }
   ]
 }

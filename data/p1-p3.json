@@ -1597,6 +1597,146 @@
       "answer": "小娃撐小艇",
       "source": "白居易《池上》",
       "classicalNote": "「小娃」指小孩；「小艇」指小船。下句寫小孩偷偷採了白蓮回來。"
+    },
+    {
+      "id": "p1-113",
+      "word": "藍天",
+      "jyutping": "laam4 tin1",
+      "pinyin": "lán tiān",
+      "category": "易錯字",
+      "meaning": "藍色的天空",
+      "example": "雨停了，藍天白雲真美麗。",
+      "answer": "藍天",
+      "radical": "艸",
+      "strokes": 18,
+      "wrongCandidates": [
+        "籃天",
+        "藍夭"
+      ],
+      "tip": "「藍」係草字頭，指顏色；「籃」係竹字頭，如籃球、籃子。"
+    },
+    {
+      "id": "p1-114",
+      "word": "休息",
+      "jyutping": "jau1 sik1",
+      "pinyin": "xiū xi",
+      "category": "易錯字",
+      "meaning": "暫時停止活動，讓身體或精神恢復過來",
+      "example": "跑完步後，我們坐在樹下休息。",
+      "answer": "休息",
+      "radical": "人",
+      "strokes": 6,
+      "wrongCandidates": [
+        "休習",
+        "修息"
+      ],
+      "tip": "「休」係單人旁加「木」，指人靠著樹休息；唔好寫成學習嘅「習」。"
+    },
+    {
+      "id": "p1-115",
+      "word": "一支筆",
+      "jyutping": "jat1 zi1 bat1",
+      "pinyin": "yì zhī bǐ",
+      "category": "量詞／搭配",
+      "meaning": "量詞「支」用來數筆等細長的東西",
+      "example": "我向同學借了一支筆。",
+      "answer": "一支筆",
+      "radical": "支",
+      "strokes": 4,
+      "wrongCandidates": [
+        "一艘筆",
+        "一頂筆"
+      ],
+      "tip": "「支」常用嚟數細長嘅事物：一支筆、一支蠟燭。"
+    },
+    {
+      "id": "p1-116",
+      "word": "一棵樹",
+      "jyutping": "jat1 fo2 syu6",
+      "pinyin": "yì kē shù",
+      "category": "量詞／搭配",
+      "meaning": "量詞「棵」用來數樹木、植物",
+      "example": "操場旁邊有一棵樹。",
+      "answer": "一棵樹",
+      "radical": "木",
+      "strokes": 12,
+      "wrongCandidates": [
+        "一滴樹",
+        "一匹樹"
+      ],
+      "tip": "「棵」係木字旁，用來數植物：一棵樹、一棵白菜。"
+    },
+    {
+      "id": "p1-117",
+      "word": "歡天喜地",
+      "jyutping": "fun1 tin1 hei2 dei6",
+      "pinyin": "huān tiān xǐ dì",
+      "category": "成語／四字詞",
+      "meaning": "形容非常高興",
+      "example": "聽到旅行的消息，弟弟歡天喜地地跑回家告訴媽媽。",
+      "answer": "歡天喜地",
+      "synonym": "興高采烈",
+      "tip": "「歡」同「喜」都係高興嘅意思，加上「天」「地」，形容開心到極點。"
+    },
+    {
+      "id": "p1-118",
+      "word": "風和日麗",
+      "jyutping": "fung1 wo4 jat6 lai6",
+      "pinyin": "fēng hé rì lì",
+      "category": "成語／四字詞",
+      "meaning": "微風輕柔，陽光明媚，形容天氣晴朗舒適",
+      "example": "今天風和日麗，我們一家到海邊散步。",
+      "answer": "風和日麗",
+      "synonym": "晴空萬里",
+      "tip": "「和」解作溫和；「麗」解作美好。常用嚟形容春天嘅好天氣。"
+    },
+    {
+      "id": "p1-119",
+      "word": "聰明",
+      "jyutping": "cung1 ming4",
+      "pinyin": "cōng míng",
+      "category": "近反義／辨析",
+      "meaning": "腦筋靈活，理解事物快",
+      "example": "這隻小狗很聰明，很快就學會了握手。",
+      "answer": "聰明",
+      "synonym": "聰慧",
+      "antonym": "愚笨"
+    },
+    {
+      "id": "p1-120",
+      "word": "熱鬧",
+      "jyutping": "jit6 naau6",
+      "pinyin": "rè nao",
+      "category": "近反義／辨析",
+      "meaning": "景象繁盛活躍，人多而氣氛熱烈",
+      "example": "新年的街市十分熱鬧。",
+      "answer": "熱鬧",
+      "synonym": "繁華",
+      "antonym": "冷清"
+    },
+    {
+      "id": "p1-121",
+      "word": "床前明月光",
+      "jyutping": "cong4 cin4 ming4 jyut6 gwong1",
+      "pinyin": "chuáng qián míng yuè guāng",
+      "category": "文言／詩詞",
+      "meaning": "床前灑滿了明亮的月光",
+      "example": "床前明月光，疑是地上霜。",
+      "answer": "床前明月光",
+      "source": "李白《靜夜思》",
+      "classicalNote": "「疑」解作懷疑、以為。下句寫詩人以為地上的月光是霜。"
+    },
+    {
+      "id": "p1-122",
+      "word": "舉頭望明月",
+      "jyutping": "geoi2 tau4 mong6 ming4 jyut6",
+      "pinyin": "jǔ tóu wàng míng yuè",
+      "category": "文言／詩詞",
+      "meaning": "抬起頭來望著天上的明月",
+      "example": "舉頭望明月，低頭思故鄉。",
+      "answer": "舉頭望明月",
+      "source": "李白《靜夜思》",
+      "classicalNote": "「舉頭」解作抬頭。下句寫詩人低下頭，思念家鄉。"
     }
   ]
 }

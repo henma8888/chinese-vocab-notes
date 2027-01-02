@@ -1480,6 +1480,136 @@
       "answer": "謹慎",
       "synonym": "小心、慎重",
       "antonym": "魯莽、草率"
+    },
+    {
+      "id": "s1-113",
+      "word": "渲染",
+      "jyutping": "syun3 jim5",
+      "pinyin": "xuàn rǎn",
+      "category": "易錯字",
+      "meaning": "原指國畫中用水墨或顏色烘托畫面，後比喻誇大地形容",
+      "example": "報道不應過分渲染事件，以免引起恐慌。",
+      "answer": "渲染",
+      "radical": "水",
+      "strokes": 12,
+      "wrongCandidates": [
+        "渲柒",
+        "喧染"
+      ],
+      "tip": "「渲」係三點水；「染」右下係「木」，唔好寫成「柒」。"
+    },
+    {
+      "id": "s1-114",
+      "word": "寒暄",
+      "jyutping": "hon4 hyun1",
+      "pinyin": "hán xuān",
+      "category": "易錯字",
+      "meaning": "見面時互相問候天氣冷暖等的應酬話",
+      "example": "會議開始前，大家先互相寒暄幾句。",
+      "answer": "寒暄",
+      "radical": "日",
+      "strokes": 13,
+      "wrongCandidates": [
+        "寒喧",
+        "寒宣"
+      ],
+      "tip": "「暄」係日字旁，指溫暖；「喧」係口字旁，指聲音嘈吵，如「喧嘩」。"
+    },
+    {
+      "id": "s1-115",
+      "word": "螳螂捕蟬",
+      "jyutping": "tong4 long4 bou6 sim4",
+      "pinyin": "táng láng bǔ chán",
+      "category": "成語／四字詞",
+      "meaning": "比喻只顧眼前利益，不知道災禍就在後面",
+      "example": "他只顧抄襲別人的答案，卻不知螳螂捕蟬，老師早已站在他身後。",
+      "answer": "螳螂捕蟬",
+      "source": "《說苑‧正諫》",
+      "tip": "成語全句係「螳螂捕蟬，黃雀在後」：螳螂捉蟬，唔知黃雀喺後面等緊佢。"
+    },
+    {
+      "id": "s1-116",
+      "word": "鷸蚌相爭",
+      "jyutping": "wat6 pong5 soeng1 zang1",
+      "pinyin": "yù bàng xiāng zhēng",
+      "category": "成語／四字詞",
+      "meaning": "比喻雙方相持不下，結果讓第三者得到好處",
+      "example": "兩間商店鷸蚌相爭，不停減價，最後兩敗俱傷。",
+      "answer": "鷸蚌相爭",
+      "source": "《戰國策‧燕策》",
+      "tip": "成語全句係「鷸蚌相爭，漁人得利」。鷸用嘴啄住蚌，雙方互不相讓，結果被漁人一起捉去。"
+    },
+    {
+      "id": "s1-117",
+      "word": "鴻儒",
+      "jyutping": "hung4 jyu4",
+      "pinyin": "hóng rú",
+      "category": "文言／詩詞",
+      "meaning": "指博學的讀書人",
+      "example": "談笑有鴻儒，往來無白丁。",
+      "answer": "鴻儒",
+      "source": "劉禹錫《陋室銘》",
+      "classicalNote": "「鴻儒」＝博學嘅人；「白丁」指沒有功名、沒有學問嘅人。兩句寫來往嘅都係有學問嘅朋友。"
+    },
+    {
+      "id": "s1-118",
+      "word": "淤泥",
+      "jyutping": "jyu1 nai4",
+      "pinyin": "yū ní",
+      "category": "文言／詩詞",
+      "meaning": "水底沉積的污泥",
+      "example": "予獨愛蓮之出淤泥而不染。",
+      "answer": "淤泥",
+      "source": "周敦頤《愛蓮說》",
+      "classicalNote": "「出淤泥而不染」＝蓮花從污泥中長出，卻不被污染，比喻君子身處污濁環境仍保持高潔。"
+    },
+    {
+      "id": "s1-119",
+      "word": "垂髫",
+      "jyutping": "seoi4 tiu4",
+      "pinyin": "chuí tiáo",
+      "category": "文言／詩詞",
+      "meaning": "古時小孩垂下的頭髮，借指小孩",
+      "example": "黃髮垂髫，並怡然自樂。",
+      "answer": "垂髫",
+      "source": "陶淵明《桃花源記》",
+      "classicalNote": "「黃髮」指老人；「垂髫」指小孩。「並怡然自樂」＝都安閒愉快，自得其樂。"
+    },
+    {
+      "id": "s1-120",
+      "word": "進而",
+      "jyutping": "zeon3 ji4",
+      "pinyin": "jìn ér",
+      "category": "書面語",
+      "meaning": "表示在已有基礎上進一步做某事",
+      "example": "我們先了解問題的原因，進而找出解決的方法。",
+      "answer": "進而",
+      "synonym": "繼而、然後",
+      "tip": "「進而」表示在前一步嘅基礎上再推進一步，前後兩部分有先後次序。"
+    },
+    {
+      "id": "s1-121",
+      "word": "基於",
+      "jyutping": "gei1 jyu1",
+      "pinyin": "jī yú",
+      "category": "書面語",
+      "meaning": "根據、以某種事實或理由作為基礎",
+      "example": "基於安全考慮，學校取消了這次戶外活動。",
+      "answer": "基於",
+      "synonym": "根據、鑒於",
+      "tip": "「基於」後面通常接原因、理由或依據，多用於書面語。"
+    },
+    {
+      "id": "s1-122",
+      "word": "謙遜",
+      "jyutping": "him1 seon3",
+      "pinyin": "qiān xùn",
+      "category": "近反義／辨析",
+      "meaning": "謙虛恭敬，不自大",
+      "example": "他雖然得到冠軍，仍然十分謙遜。",
+      "answer": "謙遜",
+      "synonym": "謙虛、謙恭",
+      "antonym": "傲慢、自大"
     }
   ]
 }

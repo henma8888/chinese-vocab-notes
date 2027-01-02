@@ -1476,6 +1476,135 @@
       "answer": "以便",
       "synonym": "好讓",
       "tip": "「以便」後面通常接想達成嘅目的；「以免」後面就接想避免嘅壞事。"
+    },
+    {
+      "id": "p4-113",
+      "word": "偶爾",
+      "jyutping": "ngau5 ji5",
+      "pinyin": "ǒu ěr",
+      "category": "易錯字",
+      "meaning": "間中、有時候，表示次數不多",
+      "example": "週末我偶爾會和家人到郊外遠足。",
+      "answer": "偶爾",
+      "radical": "人",
+      "strokes": 11,
+      "wrongCandidates": [
+        "偶而",
+        "隅爾"
+      ],
+      "tip": "「偶爾」嘅「爾」唔好寫成「而」；「偶」係單人旁，唔好寫成左耳旁嘅「隅」。"
+    },
+    {
+      "id": "p4-114",
+      "word": "模糊",
+      "jyutping": "mou4 wu4",
+      "pinyin": "mó hú",
+      "category": "易錯字",
+      "meaning": "不清楚、不分明",
+      "example": "照片拍得太模糊，看不清上面的字。",
+      "answer": "模糊",
+      "radical": "木",
+      "strokes": 15,
+      "wrongCandidates": [
+        "模胡",
+        "糢糊"
+      ],
+      "tip": "「模」係木字旁；「糊」係米字旁，兩個字唔好混淆。"
+    },
+    {
+      "id": "p4-115",
+      "word": "葉公好龍",
+      "jyutping": "jip6 gung1 hou3 lung4",
+      "pinyin": "yè gōng hào lóng",
+      "category": "成語／四字詞",
+      "meaning": "比喻表面上愛好某事物，實際上並不真正愛好，甚至害怕它",
+      "example": "他口口聲聲說喜歡小動物，但小狗一走近就嚇得跑開，真是葉公好龍。",
+      "answer": "葉公好龍",
+      "tip": "典故講述葉公喜歡龍，家中到處畫龍，真龍來訪時他卻嚇得逃走。「好」讀 hou3，解作喜愛。"
+    },
+    {
+      "id": "p4-116",
+      "word": "囫圇吞棗",
+      "jyutping": "fat1 leon4 tan1 zou2",
+      "pinyin": "hú lún tūn zǎo",
+      "category": "成語／四字詞",
+      "meaning": "把整個棗子吞下去，比喻不加分析、不求理解地籠統接受",
+      "example": "讀書時要細心思考，不要囫圇吞棗。",
+      "answer": "囫圇吞棗",
+      "synonym": "生吞活剝",
+      "tip": "「囫圇」解作整個、完整。將成個棗吞落肚，比喻學習時唔理解內容。"
+    },
+    {
+      "id": "p4-117",
+      "word": "同心協力",
+      "jyutping": "tung4 sam1 hip3 lik6",
+      "pinyin": "tóng xīn xié lì",
+      "category": "成語／四字詞",
+      "meaning": "大家團結一致，共同努力",
+      "example": "同學們同心協力，終於完成了壁報設計。",
+      "answer": "同心協力",
+      "synonym": "齊心合力",
+      "antonym": "各自為政",
+      "tip": "「同心」指心意一致；「協力」指共同出力。"
+    },
+    {
+      "id": "p4-118",
+      "word": "還",
+      "jyutping": "waan4 / waan6",
+      "pinyin": "huán / hái",
+      "category": "近反義／辨析",
+      "meaning": "讀 waan4 指「歸還、回報」；讀 waan6 指「仍然、更加」",
+      "example": "看完這本書後，我要把它還給圖書館。",
+      "answer": "還",
+      "tip": "多音字：waan4（還書／歸還）vs waan6（還是／還有）。例句中嘅「還」讀 waan4。"
+    },
+    {
+      "id": "p4-119",
+      "word": "勤勞",
+      "jyutping": "kan4 lou4",
+      "pinyin": "qín láo",
+      "category": "近反義／辨析",
+      "meaning": "努力工作，不怕辛苦",
+      "example": "農夫每天勤勞地在田裏工作。",
+      "answer": "勤勞",
+      "synonym": "勤奮、努力",
+      "antonym": "懶惰"
+    },
+    {
+      "id": "p4-120",
+      "word": "春風吹又生",
+      "jyutping": "ceon1 fung1 ceoi1 jau6 sang1",
+      "pinyin": "chūn fēng chuī yòu shēng",
+      "category": "文言／詩詞",
+      "meaning": "春風吹來，野草又生長起來",
+      "example": "野火燒不盡，春風吹又生。",
+      "answer": "春風吹又生",
+      "source": "白居易《賦得古原草送別》",
+      "classicalNote": "「又」解作再、重新。詩句寫野草生命力頑強，即使被火燒過，春風一吹又再生長。"
+    },
+    {
+      "id": "p4-121",
+      "word": "並且",
+      "jyutping": "bing6 ce2",
+      "pinyin": "bìng qiě",
+      "category": "書面語",
+      "meaning": "表示更進一層，連接並列的動作或情況",
+      "example": "他每天練習鋼琴，並且參加了學校的音樂會。",
+      "answer": "並且",
+      "synonym": "而且、同時",
+      "tip": "「並且」連接兩個並列嘅動作或情況，後一部分通常比前一部分更進一層。"
+    },
+    {
+      "id": "p4-122",
+      "word": "甚至",
+      "jyutping": "sam6 zi3",
+      "pinyin": "shèn zhì",
+      "category": "書面語",
+      "meaning": "提出突出的事例，表示程度更進一層",
+      "example": "這本書很受歡迎，甚至有同學讀了三遍。",
+      "answer": "甚至",
+      "synonym": "乃至",
+      "tip": "「甚至」後面通常接最突出或程度最深嘅情況，表示更進一層。"
     }
   ]
 }
